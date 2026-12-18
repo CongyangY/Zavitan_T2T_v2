@@ -1,0 +1,241 @@
+reference	gene	bits	pid	qcov	tcov	e	label	rank	architecture	family
+WAB55697.1	TdZav.v2.5AG065400	687	47.9	95.2	99.6	6.91e-234	Pm41 [Triticum dicoccoides]	1	NB-ARC:177-420	Pm41
+WAB55697.1	TdZav.v2.5BG317800	686	44.5	94.5	99.5	2.07e-233	Pm41 [Triticum dicoccoides]	2	NB-ARC:190-428	Pm41
+WAB55697.1	TdZav.v2.5BG071500	686	44	94.7	98.3	2.21e-233	Pm41 [Triticum dicoccoides]	3	NB-ARC:175-417	Pm41
+WAB55697.1	TdZav.v2.5AG302200	681	43.9	94.5	99.4	1.96e-231	Pm41 [Triticum dicoccoides]	4	NB-ARC:193-430	Pm41
+WAB55697.1	TdZav.v2.3BG427300	666	48.3	94.8	99.4	8.04e-226	Pm41 [Triticum dicoccoides]	5	NB-ARC:174-417	Pm41
+WAB55697.1	TdZav.v2.5BG023000	662	46.9	94.8	99.5	3.57e-224	Pm41 [Triticum dicoccoides]	6	NB-ARC:171-417	Pm41
+WAB55697.1	TdZav.v2.3AG383300	634	46.7	94.8	99.3	6.14e-214	Pm41 [Triticum dicoccoides]	7	NB-ARC:203-388	Pm41
+WAB55697.1	TdZav.v2.1BG020100	569	38.7	94.5	100	1.4e-188	Pm41 [Triticum dicoccoides]	8	NB-ARC:177-416	Pm41
+WAB55697.1	TdZav.v2.7AG378400	554	38.6	94.6	98.5	2.08e-182	Pm41 [Triticum dicoccoides]	9	NB-ARC:179-420	Pm41
+WAB55697.1	TdZav.v2.1BG017400	545	38.4	94.5	100	3.03e-179	Pm41 [Triticum dicoccoides]	10	NB-ARC:190-418	Pm41
+WAB55696.1	TdZav.v2.5BG317800	690	44	94.9	99.5	4.35e-235	Pm41 [Triticum dicoccoides]	1	NB-ARC:190-428	Pm41
+WAB55696.1	TdZav.v2.5AG302200	686	43.5	94.9	99.4	1.47e-233	Pm41 [Triticum dicoccoides]	2	NB-ARC:193-430	Pm41
+WAB55696.1	TdZav.v2.5BG071500	682	43.8	95.1	98.3	6.53e-232	Pm41 [Triticum dicoccoides]	3	NB-ARC:175-417	Pm41
+WAB55696.1	TdZav.v2.5AG065400	676	46.4	95.6	99.6	1.44e-229	Pm41 [Triticum dicoccoides]	4	NB-ARC:177-420	Pm41
+WAB55696.1	TdZav.v2.3BG427300	663	46.8	95.2	99.4	8.44e-225	Pm41 [Triticum dicoccoides]	5	NB-ARC:174-417	Pm41
+WAB55696.1	TdZav.v2.5BG023000	656	45.6	95.2	99.5	5.9e-222	Pm41 [Triticum dicoccoides]	6	NB-ARC:171-417	Pm41
+WAB55696.1	TdZav.v2.3AG383300	633	45.6	95.2	99.3	2.29e-213	Pm41 [Triticum dicoccoides]	7	NB-ARC:203-388	Pm41
+WAB55696.1	TdZav.v2.1BG020100	563	38.9	94.9	100	3.16e-186	Pm41 [Triticum dicoccoides]	8	NB-ARC:177-416	Pm41
+WAB55696.1	TdZav.v2.7AG378400	560	39.1	95	98.5	5.85e-185	Pm41 [Triticum dicoccoides]	9	NB-ARC:179-420	Pm41
+WAB55696.1	TdZav.v2.1BG017400	546	37.8	94.9	100	1.45e-179	Pm41 [Triticum dicoccoides]	10	NB-ARC:190-418	Pm41
+WAB55695.1	TdZav.v2.5BG317800	676	43.5	94.9	99.5	1.54e-229	Pm41 [Triticum dicoccoides]	1	NB-ARC:190-428	Pm41
+WAB55695.1	TdZav.v2.5AG065400	671	47.3	95.6	99.6	1.28e-227	Pm41 [Triticum dicoccoides]	2	NB-ARC:177-420	Pm41
+WAB55695.1	TdZav.v2.5AG302200	670	42.8	94.9	99.4	2.89e-227	Pm41 [Triticum dicoccoides]	3	NB-ARC:193-430	Pm41
+WAB55695.1	TdZav.v2.5BG071500	666	43.3	95.1	98.3	9.07e-226	Pm41 [Triticum dicoccoides]	4	NB-ARC:175-417	Pm41
+WAB55695.1	TdZav.v2.3BG427300	662	47.8	95.2	99.4	1.68e-224	Pm41 [Triticum dicoccoides]	5	NB-ARC:174-417	Pm41
+WAB55695.1	TdZav.v2.5BG023000	653	46.3	95.2	99.5	6.59e-221	Pm41 [Triticum dicoccoides]	6	NB-ARC:171-417	Pm41
+WAB55695.1	TdZav.v2.3AG383300	631	46.2	95.2	99.3	1.28e-212	Pm41 [Triticum dicoccoides]	7	NB-ARC:203-388	Pm41
+WAB55695.1	TdZav.v2.1BG020100	557	38.3	94.9	100	5.37e-184	Pm41 [Triticum dicoccoides]	8	NB-ARC:177-416	Pm41
+WAB55695.1	TdZav.v2.7AG378400	550	38.7	95	98.5	4.25e-181	Pm41 [Triticum dicoccoides]	9	NB-ARC:179-420	Pm41
+WAB55695.1	TdZav.v2.7BG326700	538	38	95	95.4	5.8e-176	Pm41 [Triticum dicoccoides]	10	NB-ARC:178-419	Pm41
+WAB55694.1	TdZav.v2.5BG317800	681	43.8	94.9	99.5	1.22e-231	Pm41b [Triticum dicoccoides]	1	NB-ARC:190-428	Pm41
+WAB55694.1	TdZav.v2.5AG302200	675	43.1	94.9	99.4	2.31e-229	Pm41b [Triticum dicoccoides]	2	NB-ARC:193-430	Pm41
+WAB55694.1	TdZav.v2.5AG065400	675	47.5	95.6	99.6	2.87e-229	Pm41b [Triticum dicoccoides]	3	NB-ARC:177-420	Pm41
+WAB55694.1	TdZav.v2.5BG071500	671	43.5	95.1	98.3	2.04e-227	Pm41b [Triticum dicoccoides]	4	NB-ARC:175-417	Pm41
+WAB55694.1	TdZav.v2.3BG427300	663	47.9	95.2	99.4	1.19e-224	Pm41b [Triticum dicoccoides]	5	NB-ARC:174-417	Pm41
+WAB55694.1	TdZav.v2.5BG023000	654	46.4	95.2	99.5	4.67e-221	Pm41b [Triticum dicoccoides]	6	NB-ARC:171-417	Pm41
+WAB55694.1	TdZav.v2.3AG383300	631	46.3	95.2	99.3	9.07e-213	Pm41b [Triticum dicoccoides]	7	NB-ARC:203-388	Pm41
+WAB55694.1	TdZav.v2.1BG020100	560	38.4	94.9	100	3.47e-185	Pm41b [Triticum dicoccoides]	8	NB-ARC:177-416	Pm41
+WAB55694.1	TdZav.v2.7AG378400	553	38.8	95	98.5	2.76e-182	Pm41b [Triticum dicoccoides]	9	NB-ARC:179-420	Pm41
+WAB55694.1	TdZav.v2.7BG326700	541	38.1	95	95.4	3.79e-177	Pm41b [Triticum dicoccoides]	10	NB-ARC:178-419	Pm41
+WAB55693.1	TdZav.v2.5AG065400	687	47.8	95.2	99.6	9.76e-234	Pm41b [Triticum dicoccoides]	1	NB-ARC:177-420	Pm41
+WAB55693.1	TdZav.v2.5BG071500	686	44	95.2	98.7	2.21e-233	Pm41b [Triticum dicoccoides]	2	NB-ARC:175-417	Pm41
+WAB55693.1	TdZav.v2.5BG317800	685	44.4	94.5	99.5	4.13e-233	Pm41b [Triticum dicoccoides]	3	NB-ARC:190-428	Pm41
+WAB55693.1	TdZav.v2.5AG302200	680	43.8	94.5	99.4	3.91e-231	Pm41b [Triticum dicoccoides]	4	NB-ARC:193-430	Pm41
+WAB55693.1	TdZav.v2.3BG427300	666	48.2	94.8	99.4	8.04e-226	Pm41b [Triticum dicoccoides]	5	NB-ARC:174-417	Pm41
+WAB55693.1	TdZav.v2.5BG023000	661	46.8	94.8	99.5	5.04e-224	Pm41b [Triticum dicoccoides]	6	NB-ARC:171-417	Pm41
+WAB55693.1	TdZav.v2.3AG383300	634	46.6	94.8	99.3	6.14e-214	Pm41b [Triticum dicoccoides]	7	NB-ARC:203-388	Pm41
+WAB55693.1	TdZav.v2.1BG020100	569	38.6	94.5	100	1.97e-188	Pm41b [Triticum dicoccoides]	8	NB-ARC:177-416	Pm41
+WAB55693.1	TdZav.v2.7AG378400	550	38.4	94.6	98.5	6.33e-181	Pm41b [Triticum dicoccoides]	9	NB-ARC:179-420	Pm41
+WAB55693.1	TdZav.v2.1BG017400	544	38.3	94.5	100	6.01e-179	Pm41b [Triticum dicoccoides]	10	NB-ARC:190-418	Pm41
+QPB71836.1	TdZav.v2.1AG044900	535	94	42.4	100	8.17e-189	wheat tandem kinase 1 [Triticum dicoccoides]	1	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WTK1
+QPB71836.1	TdZav.v2.1AG044800	449	69.1	51	95	1.87e-154	wheat tandem kinase 1 [Triticum dicoccoides]	2	PK_Tyr_Ser-Thr:44-309,Pkinase:53-306	WTK1
+QPB71836.1	TdZav.v2.5BG382800	383	39.5	95.9	88.1	1.04e-123	wheat tandem kinase 1 [Triticum dicoccoides]	3	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WTK1
+QPB71836.1	TdZav.v2.2AG407400	341	39.1	79.8	95.9	1.31e-108	wheat tandem kinase 1 [Triticum dicoccoides]	4	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WTK1
+QPB71836.1	TdZav.v2.3BG459200	300	35	95.8	95.5	2.52e-92	wheat tandem kinase 1 [Triticum dicoccoides]	5	Pkinase:40-297,PK_Tyr_Ser-Thr:40-299,Pkinase:366-621,PK_Tyr_Ser-Thr:366-624	WTK1
+QPB71836.1	TdZav.v2.3BG173700	284	47.7	51.1	86.4	1.01e-89	wheat tandem kinase 1 [Triticum dicoccoides]	6	Pkinase:71-279,PK_Tyr_Ser-Thr:73-344	WTK1
+QPB71836.1	TdZav.v2.3AG149800	280	46.5	51.1	87	5.28e-88	wheat tandem kinase 1 [Triticum dicoccoides]	7	Pkinase:71-298,PK_Tyr_Ser-Thr:73-363	WTK1
+QPB71836.1	TdZav.v2.3AG407900	288	34.1	95.8	95.6	1.17e-87	wheat tandem kinase 1 [Triticum dicoccoides]	8	Pkinase:39-311,PK_Tyr_Ser-Thr:39-313,PK_Tyr_Ser-Thr:380-638,Pkinase:381-635	WTK1
+QPB71836.1	TdZav.v2.1BG073400	277	48.3	49	77.1	7.77e-87	wheat tandem kinase 1 [Triticum dicoccoides]	9	Pkinase:93-300,PK_Tyr_Ser-Thr:95-366	WTK1
+QPB71836.1	TdZav.v2.1AG058600	277	48.3	49	72.4	1.65e-86	wheat tandem kinase 1 [Triticum dicoccoides]	10	Pkinase:118-325,PK_Tyr_Ser-Thr:120-391	WTK1
+QPB71835.1	TdZav.v2.1AG044900	535	94	42.4	100	8.17e-189	wheat tandem kinase 1 [Triticum dicoccoides]	1	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WTK1
+QPB71835.1	TdZav.v2.1AG044800	449	69.1	51	95	1.87e-154	wheat tandem kinase 1 [Triticum dicoccoides]	2	PK_Tyr_Ser-Thr:44-309,Pkinase:53-306	WTK1
+QPB71835.1	TdZav.v2.5BG382800	383	39.5	95.9	88.1	1.04e-123	wheat tandem kinase 1 [Triticum dicoccoides]	3	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WTK1
+QPB71835.1	TdZav.v2.2AG407400	341	39.1	79.8	95.9	1.31e-108	wheat tandem kinase 1 [Triticum dicoccoides]	4	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WTK1
+QPB71835.1	TdZav.v2.3BG459200	300	35	95.8	95.5	2.52e-92	wheat tandem kinase 1 [Triticum dicoccoides]	5	Pkinase:40-297,PK_Tyr_Ser-Thr:40-299,Pkinase:366-621,PK_Tyr_Ser-Thr:366-624	WTK1
+QPB71835.1	TdZav.v2.3BG173700	284	47.7	51.1	86.4	1.01e-89	wheat tandem kinase 1 [Triticum dicoccoides]	6	Pkinase:71-279,PK_Tyr_Ser-Thr:73-344	WTK1
+QPB71835.1	TdZav.v2.3AG149800	280	46.5	51.1	87	5.28e-88	wheat tandem kinase 1 [Triticum dicoccoides]	7	Pkinase:71-298,PK_Tyr_Ser-Thr:73-363	WTK1
+QPB71835.1	TdZav.v2.3AG407900	288	34.1	95.8	95.6	1.17e-87	wheat tandem kinase 1 [Triticum dicoccoides]	8	Pkinase:39-311,PK_Tyr_Ser-Thr:39-313,PK_Tyr_Ser-Thr:380-638,Pkinase:381-635	WTK1
+QPB71835.1	TdZav.v2.1BG073400	277	48.3	49	77.1	7.77e-87	wheat tandem kinase 1 [Triticum dicoccoides]	9	Pkinase:93-300,PK_Tyr_Ser-Thr:95-366	WTK1
+QPB71835.1	TdZav.v2.1AG058600	277	48.3	49	72.4	1.65e-86	wheat tandem kinase 1 [Triticum dicoccoides]	10	Pkinase:118-325,PK_Tyr_Ser-Thr:120-391	WTK1
+QJE70170.1	TdZav.v2.1AG044900	535	94	42.4	100	8.17e-189	wheat tandem kinase 1 [Triticum dicoccoides]	1	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WTK1
+QJE70170.1	TdZav.v2.1AG044800	449	69.1	51	95	1.87e-154	wheat tandem kinase 1 [Triticum dicoccoides]	2	PK_Tyr_Ser-Thr:44-309,Pkinase:53-306	WTK1
+QJE70170.1	TdZav.v2.5BG382800	383	39.5	95.9	88.1	1.04e-123	wheat tandem kinase 1 [Triticum dicoccoides]	3	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WTK1
+QJE70170.1	TdZav.v2.2AG407400	341	39.1	79.8	95.9	1.31e-108	wheat tandem kinase 1 [Triticum dicoccoides]	4	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WTK1
+QJE70170.1	TdZav.v2.3BG459200	300	35	95.8	95.5	2.52e-92	wheat tandem kinase 1 [Triticum dicoccoides]	5	Pkinase:40-297,PK_Tyr_Ser-Thr:40-299,Pkinase:366-621,PK_Tyr_Ser-Thr:366-624	WTK1
+QJE70170.1	TdZav.v2.3BG173700	284	47.7	51.1	86.4	1.01e-89	wheat tandem kinase 1 [Triticum dicoccoides]	6	Pkinase:71-279,PK_Tyr_Ser-Thr:73-344	WTK1
+QJE70170.1	TdZav.v2.3AG149800	280	46.5	51.1	87	5.28e-88	wheat tandem kinase 1 [Triticum dicoccoides]	7	Pkinase:71-298,PK_Tyr_Ser-Thr:73-363	WTK1
+QJE70170.1	TdZav.v2.3AG407900	288	34.1	95.8	95.6	1.17e-87	wheat tandem kinase 1 [Triticum dicoccoides]	8	Pkinase:39-311,PK_Tyr_Ser-Thr:39-313,PK_Tyr_Ser-Thr:380-638,Pkinase:381-635	WTK1
+QJE70170.1	TdZav.v2.1BG073400	277	48.3	49	77.1	7.77e-87	wheat tandem kinase 1 [Triticum dicoccoides]	9	Pkinase:93-300,PK_Tyr_Ser-Thr:95-366	WTK1
+QJE70170.1	TdZav.v2.1AG058600	277	48.3	49	72.4	1.65e-86	wheat tandem kinase 1 [Triticum dicoccoides]	10	Pkinase:118-325,PK_Tyr_Ser-Thr:120-391	WTK1
+QJE70169.1	TdZav.v2.1AG044900	535	94	42.4	100	8.17e-189	wheat tandem kinase 1 [Triticum dicoccoides]	1	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WTK1
+QJE70169.1	TdZav.v2.1AG044800	449	69.1	51	95	1.87e-154	wheat tandem kinase 1 [Triticum dicoccoides]	2	PK_Tyr_Ser-Thr:44-309,Pkinase:53-306	WTK1
+QJE70169.1	TdZav.v2.5BG382800	383	39.5	95.9	88.1	1.04e-123	wheat tandem kinase 1 [Triticum dicoccoides]	3	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WTK1
+QJE70169.1	TdZav.v2.2AG407400	341	39.1	79.8	95.9	1.31e-108	wheat tandem kinase 1 [Triticum dicoccoides]	4	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WTK1
+QJE70169.1	TdZav.v2.3BG459200	300	35	95.8	95.5	2.52e-92	wheat tandem kinase 1 [Triticum dicoccoides]	5	Pkinase:40-297,PK_Tyr_Ser-Thr:40-299,Pkinase:366-621,PK_Tyr_Ser-Thr:366-624	WTK1
+QJE70169.1	TdZav.v2.3BG173700	284	47.7	51.1	86.4	1.01e-89	wheat tandem kinase 1 [Triticum dicoccoides]	6	Pkinase:71-279,PK_Tyr_Ser-Thr:73-344	WTK1
+QJE70169.1	TdZav.v2.3AG149800	280	46.5	51.1	87	5.28e-88	wheat tandem kinase 1 [Triticum dicoccoides]	7	Pkinase:71-298,PK_Tyr_Ser-Thr:73-363	WTK1
+QJE70169.1	TdZav.v2.3AG407900	288	34.1	95.8	95.6	1.17e-87	wheat tandem kinase 1 [Triticum dicoccoides]	8	Pkinase:39-311,PK_Tyr_Ser-Thr:39-313,PK_Tyr_Ser-Thr:380-638,Pkinase:381-635	WTK1
+QJE70169.1	TdZav.v2.1BG073400	277	48.3	49	77.1	7.77e-87	wheat tandem kinase 1 [Triticum dicoccoides]	9	Pkinase:93-300,PK_Tyr_Ser-Thr:95-366	WTK1
+QJE70169.1	TdZav.v2.1AG058600	277	48.3	49	72.4	1.65e-86	wheat tandem kinase 1 [Triticum dicoccoides]	10	Pkinase:118-325,PK_Tyr_Ser-Thr:120-391	WTK1
+QIL87983.1	TdZav.v2.5BG317800	686	44.4	94.5	99.5	2.07e-233	powdery mildew resistance protein Pm41 [Triticum dicoccoides]	1	NB-ARC:190-428	Pm41
+QIL87983.1	TdZav.v2.5AG065400	683	47.7	95.2	99.6	3.08e-232	powdery mildew resistance protein Pm41 [Triticum dicoccoides]	2	NB-ARC:177-420	Pm41
+QIL87983.1	TdZav.v2.5BG071500	682	43.8	94.7	98.3	9.83e-232	powdery mildew resistance protein Pm41 [Triticum dicoccoides]	3	NB-ARC:175-417	Pm41
+QIL87983.1	TdZav.v2.5AG302200	681	43.8	94.5	99.4	1.96e-231	powdery mildew resistance protein Pm41 [Triticum dicoccoides]	4	NB-ARC:193-430	Pm41
+QIL87983.1	TdZav.v2.3BG427300	664	48.2	94.8	99.4	3.19e-225	powdery mildew resistance protein Pm41 [Triticum dicoccoides]	5	NB-ARC:174-417	Pm41
+QIL87983.1	TdZav.v2.5BG023000	660	46.8	94.8	99.5	1.42e-223	powdery mildew resistance protein Pm41 [Triticum dicoccoides]	6	NB-ARC:171-417	Pm41
+QIL87983.1	TdZav.v2.3AG383300	633	46.6	94.8	99.3	2.43e-213	powdery mildew resistance protein Pm41 [Triticum dicoccoides]	7	NB-ARC:203-388	Pm41
+QIL87983.1	TdZav.v2.1BG020100	568	38.7	94.5	100	5.51e-188	powdery mildew resistance protein Pm41 [Triticum dicoccoides]	8	NB-ARC:177-416	Pm41
+QIL87983.1	TdZav.v2.7AG378400	552	38.6	94.6	98.5	8.15e-182	powdery mildew resistance protein Pm41 [Triticum dicoccoides]	9	NB-ARC:179-420	Pm41
+QIL87983.1	TdZav.v2.1BG017400	543	38.4	94.5	100	1.19e-178	powdery mildew resistance protein Pm41 [Triticum dicoccoides]	10	NB-ARC:190-418	Pm41
+QAV53814.1	TdZav.v2.1AG044900	535	94	42.4	100	8.17e-189	wheat tandem kinase 1 [Triticum dicoccoides]	1	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WTK1
+QAV53814.1	TdZav.v2.1AG044800	449	69.1	51	95	1.87e-154	wheat tandem kinase 1 [Triticum dicoccoides]	2	PK_Tyr_Ser-Thr:44-309,Pkinase:53-306	WTK1
+QAV53814.1	TdZav.v2.5BG382800	383	39.5	95.9	88.1	1.04e-123	wheat tandem kinase 1 [Triticum dicoccoides]	3	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WTK1
+QAV53814.1	TdZav.v2.2AG407400	341	39.1	79.8	95.9	1.31e-108	wheat tandem kinase 1 [Triticum dicoccoides]	4	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WTK1
+QAV53814.1	TdZav.v2.3BG459200	300	35	95.8	95.5	2.52e-92	wheat tandem kinase 1 [Triticum dicoccoides]	5	Pkinase:40-297,PK_Tyr_Ser-Thr:40-299,Pkinase:366-621,PK_Tyr_Ser-Thr:366-624	WTK1
+QAV53814.1	TdZav.v2.3BG173700	284	47.7	51.1	86.4	1.01e-89	wheat tandem kinase 1 [Triticum dicoccoides]	6	Pkinase:71-279,PK_Tyr_Ser-Thr:73-344	WTK1
+QAV53814.1	TdZav.v2.3AG149800	280	46.5	51.1	87	5.28e-88	wheat tandem kinase 1 [Triticum dicoccoides]	7	Pkinase:71-298,PK_Tyr_Ser-Thr:73-363	WTK1
+QAV53814.1	TdZav.v2.3AG407900	288	34.1	95.8	95.6	1.17e-87	wheat tandem kinase 1 [Triticum dicoccoides]	8	Pkinase:39-311,PK_Tyr_Ser-Thr:39-313,PK_Tyr_Ser-Thr:380-638,Pkinase:381-635	WTK1
+QAV53814.1	TdZav.v2.1BG073400	277	48.3	49	77.1	7.77e-87	wheat tandem kinase 1 [Triticum dicoccoides]	9	Pkinase:93-300,PK_Tyr_Ser-Thr:95-366	WTK1
+QAV53814.1	TdZav.v2.1AG058600	277	48.3	49	72.4	1.65e-86	wheat tandem kinase 1 [Triticum dicoccoides]	10	Pkinase:118-325,PK_Tyr_Ser-Thr:120-391	WTK1
+QAV53813.1	TdZav.v2.1AG044900	535	94	42.4	100	8.17e-189	wheat tandem kinase 1 [Triticum dicoccoides]	1	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WTK1
+QAV53813.1	TdZav.v2.1AG044800	449	69.1	51	95	1.87e-154	wheat tandem kinase 1 [Triticum dicoccoides]	2	PK_Tyr_Ser-Thr:44-309,Pkinase:53-306	WTK1
+QAV53813.1	TdZav.v2.5BG382800	383	39.5	95.9	88.1	1.04e-123	wheat tandem kinase 1 [Triticum dicoccoides]	3	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WTK1
+QAV53813.1	TdZav.v2.2AG407400	341	39.1	79.8	95.9	1.31e-108	wheat tandem kinase 1 [Triticum dicoccoides]	4	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WTK1
+QAV53813.1	TdZav.v2.3BG459200	300	35	95.8	95.5	2.52e-92	wheat tandem kinase 1 [Triticum dicoccoides]	5	Pkinase:40-297,PK_Tyr_Ser-Thr:40-299,Pkinase:366-621,PK_Tyr_Ser-Thr:366-624	WTK1
+QAV53813.1	TdZav.v2.3BG173700	284	47.7	51.1	86.4	1.01e-89	wheat tandem kinase 1 [Triticum dicoccoides]	6	Pkinase:71-279,PK_Tyr_Ser-Thr:73-344	WTK1
+QAV53813.1	TdZav.v2.3AG149800	280	46.5	51.1	87	5.28e-88	wheat tandem kinase 1 [Triticum dicoccoides]	7	Pkinase:71-298,PK_Tyr_Ser-Thr:73-363	WTK1
+QAV53813.1	TdZav.v2.3AG407900	288	34.1	95.8	95.6	1.17e-87	wheat tandem kinase 1 [Triticum dicoccoides]	8	Pkinase:39-311,PK_Tyr_Ser-Thr:39-313,PK_Tyr_Ser-Thr:380-638,Pkinase:381-635	WTK1
+QAV53813.1	TdZav.v2.1BG073400	277	48.3	49	77.1	7.77e-87	wheat tandem kinase 1 [Triticum dicoccoides]	9	Pkinase:93-300,PK_Tyr_Ser-Thr:95-366	WTK1
+QAV53813.1	TdZav.v2.1AG058600	277	48.3	49	72.4	1.65e-86	wheat tandem kinase 1 [Triticum dicoccoides]	10	Pkinase:118-325,PK_Tyr_Ser-Thr:120-391	WTK1
+AXC33069.1	TdZav.v2.1AG044900	535	94	77	100	1.54e-193	wheat tandem kinase 1 splice variant WTK1.3 [Triticum dicoccoides]	1	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WTK1
+AXC33069.1	TdZav.v2.2AG407400	300	56.4	79.5	49.1	7.23e-97	wheat tandem kinase 1 splice variant WTK1.3 [Triticum dicoccoides]	2	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WTK1
+AXC33069.1	TdZav.v2.5BG382800	299	55.7	80.1	42.3	1.66e-95	wheat tandem kinase 1 splice variant WTK1.3 [Triticum dicoccoides]	3	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WTK1
+AXC33069.1	TdZav.v2.5AG443700	272	54.4	75.4	91.7	9.59e-90	wheat tandem kinase 1 splice variant WTK1.3 [Triticum dicoccoides]	4	PK_Tyr_Ser-Thr:44-299,Pkinase:45-299	WTK1
+AXC33069.1	TdZav.v2.2BG058800	248	44.3	84.2	79.8	5.63e-79	wheat tandem kinase 1 splice variant WTK1.3 [Triticum dicoccoides]	5	Pkinase:103-366,PK_Tyr_Ser-Thr:103-368	WTK1
+AXC33069.1	TdZav.v2.3BG459200	250	51.2	77	44	2.79e-77	wheat tandem kinase 1 splice variant WTK1.3 [Triticum dicoccoides]	6	Pkinase:40-297,PK_Tyr_Ser-Thr:40-299,Pkinase:366-621,PK_Tyr_Ser-Thr:366-624	WTK1
+AXC33069.1	TdZav.v2.2AG407500	236	57.4	58.7	89.4	2.53e-76	wheat tandem kinase 1 splice variant WTK1.3 [Triticum dicoccoides]	7	Pkinase:42-233,PK_Tyr_Ser-Thr:42-231	WTK1
+AXC33069.1	TdZav.v2.2AG034900	243	42.9	84.2	43.7	5.02e-74	wheat tandem kinase 1 splice variant WTK1.3 [Triticum dicoccoides]	8	Pkinase:426-692,PK_Tyr_Ser-Thr:426-694	WTK1
+AXC33069.1	TdZav.v2.2AG034800	243	42.9	84.2	43.7	7.01e-74	wheat tandem kinase 1 splice variant WTK1.3 [Triticum dicoccoides]	9	Pkinase:426-692,PK_Tyr_Ser-Thr:426-694	WTK1
+AXC33069.1	TdZav.v2.2AG035000	243	42.9	84.2	43.7	7.01e-74	wheat tandem kinase 1 splice variant WTK1.3 [Triticum dicoccoides]	10	Pkinase:426-692,PK_Tyr_Ser-Thr:426-694	WTK1
+AXC33068.1	TdZav.v2.1AG044900	295	84.4	79.5	59	3.12e-101	wheat tandem kinase 1 splice variant WTK1.2 [Triticum dicoccoides]	1	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WTK1
+AXC33068.1	TdZav.v2.5AG443700	126	50.8	61	41	4.9e-35	wheat tandem kinase 1 splice variant WTK1.2 [Triticum dicoccoides]	2	PK_Tyr_Ser-Thr:44-299,Pkinase:45-299	WTK1
+AXC33068.1	TdZav.v2.2AG407500	124	51.2	60.5	51.7	6.06e-35	wheat tandem kinase 1 splice variant WTK1.2 [Triticum dicoccoides]	3	Pkinase:42-233,PK_Tyr_Ser-Thr:42-231	WTK1
+AXC33068.1	TdZav.v2.2AG407400	130	51.6	61	20.8	6.49e-35	wheat tandem kinase 1 splice variant WTK1.2 [Triticum dicoccoides]	4	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WTK1
+AXC33068.1	TdZav.v2.5AG357300	123	52.7	60.5	56.7	9.92e-35	wheat tandem kinase 1 splice variant WTK1.2 [Triticum dicoccoides]	5	Pkinase:44-206,PK_Tyr_Ser-Thr:44-192	WTK1
+AXC33068.1	TdZav.v2.7AG107400	120	48.3	68.1	63.3	1.67e-33	wheat tandem kinase 1 splice variant WTK1.2 [Triticum dicoccoides]	6	Pkinase:44-210,PK_Tyr_Ser-Thr:44-212	WTK1
+AXC33068.1	TdZav.v2.5BG382800	124	51.9	60.5	17.7	1.07e-32	wheat tandem kinase 1 splice variant WTK1.2 [Triticum dicoccoides]	7	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WTK1
+AXC33068.1	TdZav.v2.5BG025900	119	44.2	72.4	21.4	6.45e-31	wheat tandem kinase 1 splice variant WTK1.2 [Triticum dicoccoides]	8	Pkinase:444-715,PK_Tyr_Ser-Thr:447-718	WTK1
+AXC33068.1	TdZav.v2.5BG434100	117	42	72.4	41.2	6.83e-31	wheat tandem kinase 1 splice variant WTK1.2 [Triticum dicoccoides]	9	Pkinase:59-327,PK_Tyr_Ser-Thr:62-329	WTK1
+AXC33068.1	TdZav.v2.5AG026400	118	42.6	72.4	20.9	1.65e-30	wheat tandem kinase 1 splice variant WTK1.2 [Triticum dicoccoides]	10	Pkinase:444-715,PK_Tyr_Ser-Thr:447-718	WTK1
+AXC33067.1	TdZav.v2.1AG044900	535	94	42.4	100	8.17e-189	wheat tandem kinase 1 [Triticum dicoccoides]	1	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WTK1
+AXC33067.1	TdZav.v2.1AG044800	449	69.1	51	95	1.87e-154	wheat tandem kinase 1 [Triticum dicoccoides]	2	PK_Tyr_Ser-Thr:44-309,Pkinase:53-306	WTK1
+AXC33067.1	TdZav.v2.5BG382800	383	39.5	95.9	88.1	1.04e-123	wheat tandem kinase 1 [Triticum dicoccoides]	3	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WTK1
+AXC33067.1	TdZav.v2.2AG407400	341	39.1	79.8	95.9	1.31e-108	wheat tandem kinase 1 [Triticum dicoccoides]	4	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WTK1
+AXC33067.1	TdZav.v2.3BG459200	300	35	95.8	95.5	2.52e-92	wheat tandem kinase 1 [Triticum dicoccoides]	5	Pkinase:40-297,PK_Tyr_Ser-Thr:40-299,Pkinase:366-621,PK_Tyr_Ser-Thr:366-624	WTK1
+AXC33067.1	TdZav.v2.3BG173700	284	47.7	51.1	86.4	1.01e-89	wheat tandem kinase 1 [Triticum dicoccoides]	6	Pkinase:71-279,PK_Tyr_Ser-Thr:73-344	WTK1
+AXC33067.1	TdZav.v2.3AG149800	280	46.5	51.1	87	5.28e-88	wheat tandem kinase 1 [Triticum dicoccoides]	7	Pkinase:71-298,PK_Tyr_Ser-Thr:73-363	WTK1
+AXC33067.1	TdZav.v2.3AG407900	288	34.1	95.8	95.6	1.17e-87	wheat tandem kinase 1 [Triticum dicoccoides]	8	Pkinase:39-311,PK_Tyr_Ser-Thr:39-313,PK_Tyr_Ser-Thr:380-638,Pkinase:381-635	WTK1
+AXC33067.1	TdZav.v2.1BG073400	277	48.3	49	77.1	7.77e-87	wheat tandem kinase 1 [Triticum dicoccoides]	9	Pkinase:93-300,PK_Tyr_Ser-Thr:95-366	WTK1
+AXC33067.1	TdZav.v2.1AG058600	277	48.3	49	72.4	1.65e-86	wheat tandem kinase 1 [Triticum dicoccoides]	10	Pkinase:118-325,PK_Tyr_Ser-Thr:120-391	WTK1
+ACF33195.1	TdZav.v2.7AG408700	392	60	47.8	45	9.69e-127	wheat kinase-START domain protein [Triticum dicoccoides]	1	START:234-375	WKS1
+ACF33195.1	TdZav.v2.7BG363500	390	65.5	40.4	39.6	4.87e-126	wheat kinase-START domain protein [Triticum dicoccoides]	2	START:234-375	WKS1
+ACF33195.1	TdZav.v2.7AG028400	333	63.3	37.8	32.2	8.17e-104	wheat kinase-START domain protein [Triticum dicoccoides]	3	START:270-421	WKS1
+ACF33195.1	TdZav.v2.4AG359300	328	62.7	37.8	32.5	3.73e-102	wheat kinase-START domain protein [Triticum dicoccoides]	4	START:245-426	WKS1
+ACF33195.1	TdZav.v2.6BG007900	318	60.4	38.5	28.6	4.09e-97	wheat kinase-START domain protein [Triticum dicoccoides]	5	START:343-483	WKS1
+ACF33195.1	TdZav.v2.6AG004100	318	60.4	38.5	28.2	5.16e-97	wheat kinase-START domain protein [Triticum dicoccoides]	6	START:354-494	WKS1
+ACF33195.1	TdZav.v2.7AG107400	288	70.1	30.4	92.2	2.37e-93	wheat kinase-START domain protein [Triticum dicoccoides]	7	Pkinase:44-210,PK_Tyr_Ser-Thr:44-212	WKS1
+ACF33195.1	TdZav.v2.5BG382800	298	48.8	50.7	46.2	2.27e-91	wheat kinase-START domain protein [Triticum dicoccoides]	8	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WKS1
+ACF33195.1	TdZav.v2.5AG443700	285	51.2	44.4	94	2.89e-91	wheat kinase-START domain protein [Triticum dicoccoides]	9	PK_Tyr_Ser-Thr:44-299,Pkinase:45-299	WKS1
+ACF33195.1	TdZav.v2.2AG407400	295	49.5	49.3	52.5	4.13e-91	wheat kinase-START domain protein [Triticum dicoccoides]	10	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WKS1
+ACF33194.1	TdZav.v2.2AG407400	295	50.5	95.5	52.5	2.13e-95	wheat kinase-START domain protein splice variant WKS1.6 [Triticum dicoccoides]	1	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WKS1
+ACF33194.1	TdZav.v2.7AG107400	281	64.5	64.8	99.5	7.28e-95	wheat kinase-START domain protein splice variant WKS1.6 [Triticum dicoccoides]	2	Pkinase:44-210,PK_Tyr_Ser-Thr:44-212	WKS1
+ACF33194.1	TdZav.v2.5AG443700	284	51.5	91.9	99.3	9.81e-95	wheat kinase-START domain protein splice variant WKS1.6 [Triticum dicoccoides]	3	PK_Tyr_Ser-Thr:44-299,Pkinase:45-299	WKS1
+ACF33194.1	TdZav.v2.5BG382800	294	48.6	95.5	44.9	6.67e-94	wheat kinase-START domain protein splice variant WKS1.6 [Triticum dicoccoides]	4	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WKS1
+ACF33194.1	TdZav.v2.2AG407500	259	59.6	63.6	91.9	4e-86	wheat kinase-START domain protein splice variant WKS1.6 [Triticum dicoccoides]	5	Pkinase:42-233,PK_Tyr_Ser-Thr:42-231	WKS1
+ACF33194.1	TdZav.v2.3BG459200	265	49.3	89.6	45.3	1.79e-83	wheat kinase-START domain protein splice variant WKS1.6 [Triticum dicoccoides]	6	Pkinase:40-297,PK_Tyr_Ser-Thr:40-299,Pkinase:366-621,PK_Tyr_Ser-Thr:366-624	WKS1
+ACF33194.1	TdZav.v2.3AG407900	263	48.4	89.6	46.5	2.62e-82	wheat kinase-START domain protein splice variant WKS1.6 [Triticum dicoccoides]	7	Pkinase:39-311,PK_Tyr_Ser-Thr:39-313,PK_Tyr_Ser-Thr:380-638,Pkinase:381-635	WKS1
+ACF33194.1	TdZav.v2.1AG044900	229	46.6	86.6	100	2.14e-73	wheat kinase-START domain protein splice variant WKS1.6 [Triticum dicoccoides]	8	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WKS1
+ACF33194.1	TdZav.v2.5AG357300	220	50.7	63.9	99.5	5.08e-71	wheat kinase-START domain protein splice variant WKS1.6 [Triticum dicoccoides]	9	Pkinase:44-206,PK_Tyr_Ser-Thr:44-192	WKS1
+ACF33194.1	TdZav.v2.2BG058800	215	43.9	85.4	72.8	7.49e-67	wheat kinase-START domain protein splice variant WKS1.6 [Triticum dicoccoides]	10	Pkinase:103-366,PK_Tyr_Ser-Thr:103-368	WKS1
+ACF33192.1	TdZav.v2.2AG407400	295	50.5	64.9	52.5	5.32e-93	wheat kinase-START domain protein splice variant WKS1.5 [Triticum dicoccoides]	1	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WKS1
+ACF33192.1	TdZav.v2.7AG107400	281	64.5	44	99.5	1.17e-92	wheat kinase-START domain protein splice variant WKS1.5 [Triticum dicoccoides]	2	Pkinase:44-210,PK_Tyr_Ser-Thr:44-212	WKS1
+ACF33192.1	TdZav.v2.5AG443700	284	51.5	62.5	99.3	1.61e-92	wheat kinase-START domain protein splice variant WKS1.5 [Triticum dicoccoides]	3	PK_Tyr_Ser-Thr:44-299,Pkinase:45-299	WKS1
+ACF33192.1	TdZav.v2.5BG382800	293	48.6	64.9	44.9	1.65e-91	wheat kinase-START domain protein splice variant WKS1.5 [Triticum dicoccoides]	4	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WKS1
+ACF33192.1	TdZav.v2.2AG407500	259	59.6	43.2	91.9	5.48e-84	wheat kinase-START domain protein splice variant WKS1.5 [Triticum dicoccoides]	5	Pkinase:42-233,PK_Tyr_Ser-Thr:42-231	WKS1
+ACF33192.1	TdZav.v2.3BG459200	265	49.7	59.2	44.2	3.6e-81	wheat kinase-START domain protein splice variant WKS1.5 [Triticum dicoccoides]	6	Pkinase:40-297,PK_Tyr_Ser-Thr:40-299,Pkinase:366-621,PK_Tyr_Ser-Thr:366-624	WKS1
+ACF33192.1	TdZav.v2.3AG407900	262	48.7	59.2	45.4	5.16e-80	wheat kinase-START domain protein splice variant WKS1.5 [Triticum dicoccoides]	7	Pkinase:39-311,PK_Tyr_Ser-Thr:39-313,PK_Tyr_Ser-Thr:380-638,Pkinase:381-635	WKS1
+ACF33192.1	TdZav.v2.1AG044900	229	46.6	58.8	100	2.19e-71	wheat kinase-START domain protein splice variant WKS1.5 [Triticum dicoccoides]	8	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WKS1
+ACF33192.1	TdZav.v2.5AG357300	220	50.7	43.4	99.5	4.73e-69	wheat kinase-START domain protein splice variant WKS1.5 [Triticum dicoccoides]	9	Pkinase:44-206,PK_Tyr_Ser-Thr:44-192	WKS1
+ACF33192.1	TdZav.v2.2BG058800	215	43.9	58	72.8	6.58e-65	wheat kinase-START domain protein splice variant WKS1.5 [Triticum dicoccoides]	10	Pkinase:103-366,PK_Tyr_Ser-Thr:103-368	WKS1
+ACF33190.1	TdZav.v2.2AG407400	295	50.5	57.6	52.5	3.38e-92	wheat kinase-START domain protein splice variant WKS1.4 [Triticum dicoccoides]	1	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WKS1
+ACF33190.1	TdZav.v2.7AG107400	281	64.5	39	99.5	7.11e-92	wheat kinase-START domain protein splice variant WKS1.4 [Triticum dicoccoides]	2	Pkinase:44-210,PK_Tyr_Ser-Thr:44-212	WKS1
+ACF33190.1	TdZav.v2.5AG443700	284	51.5	55.4	99.3	9.86e-92	wheat kinase-START domain protein splice variant WKS1.4 [Triticum dicoccoides]	3	PK_Tyr_Ser-Thr:44-299,Pkinase:45-299	WKS1
+ACF33190.1	TdZav.v2.5BG382800	293	48.6	57.6	44.9	1.04e-90	wheat kinase-START domain protein splice variant WKS1.4 [Triticum dicoccoides]	4	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WKS1
+ACF33190.1	TdZav.v2.2AG407500	259	59.6	38.3	91.9	3.05e-83	wheat kinase-START domain protein splice variant WKS1.4 [Triticum dicoccoides]	5	Pkinase:42-233,PK_Tyr_Ser-Thr:42-231	WKS1
+ACF33190.1	TdZav.v2.3BG459200	265	49.7	52.5	44.2	2.05e-80	wheat kinase-START domain protein splice variant WKS1.4 [Triticum dicoccoides]	6	Pkinase:40-297,PK_Tyr_Ser-Thr:40-299,Pkinase:366-621,PK_Tyr_Ser-Thr:366-624	WKS1
+ACF33190.1	TdZav.v2.3AG407900	262	48.7	52.5	45.4	2.91e-79	wheat kinase-START domain protein splice variant WKS1.4 [Triticum dicoccoides]	7	Pkinase:39-311,PK_Tyr_Ser-Thr:39-313,PK_Tyr_Ser-Thr:380-638,Pkinase:381-635	WKS1
+ACF33190.1	TdZav.v2.7AG408700	265	63.2	36.7	27.6	3.03e-79	wheat kinase-START domain protein splice variant WKS1.4 [Triticum dicoccoides]	8	START:234-375	WKS1
+ACF33190.1	TdZav.v2.7BG363500	252	60.8	36.7	28.7	7.14e-75	wheat kinase-START domain protein splice variant WKS1.4 [Triticum dicoccoides]	9	START:234-375	WKS1
+ACF33190.1	TdZav.v2.1AG044900	229	46.6	52.2	100	1.05e-70	wheat kinase-START domain protein splice variant WKS1.4 [Triticum dicoccoides]	10	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WKS1
+ACF33189.1	TdZav.v2.2AG407400	295	50.5	58	52.5	3.01e-92	wheat kinase-START domain protein splice variant WKS1.3 [Triticum dicoccoides]	1	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WKS1
+ACF33189.1	TdZav.v2.7AG107400	281	64.5	39.3	99.5	6.37e-92	wheat kinase-START domain protein splice variant WKS1.3 [Triticum dicoccoides]	2	Pkinase:44-210,PK_Tyr_Ser-Thr:44-212	WKS1
+ACF33189.1	TdZav.v2.5AG443700	284	51.5	55.8	99.3	8.83e-92	wheat kinase-START domain protein splice variant WKS1.3 [Triticum dicoccoides]	3	PK_Tyr_Ser-Thr:44-299,Pkinase:45-299	WKS1
+ACF33189.1	TdZav.v2.5BG382800	293	48.6	58	44.9	9.3e-91	wheat kinase-START domain protein splice variant WKS1.3 [Triticum dicoccoides]	4	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WKS1
+ACF33189.1	TdZav.v2.2AG407500	259	59.6	38.6	91.9	2.74e-83	wheat kinase-START domain protein splice variant WKS1.3 [Triticum dicoccoides]	5	Pkinase:42-233,PK_Tyr_Ser-Thr:42-231	WKS1
+ACF33189.1	TdZav.v2.3BG459200	265	49.7	52.9	44.2	1.84e-80	wheat kinase-START domain protein splice variant WKS1.3 [Triticum dicoccoides]	6	Pkinase:40-297,PK_Tyr_Ser-Thr:40-299,Pkinase:366-621,PK_Tyr_Ser-Thr:366-624	WKS1
+ACF33189.1	TdZav.v2.3AG407900	262	48.7	52.9	45.4	2.62e-79	wheat kinase-START domain protein splice variant WKS1.3 [Triticum dicoccoides]	7	Pkinase:39-311,PK_Tyr_Ser-Thr:39-313,PK_Tyr_Ser-Thr:380-638,Pkinase:381-635	WKS1
+ACF33189.1	TdZav.v2.7AG408700	261	63.5	35.9	26.8	3.87e-78	wheat kinase-START domain protein splice variant WKS1.3 [Triticum dicoccoides]	8	START:234-375	WKS1
+ACF33189.1	TdZav.v2.7BG363500	249	61.1	35.9	27.9	9.08e-74	wheat kinase-START domain protein splice variant WKS1.3 [Triticum dicoccoides]	9	START:234-375	WKS1
+ACF33189.1	TdZav.v2.1AG044900	229	46.6	52.5	100	9.55e-71	wheat kinase-START domain protein splice variant WKS1.3 [Triticum dicoccoides]	10	PK_Tyr_Ser-Thr:45-248,Pkinase:46-250	WKS1
+ACF33188.1	TdZav.v2.7AG408700	397	68.6	44.1	37	1.02e-128	wheat kinase-START domain protein splice variant WKS1.2 [Triticum dicoccoides]	1	START:234-375	WKS1
+ACF33188.1	TdZav.v2.7BG363500	384	66.8	44.1	38.5	2.65e-124	wheat kinase-START domain protein splice variant WKS1.2 [Triticum dicoccoides]	2	START:234-375	WKS1
+ACF33188.1	TdZav.v2.7AG028400	327	67.1	36.6	30.7	6.22e-102	wheat kinase-START domain protein splice variant WKS1.2 [Triticum dicoccoides]	3	START:270-421	WKS1
+ACF33188.1	TdZav.v2.4AG359300	322	66	36.6	31.1	7.79e-100	wheat kinase-START domain protein splice variant WKS1.2 [Triticum dicoccoides]	4	START:245-426	WKS1
+ACF33188.1	TdZav.v2.6BG007900	321	64.7	36.9	27	1e-98	wheat kinase-START domain protein splice variant WKS1.2 [Triticum dicoccoides]	5	START:343-483	WKS1
+ACF33188.1	TdZav.v2.6AG004100	321	64.7	36.9	26.6	1.27e-98	wheat kinase-START domain protein splice variant WKS1.2 [Triticum dicoccoides]	6	START:354-494	WKS1
+ACF33188.1	TdZav.v2.2AG407400	295	50.5	51.4	52.5	2.11e-91	wheat kinase-START domain protein splice variant WKS1.2 [Triticum dicoccoides]	7	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WKS1
+ACF33188.1	TdZav.v2.7AG107400	281	64.5	34.8	99.5	4.19e-91	wheat kinase-START domain protein splice variant WKS1.2 [Triticum dicoccoides]	8	Pkinase:44-210,PK_Tyr_Ser-Thr:44-212	WKS1
+ACF33188.1	TdZav.v2.5AG443700	284	51.5	49.4	99.3	5.88e-91	wheat kinase-START domain protein splice variant WKS1.2 [Triticum dicoccoides]	9	PK_Tyr_Ser-Thr:44-299,Pkinase:45-299	WKS1
+ACF33188.1	TdZav.v2.5BG382800	293	48.6	51.4	44.9	6.47e-90	wheat kinase-START domain protein splice variant WKS1.2 [Triticum dicoccoides]	10	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WKS1
+ACF33187.1	TdZav.v2.7AG408700	418	63	47.6	45.2	9.55e-137	wheat kinase-START domain protein splice variant WKS1.1 [Triticum dicoccoides]	1	START:234-375	WKS1
+ACF33187.1	TdZav.v2.7BG363500	404	60.2	47.8	47.3	1.37e-131	wheat kinase-START domain protein splice variant WKS1.1 [Triticum dicoccoides]	2	START:234-375	WKS1
+ACF33187.1	TdZav.v2.7AG028400	342	66.4	37.4	32.5	1.58e-107	wheat kinase-START domain protein splice variant WKS1.1 [Triticum dicoccoides]	3	START:270-421	WKS1
+ACF33187.1	TdZav.v2.4AG359300	337	65.3	37.4	32.8	2.01e-105	wheat kinase-START domain protein splice variant WKS1.1 [Triticum dicoccoides]	4	START:245-426	WKS1
+ACF33187.1	TdZav.v2.6BG007900	335	64.9	37.2	28.1	7.85e-104	wheat kinase-START domain protein splice variant WKS1.1 [Triticum dicoccoides]	5	START:343-483	WKS1
+ACF33187.1	TdZav.v2.6AG004100	335	64.9	37.2	27.7	1e-103	wheat kinase-START domain protein splice variant WKS1.1 [Triticum dicoccoides]	6	START:354-494	WKS1
+ACF33187.1	TdZav.v2.2AG407400	295	50.5	49.6	52.5	3.73e-91	wheat kinase-START domain protein splice variant WKS1.1 [Triticum dicoccoides]	7	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WKS1
+ACF33187.1	TdZav.v2.7AG107400	281	64.5	33.6	99.5	7.27e-91	wheat kinase-START domain protein splice variant WKS1.1 [Triticum dicoccoides]	8	Pkinase:44-210,PK_Tyr_Ser-Thr:44-212	WKS1
+ACF33187.1	TdZav.v2.5AG443700	284	51.5	47.8	99.3	1.03e-90	wheat kinase-START domain protein splice variant WKS1.1 [Triticum dicoccoides]	9	PK_Tyr_Ser-Thr:44-299,Pkinase:45-299	WKS1
+ACF33187.1	TdZav.v2.5BG382800	293	48.6	49.6	44.9	1.14e-89	wheat kinase-START domain protein splice variant WKS1.1 [Triticum dicoccoides]	10	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WKS1
+ACF33183.1	TdZav.v2.7AG408700	392	60	47.8	45	9.69e-127	wheat kinase-START domain protein [Triticum dicoccoides]	1	START:234-375	WKS1
+ACF33183.1	TdZav.v2.7BG363500	390	65.5	40.4	39.6	4.87e-126	wheat kinase-START domain protein [Triticum dicoccoides]	2	START:234-375	WKS1
+ACF33183.1	TdZav.v2.7AG028400	333	63.3	37.8	32.2	8.17e-104	wheat kinase-START domain protein [Triticum dicoccoides]	3	START:270-421	WKS1
+ACF33183.1	TdZav.v2.4AG359300	328	62.7	37.8	32.5	3.73e-102	wheat kinase-START domain protein [Triticum dicoccoides]	4	START:245-426	WKS1
+ACF33183.1	TdZav.v2.6BG007900	318	60.4	38.5	28.6	4.09e-97	wheat kinase-START domain protein [Triticum dicoccoides]	5	START:343-483	WKS1
+ACF33183.1	TdZav.v2.6AG004100	318	60.4	38.5	28.2	5.16e-97	wheat kinase-START domain protein [Triticum dicoccoides]	6	START:354-494	WKS1
+ACF33183.1	TdZav.v2.7AG107400	288	70.1	30.4	92.2	2.37e-93	wheat kinase-START domain protein [Triticum dicoccoides]	7	Pkinase:44-210,PK_Tyr_Ser-Thr:44-212	WKS1
+ACF33183.1	TdZav.v2.5BG382800	298	48.8	50.7	46.2	2.27e-91	wheat kinase-START domain protein [Triticum dicoccoides]	8	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WKS1
+ACF33183.1	TdZav.v2.5AG443700	285	51.2	44.4	94	2.89e-91	wheat kinase-START domain protein [Triticum dicoccoides]	9	PK_Tyr_Ser-Thr:44-299,Pkinase:45-299	WKS1
+ACF33183.1	TdZav.v2.2AG407400	295	49.5	49.3	52.5	4.13e-91	wheat kinase-START domain protein [Triticum dicoccoides]	10	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WKS1
+ACF33182.1	TdZav.v2.7AG408700	418	63	47.6	45.2	9.55e-137	wheat kinase-START domain protein [Triticum dicoccoides]	1	START:234-375	WKS1
+ACF33182.1	TdZav.v2.7BG363500	404	60.2	47.8	47.3	1.37e-131	wheat kinase-START domain protein [Triticum dicoccoides]	2	START:234-375	WKS1
+ACF33182.1	TdZav.v2.7AG028400	342	66.4	37.4	32.5	1.58e-107	wheat kinase-START domain protein [Triticum dicoccoides]	3	START:270-421	WKS1
+ACF33182.1	TdZav.v2.4AG359300	337	65.3	37.4	32.8	2.01e-105	wheat kinase-START domain protein [Triticum dicoccoides]	4	START:245-426	WKS1
+ACF33182.1	TdZav.v2.6BG007900	335	64.9	37.2	28.1	7.85e-104	wheat kinase-START domain protein [Triticum dicoccoides]	5	START:343-483	WKS1
+ACF33182.1	TdZav.v2.6AG004100	335	64.9	37.2	27.7	1e-103	wheat kinase-START domain protein [Triticum dicoccoides]	6	START:354-494	WKS1
+ACF33182.1	TdZav.v2.2AG407400	295	50.5	49.6	52.5	3.73e-91	wheat kinase-START domain protein [Triticum dicoccoides]	7	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:413-591,PK_Tyr_Ser-Thr:413-591	WKS1
+ACF33182.1	TdZav.v2.7AG107400	281	64.5	33.6	99.5	7.27e-91	wheat kinase-START domain protein [Triticum dicoccoides]	8	Pkinase:44-210,PK_Tyr_Ser-Thr:44-212	WKS1
+ACF33182.1	TdZav.v2.5AG443700	284	51.5	47.8	99.3	1.03e-90	wheat kinase-START domain protein [Triticum dicoccoides]	9	PK_Tyr_Ser-Thr:44-299,Pkinase:45-299	WKS1
+ACF33182.1	TdZav.v2.5BG382800	293	48.6	49.6	44.9	1.14e-89	wheat kinase-START domain protein [Triticum dicoccoides]	10	Pkinase:44-302,PK_Tyr_Ser-Thr:44-305,Pkinase:366-626,PK_Tyr_Ser-Thr:369-629	WKS1

@@ -1,0 +1,60 @@
+stage	tool_or_input	version_or_release	parameters_or_quantity	evidence
+01	HiFi	all adapter-filtered	48312716 reads, 632576068109 bp	filter metrics
+01	HiFi	>=12kb after filter	26429790 reads, 481521002061 bp	filter metrics
+01	ONT	all	13244018 reads, 327421757421 bp	seqkit summary
+01	ONT	>=10kb	7036784 reads, 305391143425 bp	seqkit summary
+01	ONT	>=30kb	3792428 reads, 245861420911 bp	seqkit summary
+01	SeqKit	2.14.0	seq -m 12000 or 30000	installed binary
+01	stage1_scan_filter_hifi	C++17 source	16-mer seed, both strands, <=1 edit, NGB00972.1 and NGB00973.1	source
+01	yak	0.1-r69-dirty	count -k 21 or 31 -b 37, survey PE	installed binary and workflow
+02	hifiasm	0.25.0-r726	-t 104 -f38 -l0 --hg-size 10500m --hom-cov 46 --telo-m CCCTAAA --ul-rate 0.12 --ul-cut 30000 --ul ONT_ge10k clean_HiFi_ge12k	successful command log
+02	minimap2	2.31-r1302	organelle segments <500000 bp, >=95% coverage at >=98% identity, no telomeric run of 10	installed binary and source
+03	meryl	1.4.2	k=31 unique anchors, k=15 downweighted repeats, k=21 survey	installed binary
+03	Chromap	0.2.4-r467	Hi-C preset, downstream MAPQ >=10 and >=50 anchor bp	program and filter script
+03	Hi-C	query names	725236846 input, 272590508 retained pairs	pair audit
+03	YaHS	1.2.2	--file-type BAM -e GATC -q 1 --telo-motif CCCTAAA --no-contig-ec	successful command log
+03	Hphase port	project snapshot	CDS identity >=0.985, abs(rho)>=0.75, 30 genes, span>=10Mb, dominance>=0.8	source
+03	Bowtie2	2.3.5.1	100kb bins, hits>=10, normalized ratio>=2, >=3 bins	CENH3 pipeline
+04	Winnowmap	2.03	-W gf.repetitive.txt -ax map-pb -I 16G	installed binary and workflow
+04	SAMtools	1.24	coordinate sort, merge, CSI index	assembly node
+04	abPOA	1.5.7	anchored local consensus	installed package
+04	miniasm	0.3-r179	local OLC	assembly environment binary
+04	Racon	1.5.0	local consensus polishing	assembly environment binary
+04	mosdepth	0.3.14	-n -F 3844 --by bins.bed	validation script
+04	Hphase	code_m85 port	1kb windows, 20kb context, 2kb anchors, competitive MAPQ>=20	source
+04	minimap2	2.31-r1302	-x map-ont -k 17 -w 15 -f 100 -c --secondary=no -K 2G -I 24G -t 76	command log
+05	NextPolish2	0.1.0-b511b59	HiFi BAM, survey k21 and k31, nondecreasing support and gap guard	installed binary
+05	Merqury	1.3	survey k=21, sum absent and total occurrences within each scope	conda metadata
+05	Compleasm	0.2.10	poales_odb12, 2025-04-11, 6282 markers, offline	genome and protein summaries
+06	HiTE precomputed library	confident_TE.cons.fa	5328 entries, no de novo discovery	library count
+06	RepeatMasker	4.2.2	-gff -lib lib.fa, whole chromosomes	combined tbl
+06	RMBlast	2.14.1+	rmblastn	combined tbl
+06	TRASH	f7d53a0	--par 1 --randomseed 47, Rscript 4.5.2, 100kb overlap	installed checkout and wrapper
+06	TRF-mod	3e891db	-a 2 -b 7 -g 7 -A 80 -G 10 -s 30 -p 500 -l 12	installed checkout and wrapper
+06	EviAnn	2.0.2	-g genome.fa -r pairs -e est.fa -p proteins.fa -s swiss.fa -f	execution script
+06	Local PE RNA	10 libraries	584101698 fragments, primary ends tallied separately	BAM read audit
+06	WEW_new.fa.transcripts.fasta	reheadered transcripts	217202 sequences from 153 public and 10 local libraries	FASTA headers
+06	Triticeae_protein.fasta	local snapshot	1283683 sequences	FASTA headers
+06	Swiss-Prot	local snapshot	571864 sequences	FASTA headers
+06	HISAT2	2.2.1	--min-intronlen 20 --max-intronlen 500000	packaged RNA environment
+06	SAMtools	1.15.1	RNA reverse workers, -m 1G	packaged RNA environment
+06	StringTie	2.2.1	FPKM >0.25 or TPM >0.25	EviAnn executable
+06	gffcompare	0.12.6	-STC	EviAnn executable
+06	minimap2	2.29-r1283	-I 16G -a -u f -x splice:hq	installed RNA environment
+06	miniprot	0.15-r270	EviAnn embedded binary	installed binary
+06	Helixer	0.3.8	land_plant_v0.3_a_0080.h5, subsequence length 64152, batch attempts 16/8/4	offline launcher
+06	HelixerPost	0.4.0	4 postprocessing threads	offline launcher
+06	T-CAR	0.6.2	monocot neural reconcile, two folds, bidirectional coupling, qc, donor length 30..8192 aa	project workflow
+06	miniprot	0.18-r281	--gff, external and reciprocal hints	assembly binary
+06	DIAMOND	2.1.13	--id 50 --query-cover 70 --subject-cover 70 -e 1e-10 -k 1	T-CAR homology QC
+07	featureCounts	2.1.1	-F SAF -p --countReadPairs -B -C -s 0 -T 8, exon and CDS separately	execution log
+07	DIAMOND	2.1.12	--sensitive -e 1e-10, reciprocal unique best, no tied top genes	quantification environment
+07	Pfam-A	35.0	domain-specific gathering thresholds, selected models including PF00931	InterProScan distribution
+07	HMMER	3.4	hmmsearch --cut_ga --cpu 8	installed binary
+07	minimap2	2.31-r1302	-cx splice:hq -uf, old genome and opposite-subgenome searches	command log
+07	SciPy	1.16.2	exact binomial, rank and permutation analyses, FDR	local environment
+07	scikit-learn	1.7.2	KMeans k=12, n_init=20, random_state=14	local environment
+07	NumPy	2.3.5	arrays and linear transformations	local environment
+07	pandas	2.2.3	table processing	local environment
+07	Matplotlib	3.10.6	SVG, editable PDF text, PNG at 300 dpi	local environment
+08	pigz	2.8	-n, stream compression and gzip integrity tests	packaging host

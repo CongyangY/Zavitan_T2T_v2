@@ -1,0 +1,14 @@
+set	genes	TPM1	TPM10	TPM10_Tau08	Helixer	no_old_hit	weak_old_CDS	NB50	NLR
+HC	58243	43443	27561	8294	6622	38	29	935	38
+Helixer	6622	2832	1547	560	6622	21	5	228	7
+no_old_hit	38	28	17	5	21	38	1	0	0
+no_old_hit_and_weak_CDS	1	0	0	0	0	1	1	0	0
+all_regions	30	20	14	4	2	1	12	0	0
+attached_scaffold	8	5	4	0	1	0	0	0	0
+end_overhang	12	10	7	2	0	1	12	0	0
+internal	10	5	3	2	1	0	0	0	0
+junction	2	1	1	0	1	0	0	0	0
+attached_scaffold_intersect	8	5	4	0	1	0	0	0	0
+end_overhang_intersect	12	10	7	2	0	1	12	0	0
+internal_intersect	1	0	0	0	0	0	0	0	0
+junction_intersect	0	0	0	0	0	0	0	0	0

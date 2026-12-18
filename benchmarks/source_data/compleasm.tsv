@@ -1,0 +1,4 @@
+target	scope	lineage	complete_markers	total_markers	complete_pct	single	duplicated	fragmented	interspaced	missing	survey_k21_QV	kmer_completeness_pct
+TdZav_T2T_v2	14chr+unplaced	poales_odb12	6264	6282	99.7135	231	6033	4	0	14	44.2127	99.0684
+WEW_new_NG2026	14chr	poales_odb12	6263	6282	99.6975	241	6022	4	0	15	46.9034	98.9544
+HC_pep	proteins	poales_odb12	6181	6282	98.3922	197	5984	12	.	89	.	.

@@ -1,0 +1,58 @@
+==================================================
+file name: HiTE.fa                  
+sequences:            14
+total length: 10438801680 bp  (10438779780 bp excl N/X-runs)
+GC level:         46.09 %
+bases masked: 9274976075 bp ( 88.85 %)
+==================================================
+               number of      length   percentage
+               elements*    occupied  of sequence
+--------------------------------------------------
+Retroelements         2402628   6906555020 bp   66.16 %
+   SINEs:               48614      7373865 bp    0.07 %
+   Penelope:                0            0 bp    0.00 %
+   LINEs:              185322    153290710 bp    1.47 %
+    CRE/SLACS               0            0 bp    0.00 %
+     L2/CR1/Rex             0            0 bp    0.00 %
+     R1/LOA/Jockey       3642       260505 bp    0.00 %
+     R2/R4/NeSL             0            0 bp    0.00 %
+     RTE/Bov-B            863       590879 bp    0.01 %
+     L1/CIN4           180226    152366755 bp    1.46 %
+   LTR elements:      2168692   6745890445 bp   64.62 %
+     BEL/Pao                0            0 bp    0.00 %
+     Ty1/Copia         531412   1708408999 bp   16.37 %
+     Gypsy/DIRS1      1463583   4732743745 bp   45.34 %
+       Retroviral       21102      9822182 bp    0.09 %
+
+DNA transposons       2530598   1874117085 bp   17.95 %
+   hobo-Activator      244926     47634209 bp    0.46 %
+   Tc1-IS630-Pogo      393721    246471741 bp    2.36 %
+   En-Spm                   0            0 bp    0.00 %
+   MULE-MuDR            33210     17450943 bp    0.17 %
+   PiggyBac                 0            0 bp    0.00 %
+   Tourist/Harbinger    261487    123954273 bp    1.19 %
+   Other (Mirage,         135        32992 bp    0.00 %
+    P-element, Transib)
+
+Rolling-circles        546890    238210657 bp    2.28 %
+
+Unclassified:          273132    201598298 bp    1.93 %
+
+Total interspersed repeats:   8982270403 bp   86.05 %
+
+
+Small RNA:              47707      7204757 bp    0.07 %
+
+Satellites:                 0            0 bp    0.00 %
+Simple repeats:        469544     51874870 bp    0.50 %
+Low complexity:         48036      2620145 bp    0.03 %
+==================================================
+
+* most repeats fragmented by insertions or deletions
+  have been counted as one element
+                                                      
+
+RepeatMasker version 4.2.2 , default mode                                         
+run with rmblastn version 2.14.1+
+The query was compared to classified sequences in "lib.fa"
+FamDB: 

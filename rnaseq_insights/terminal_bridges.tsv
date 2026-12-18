@@ -1,0 +1,3 @@
+chromosome	side	bridged_scaffold	scaffold_bp	strand	junction_status	supporting_reads	ont_reads	hifi_reads	inserted_bp	trimmed_overlap_bp	left_trimmed_bp
+chr2A	right	ptg001120l	163034	-	gapless_anchored_poa	31	31	0	325	300	3
+chr5A	right	ptg000394l	1054952	+	gapless_anchored_poa	6	7	0	3065	6197	0

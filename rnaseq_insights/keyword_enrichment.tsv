@@ -1,0 +1,197 @@
+set	term	pattern	hits	annotated	bg_hits	background	OR	p	q
+M01	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	16	1868	230	30626	1.15233847	0.329964221	0.910887144
+M01	ribosome	ribosom	4	1868	639	30626	0.0950390321	1	1
+M01	transcription	transcription|MADS.box|homeobox	53	1868	1338	30626	0.624312742	0.999840003	1
+M01	transport	transporter|channel|permease	130	1868	1205	30626	1.92618621	1.57324516e-10	2.56963376e-09
+M01	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	14	1868	336	30626	0.666854275	0.95223854	1
+M01	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	4	1868	26	30626	2.80296528	0.0706501779	0.261272356
+M01	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	7	1868	97	30626	1.1981372	0.379752643	1
+M01	kinase	kinase	162	1868	2155	30626	1.27525178	0.00313773163	0.0170832056
+M01	defense	resistance|defensin|pathogenesis|chitinase|immune	40	1868	528	30626	1.26762205	0.0932991066	0.319760376
+M01	metabolism	synthase|dehydrogenase|reductase|transferase	334	1868	4404	30626	1.32072563	8.65903467e-06	7.71441271e-05
+M01	oxidative	peroxidase|oxidase|catalase	39	1868	578	30626	1.11635869	0.278896641	0.815876742
+M01	P450	cytochrome P450	41	1868	289	30626	2.57982856	4.31633325e-07	4.45263851e-06
+M01	ubiquitin	ubiquitin|proteasome	17	1868	776	30626	0.33879988	0.999999952	1
+M01	RNA	RNA.binding|RNA helicase|splicing	5	1868	325	30626	0.238509796	0.999987914	1
+M02	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	0	3281	230	30626	0	1	1
+M02	ribosome	ribosom	2	3281	639	30626	0.0255735203	1	1
+M02	transcription	transcription|MADS.box|homeobox	183	3281	1338	30626	1.33943977	0.000303422168	0.00205071534
+M02	transport	transporter|channel|permease	175	3281	1205	30626	1.43947043	1.73666921e-05	0.000141827986
+M02	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	18	3281	336	30626	0.468841615	0.999826389	1
+M02	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	0	3281	26	30626	0	1	1
+M02	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	3	3281	97	30626	0.26531811	0.998674382	1
+M02	kinase	kinase	373	3281	2155	30626	1.84000308	5.76897159e-22	2.82679608e-20
+M02	defense	resistance|defensin|pathogenesis|chitinase|immune	110	3281	528	30626	2.2346429	5.47536169e-12	1.1924121e-10
+M02	metabolism	synthase|dehydrogenase|reductase|transferase	516	3281	4404	30626	1.12590248	0.0112873606	0.0526874047
+M02	oxidative	peroxidase|oxidase|catalase	94	3281	578	30626	1.63690172	2.63232771e-05	0.000198437012
+M02	P450	cytochrome P450	61	3281	289	30626	2.2531015	1.69500015e-07	1.95423547e-06
+M02	ubiquitin	ubiquitin|proteasome	93	3281	776	30626	1.13877167	0.135981816	0.444207265
+M02	RNA	RNA.binding|RNA helicase|splicing	10	3281	325	30626	0.262334221	0.99999994	1
+M03	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	4	3299	230	30626	0.145573207	0.999999985	1
+M03	ribosome	ribosom	12	3299	639	30626	0.155462362	1	1
+M03	transcription	transcription|MADS.box|homeobox	137	3299	1338	30626	0.942515751	0.75242455	1
+M03	transport	transporter|channel|permease	89	3299	1205	30626	0.651184973	0.999980055	1
+M03	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	15	3299	336	30626	0.384276071	0.999990675	1
+M03	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	1	3299	26	30626	0.331134021	0.948419335	1
+M03	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	9	3299	97	30626	0.846749793	0.730080033	1
+M03	kinase	kinase	207	3299	2155	30626	0.872200665	0.969124417	1
+M03	defense	resistance|defensin|pathogenesis|chitinase|immune	42	3299	528	30626	0.712186857	0.987920404	1
+M03	metabolism	synthase|dehydrogenase|reductase|transferase	357	3299	4404	30626	0.698031979	1	1
+M03	oxidative	peroxidase|oxidase|catalase	28	3299	578	30626	0.416751063	0.999999902	1
+M03	P450	cytochrome P450	13	3299	289	30626	0.387748419	0.999961921	1
+M03	ubiquitin	ubiquitin|proteasome	186	3299	776	30626	2.70766224	2.17060659e-26	1.41812964e-24
+M03	RNA	RNA.binding|RNA helicase|splicing	65	3299	325	30626	2.09237786	6.43432872e-07	6.30564214e-06
+M04	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	0	2101	230	30626	0	1	1
+M04	ribosome	ribosom	9	2101	639	30626	0.190487572	1	1
+M04	transcription	transcription|MADS.box|homeobox	120	2101	1338	30626	1.35807412	0.0015517954	0.0092167242
+M04	transport	transporter|channel|permease	119	2101	1205	30626	1.51698667	3.84452996e-05	0.000269117097
+M04	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	11	2101	336	30626	0.456680162	0.998614959	1
+M04	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	1	2101	26	30626	0.542857143	0.842536427	1
+M04	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	2	2101	97	30626	0.285148316	0.991807679	1
+M04	kinase	kinase	185	2101	2155	30626	1.30153635	0.0008244895	0.00521290136
+M04	defense	resistance|defensin|pathogenesis|chitinase|immune	35	2101	528	30626	0.96326303	0.609027177	1
+M04	metabolism	synthase|dehydrogenase|reductase|transferase	272	2101	4404	30626	0.877930428	0.97686965	1
+M04	oxidative	peroxidase|oxidase|catalase	15	2101	578	30626	0.3571386	0.999998867	1
+M04	P450	cytochrome P450	26	2101	289	30626	1.3464877	0.0957369422	0.319760376
+M04	ubiquitin	ubiquitin|proteasome	71	2101	776	30626	1.38016281	0.00830433653	0.0417346144
+M04	RNA	RNA.binding|RNA helicase|splicing	15	2101	325	30626	0.654478397	0.963667823	1
+M05	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	2	1755	230	30626	0.143328229	0.999981744	1
+M05	ribosome	ribosom	33	1755	639	30626	0.893834593	0.756807128	1
+M05	transcription	transcription|MADS.box|homeobox	105	1755	1338	30626	1.42642483	0.000676935285	0.00442264386
+M05	transport	transporter|channel|permease	48	1755	1205	30626	0.673555784	0.997850232	1
+M05	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	56	1755	336	30626	3.36562684	5.89134689e-13	1.92450665e-11
+M05	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	1	1755	26	30626	0.657833523	0.784533404	1
+M05	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	1	1755	97	30626	0.170889158	0.996763929	1
+M05	kinase	kinase	128	1755	2155	30626	1.04187567	0.346150954	0.942299818
+M05	defense	resistance|defensin|pathogenesis|chitinase|immune	43	1755	528	30626	1.47003324	0.013411762	0.0597433034
+M05	metabolism	synthase|dehydrogenase|reductase|transferase	246	1755	4404	30626	0.968917615	0.682789934	1
+M05	oxidative	peroxidase|oxidase|catalase	45	1755	578	30626	1.39913104	0.023578733	0.0983283332
+M05	P450	cytochrome P450	25	1755	289	30626	1.56589376	0.0269766447	0.110154633
+M05	ubiquitin	ubiquitin|proteasome	21	1755	776	30626	0.451000252	0.999982365	1
+M05	RNA	RNA.binding|RNA helicase|splicing	3	1755	325	30626	0.151817621	0.999999073	1
+M06	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	1	1640	230	30626	0.0766177054	0.999996971	1
+M06	ribosome	ribosom	9	1640	639	30626	0.248366471	0.999999962	1
+M06	transcription	transcription|MADS.box|homeobox	37	1640	1338	30626	0.491174072	0.99999904	1
+M06	transport	transporter|channel|permease	126	1640	1205	30626	2.15246638	4.41395311e-13	1.73026962e-11
+M06	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	50	1640	336	30626	3.15564938	6.14410192e-11	1.09476725e-09
+M06	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	0	1640	26	30626	0	1	1
+M06	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	26	1640	97	30626	6.56046564	5.11734522e-12	1.1924121e-10
+M06	kinase	kinase	147	1640	2155	30626	1.32282858	0.00139502076	0.00854450217
+M06	defense	resistance|defensin|pathogenesis|chitinase|immune	16	1640	528	30626	0.547914101	0.996304222	1
+M06	metabolism	synthase|dehydrogenase|reductase|transferase	201	1640	4404	30626	0.823625436	0.995360069	1
+M06	oxidative	peroxidase|oxidase|catalase	37	1640	578	30626	1.21360365	0.150504562	0.483588428
+M06	P450	cytochrome P450	10	1640	289	30626	0.631242166	0.949572819	1
+M06	ubiquitin	ubiquitin|proteasome	20	1640	776	30626	0.461003331	0.999955849	1
+M06	RNA	RNA.binding|RNA helicase|splicing	5	1640	325	30626	0.273948777	0.999905301	1
+M07	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	1	2090	230	30626	0.0591725006	0.999999918	1
+M07	ribosome	ribosom	9	2090	639	30626	0.191569987	1	1
+M07	transcription	transcription|MADS.box|homeobox	104	2090	1338	30626	1.15859966	0.0900249996	0.315087498
+M07	transport	transporter|channel|permease	94	2090	1205	30626	1.16251856	0.0962543989	0.319760376
+M07	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	35	2090	336	30626	1.59763481	0.00855985037	0.0419432668
+M07	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	9	2090	26	30626	7.25530712	3.39485863e-05	0.00024644159
+M07	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	9	2090	97	30626	1.39810406	0.216441323	0.652653836
+M07	kinase	kinase	82	2090	2155	30626	0.521302633	1	1
+M07	defense	resistance|defensin|pathogenesis|chitinase|immune	38	2090	528	30626	1.05993953	0.390478952	1
+M07	metabolism	synthase|dehydrogenase|reductase|transferase	309	2090	4404	30626	1.0355227	0.301924378	0.857640263
+M07	oxidative	peroxidase|oxidase|catalase	50	2090	578	30626	1.30013369	0.0506947041	0.19872324
+M07	P450	cytochrome P450	32	2090	289	30626	1.71094297	0.00483893532	0.025633279
+M07	ubiquitin	ubiquitin|proteasome	57	2090	776	30626	1.08472307	0.299624772	0.857640263
+M07	RNA	RNA.binding|RNA helicase|splicing	18	2090	325	30626	0.79880334	0.85052655	1
+M08	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	1	5368	230	30626	0.0203646252	1	1
+M08	ribosome	ribosom	374	5368	639	30626	7.06310365	2.370299e-122	2.32289302e-120
+M08	transcription	transcription|MADS.box|homeobox	208	5368	1338	30626	0.860709337	0.977757205	1
+M08	transport	transporter|channel|permease	112	5368	1205	30626	0.471117573	1	1
+M08	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	43	5368	336	30626	0.688038584	0.992798816	1
+M08	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	1	5368	26	30626	0.188060369	0.993346569	1
+M08	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	21	5368	97	30626	1.30132489	0.173569973	0.548705074
+M08	kinase	kinase	255	5368	2155	30626	0.613121352	1	1
+M08	defense	resistance|defensin|pathogenesis|chitinase|immune	45	5368	528	30626	0.433633254	0.999999999	1
+M08	metabolism	synthase|dehydrogenase|reductase|transferase	683	5368	4404	30626	0.843794415	0.999947304	1
+M08	oxidative	peroxidase|oxidase|catalase	58	5368	578	30626	0.519630595	0.999999881	1
+M08	P450	cytochrome P450	12	5368	289	30626	0.202055524	1	1
+M08	ubiquitin	ubiquitin|proteasome	124	5368	776	30626	0.892385338	0.885207539	1
+M08	RNA	RNA.binding|RNA helicase|splicing	109	5368	325	30626	2.40291599	1.98154123e-12	5.54831545e-11
+M09	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	0	1790	230	30626	0	1	1
+M09	ribosome	ribosom	4	1790	639	30626	0.0994647785	1	1
+M09	transcription	transcription|MADS.box|homeobox	85	1790	1338	30626	1.09745058	0.224353934	0.666263197
+M09	transport	transporter|channel|permease	84	1790	1205	30626	1.21733338	0.0534974735	0.205598133
+M09	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	24	1790	336	30626	1.24244272	0.181327908	0.564131269
+M09	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	0	1790	26	30626	0	1	1
+M09	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	3	1790	97	30626	0.51331722	0.927828655	1
+M09	kinase	kinase	148	1790	2155	30626	1.20488522	0.0218774149	0.0932168114
+M09	defense	resistance|defensin|pathogenesis|chitinase|immune	69	1790	528	30626	2.47868886	3.50104112e-10	4.90145757e-09
+M09	metabolism	synthase|dehydrogenase|reductase|transferase	299	1790	4404	30626	1.20815335	0.00251739416	0.0145120369
+M09	oxidative	peroxidase|oxidase|catalase	76	1790	578	30626	2.50268936	3.32814202e-11	6.52315836e-10
+M09	P450	cytochrome P450	27	1790	289	30626	1.67024893	0.0112901582	0.0526874047
+M09	ubiquitin	ubiquitin|proteasome	49	1790	776	30626	1.08819893	0.307159612	0.860046913
+M09	RNA	RNA.binding|RNA helicase|splicing	9	1790	325	30626	0.456080001	0.996953163	1
+M10	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	0	2866	230	30626	0	1	1
+M10	ribosome	ribosom	62	2866	639	30626	1.04168222	0.40113189	1
+M10	transcription	transcription|MADS.box|homeobox	142	2866	1338	30626	1.15782663	0.0608558531	0.229379754
+M10	transport	transporter|channel|permease	64	2866	1205	30626	0.532865907	0.999999956	1
+M10	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	16	2866	336	30626	0.481403509	0.999461254	1
+M10	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	0	2866	26	30626	0	1	1
+M10	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	10	2866	97	30626	1.1137271	0.423182025	1
+M10	kinase	kinase	190	2866	2155	30626	0.932052701	0.8243889	1
+M10	defense	resistance|defensin|pathogenesis|chitinase|immune	35	2866	528	30626	0.683783495	0.990397387	1
+M10	metabolism	synthase|dehydrogenase|reductase|transferase	368	2866	4404	30626	0.865948656	0.994219563	1
+M10	oxidative	peroxidase|oxidase|catalase	21	2866	578	30626	0.360494489	0.999999975	1
+M10	P450	cytochrome P450	5	2866	289	30626	0.169078083	0.999999984	1
+M10	ubiquitin	ubiquitin|proteasome	109	2866	776	30626	1.60590923	1.18544873e-05	0.000101020848
+M10	RNA	RNA.binding|RNA helicase|splicing	54	2866	325	30626	1.94790644	2.42390013e-05	0.000190033771
+M11	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	20	1559	230	30626	1.7857607	0.0141537486	0.0616474383
+M11	ribosome	ribosom	16	1559	639	30626	0.473430987	0.999660565	1
+M11	transcription	transcription|MADS.box|homeobox	89	1559	1338	30626	1.348454	0.00610926456	0.0315109435
+M11	transport	transporter|channel|permease	56	1559	1205	30626	0.905301668	0.780467637	1
+M11	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	43	1559	336	30626	2.78549173	2.91318143e-08	3.80655707e-07
+M11	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	1	1559	26	30626	0.745622593	0.743072307	1
+M11	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	4	1559	97	30626	0.801410642	0.733834851	1
+M11	kinase	kinase	118	1559	2155	30626	1.08660836	0.212480943	0.650722889
+M11	defense	resistance|defensin|pathogenesis|chitinase|immune	26	1559	528	30626	0.96507642	0.597956743	1
+M11	metabolism	synthase|dehydrogenase|reductase|transferase	291	1559	4404	30626	1.39237173	1.00694053e-06	9.3981116e-06
+M11	oxidative	peroxidase|oxidase|catalase	67	1559	578	30626	2.50947257	3.35945461e-10	4.90145757e-09
+M11	P450	cytochrome P450	22	1559	289	30626	1.54393865	0.0399554823	0.159821929
+M11	ubiquitin	ubiquitin|proteasome	11	1559	776	30626	0.26289203	0.99999999	1
+M11	RNA	RNA.binding|RNA helicase|splicing	5	1559	325	30626	0.289042391	0.999807165	1
+M12	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	185	3009	230	30626	40.1386528	4.15386134e-143	8.14156824e-141
+M12	ribosome	ribosom	105	3009	639	30626	1.83378409	1.03520162e-07	1.26812198e-06
+M12	transcription	transcription|MADS.box|homeobox	75	3009	1338	30626	0.533389356	0.999999995	1
+M12	transport	transporter|channel|permease	108	3009	1205	30626	0.900000848	0.859408183	1
+M12	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	11	3009	336	30626	0.308115154	0.999998953	1
+M12	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	8	3009	26	30626	4.08737828	0.0026558518	0.0148727701
+M12	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	2	3009	97	30626	0.192687239	0.99949787	1
+M12	kinase	kinase	160	3009	2155	30626	0.721269654	0.999975529	1
+M12	defense	resistance|defensin|pathogenesis|chitinase|immune	29	3009	528	30626	0.528857715	0.999897535	1
+M12	metabolism	synthase|dehydrogenase|reductase|transferase	528	3009	4404	30626	1.3035341	2.0497436e-07	2.23194303e-06
+M12	oxidative	peroxidase|oxidase|catalase	48	3009	578	30626	0.82849114	0.907438109	1
+M12	P450	cytochrome P450	15	3009	289	30626	0.499959774	0.998589469	1
+M12	ubiquitin	ubiquitin|proteasome	18	3009	776	30626	0.213243953	1	1
+M12	RNA	RNA.binding|RNA helicase|splicing	27	3009	325	30626	0.830050774	0.845998313	1
+switch	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	0	7	76	13678	0	1	1
+switch	ribosome	ribosom	0	7	204	13678	0	1	1
+switch	transcription	transcription|MADS.box|homeobox	0	7	668	13678	0	1	1
+switch	transport	transporter|channel|permease	0	7	576	13678	0	1	1
+switch	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	1	7	167	13678	13.5592369	0.0824156075	0.293699256
+switch	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	0	7	11	13678	0	1	1
+switch	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	0	7	46	13678	0	1	1
+switch	kinase	kinase	0	7	981	13678	0	1	1
+switch	defense	resistance|defensin|pathogenesis|chitinase|immune	1	7	164	13678	13.8118609	0.0809881485	0.293699256
+switch	metabolism	synthase|dehydrogenase|reductase|transferase	0	7	1919	13678	0	1	1
+switch	oxidative	peroxidase|oxidase|catalase	0	7	264	13678	0	1	1
+switch	P450	cytochrome P450	0	7	128	13678	0	1	1
+switch	ubiquitin	ubiquitin|proteasome	0	7	352	13678	0	1	1
+switch	RNA	RNA.binding|RNA helicase|splicing	0	7	135	13678	0	1	1
+robust	photosynthesis	photosystem|photosynthe|chlorophyll|light.harvesting|rubisco	0	1	76	13678	0	1	1
+robust	ribosome	ribosom	0	1	204	13678	0	1	1
+robust	transcription	transcription|MADS.box|homeobox	0	1	668	13678	0	1	1
+robust	transport	transporter|channel|permease	0	1	576	13678	0	1	1
+robust	cell_wall	cell wall|cellulose|pectin|expansin|xyloglucan	0	1	167	13678	0	1	1
+robust	storage	globulin|gliadin|glutenin|starch|seed storage|oleosin	0	1	11	13678	0	1	1
+robust	meiosis_flower	meio|flower|floral|anther|pollen|sporogenesis	0	1	46	13678	0	1	1
+robust	kinase	kinase	0	1	981	13678	0	1	1
+robust	defense	resistance|defensin|pathogenesis|chitinase|immune	1	1	164	13678	inf	0.011990057	0.054652353
+robust	metabolism	synthase|dehydrogenase|reductase|transferase	0	1	1919	13678	0	1	1
+robust	oxidative	peroxidase|oxidase|catalase	0	1	264	13678	0	1	1
+robust	P450	cytochrome P450	0	1	128	13678	0	1	1
+robust	ubiquitin	ubiquitin|proteasome	0	1	352	13678	0	1	1
+robust	RNA	RNA.binding|RNA helicase|splicing	0	1	135	13678	0	1	1

@@ -1,0 +1,3 @@
+track	pre_audit	reconcile_genes	coupled_genes	transcripts	canonical_A	canonical_B	canonical_C	canonical_D	B_with_homology	strict_chain_not_assayed	donors	max_donor_aa	track_done_CST
+Helixer	183512	116690	116749	116749	0	55753	60996	0	55753	116749	114318	8184	2026-12-18T07:50:20
+EviAnn	103686	87393	88006	194462	0	51621	36385	0	51621	88006	87340	5121	2026-12-18T09:00:28

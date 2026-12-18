@@ -1,0 +1,936 @@
+gene_id	chrom	start	end	track	NB50	NLR	resistance_homology	downstream_LRR_or_resistance_hit	cluster	max10	description
+TdZav.v2.1AG005300	chr1A	9535924	9549349	EviAnn	True	False	False	False	NA	2.96578168	NA
+TdZav.v2.1AG005900	chr1A	10681982	10686371	EviAnn	True	False	True	True	NA	0.0673589336	Putative disease resistance protein RGA4
+TdZav.v2.1AG006000	chr1A	10740277	10742455	Helixer	True	False	True	True	NA	0	Putative disease resistance protein RGA4
+TdZav.v2.1AG006400	chr1A	11112479	11118742	EviAnn	True	False	True	True	NA	5.49396209	Putative disease resistance protein RGA1
+TdZav.v2.1AG007800	chr1A	11606690	11620726	EviAnn	True	False	False	False	NA	7.01431047	NA
+TdZav.v2.1AG010700	chr1A	13029095	13034940	Helixer	True	False	True	True	NA	9.43936844	Disease resistance protein RPM1
+TdZav.v2.1AG011700	chr1A	13898024	13902049	Helixer	True	False	True	True	NB001	7.32114353	Disease resistance protein RPM1
+TdZav.v2.1AG011800	chr1A	13945194	13948414	Helixer	True	False	True	True	NB001	0.034619544	Disease resistance protein RPM1
+TdZav.v2.1AG014000	chr1A	14744203	14748466	EviAnn	True	False	True	True	NA	30.6446434	Disease resistance protein RGA5
+TdZav.v2.1AG014100	chr1A	14821602	14827896	Helixer	True	False	False	False	NA	4.42072999	NA
+TdZav.v2.1AG016200	chr1A	15430273	15435413	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.1AG016400	chr1A	15489281	15494426	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.1AG016500	chr1A	15548293	15553439	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.1AG016600	chr1A	15607291	15612739	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.1AG020400	chr1A	18883431	18889890	EviAnn	True	False	False	False	NA	27.1502022	NA
+TdZav.v2.1AG026900	chr1A	25955799	25960063	EviAnn	True	False	True	True	NB002	4.22102435	Disease resistance protein RGA5
+TdZav.v2.1AG027100	chr1A	26007102	26008970	Helixer	True	False	False	False	NB002	0	NA
+TdZav.v2.1AG027300	chr1A	26070491	26072521	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.1AG029300	chr1A	27398847	27410263	EviAnn	True	False	True	True	NA	5.68255788	Putative disease resistance protein RGA1
+TdZav.v2.1AG056400	chr1A	72647518	72657079	Helixer	True	False	False	False	NA	12.55986	NA
+TdZav.v2.1AG077100	chr1A	126266199	126272481	EviAnn	True	False	True	True	NA	9.26131902	Disease resistance protein RGA5
+TdZav.v2.1AG109800	chr1A	279183666	279188567	EviAnn	True	False	False	False	NA	1.12741572	NA
+TdZav.v2.1AG181200	chr1A	447154724	447155926	EviAnn	True	False	False	False	NA	1.81501171	NA
+TdZav.v2.1AG195700	chr1A	469467947	469473786	EviAnn	True	False	False	False	NA	13.1099296	NA
+TdZav.v2.1AG236500	chr1A	517453362	517458649	EviAnn	True	False	True	True	NA	4.64410672	Putative disease resistance protein RGA3
+TdZav.v2.1AG282500	chr1A	559463244	559467044	EviAnn	True	False	False	False	NA	1.01474284	NA
+TdZav.v2.1AG292200	chr1A	565967187	565969921	Helixer	True	False	False	False	NA	0.364880502	NA
+TdZav.v2.1AG301700	chr1A	573454256	573499176	EviAnn	True	False	False	False	NA	13.9260464	NA
+TdZav.v2.1AG331400	chr1A	597740685	597746711	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.1AG331500	chr1A	597837079	597843046	EviAnn	True	False	True	True	NA	23.1258976	Disease resistance protein RGA5
+TdZav.v2.1AG336900	chr1A	602294820	602304994	Helixer	True	True	False	True	NA	0.0458527826	NA
+TdZav.v2.1AG337300	chr1A	602790072	602812359	Helixer	True	True	False	True	NA	0.103037573	NA
+TdZav.v2.1AG338600	chr1A	603940036	603944675	EviAnn	True	False	True	True	NB003	5.25440689	Disease resistance protein RGA5
+TdZav.v2.1AG338700	chr1A	603962649	603966740	EviAnn	True	False	True	True	NB003	0	Disease resistance protein RGA5
+TdZav.v2.1AG338800	chr1A	603976068	603980411	Helixer	True	False	True	True	NB003	5.66355985	Disease resistance protein RGA5
+TdZav.v2.1AG339400	chr1A	604305308	604311024	EviAnn	True	False	True	True	NA	2.69718678	Disease resistance protein RGA5
+TdZav.v2.1BG001700	chr1B	1621963	1629299	EviAnn	True	False	True	True	NA	0.769789801	Disease resistance protein Pik-2
+TdZav.v2.1BG001900	chr1B	1760966	1763701	EviAnn	True	False	False	False	NA	0.0362279243	NA
+TdZav.v2.1BG002100	chr1B	1921138	1925229	EviAnn	True	False	True	True	NA	9.89673161	Disease resistance protein RGA5
+TdZav.v2.1BG002300	chr1B	2155847	2175151	EviAnn	True	False	True	True	NA	4.09823552	Disease resistance protein RGA5
+TdZav.v2.1BG003400	chr1B	4190436	4194337	EviAnn	True	False	True	True	NA	0.213396845	Disease resistance protein RGA5
+TdZav.v2.1BG003700	chr1B	4401751	4404768	EviAnn	True	False	True	True	NA	0.411170911	Disease resistance protein RGA5
+TdZav.v2.1BG003900	chr1B	4790342	4794073	EviAnn	True	False	True	True	NA	0	Disease resistance protein Pik-2
+TdZav.v2.1BG006900	chr1B	11183155	11187563	Helixer	True	False	True	True	NA	0.381229235	Disease resistance protein RGA5
+TdZav.v2.1BG008300	chr1B	12043777	12054701	Helixer	True	False	False	False	NA	0.0254234177	NA
+TdZav.v2.1BG008700	chr1B	12772554	12777140	Helixer	True	False	False	False	NB004	0	NA
+TdZav.v2.1BG008800	chr1B	12793416	12798016	Helixer	True	False	False	False	NB004	0.0183977466	NA
+TdZav.v2.1BG008900	chr1B	12814313	12819610	Helixer	True	False	False	False	NB004	0.0202597295	NA
+TdZav.v2.1BG009000	chr1B	12820345	12822814	EviAnn	True	False	False	False	NB004	0.973863428	NA
+TdZav.v2.1BG009100	chr1B	12916922	12927333	Helixer	True	False	True	True	NA	0.00691542634	Disease resistance protein RGA2
+TdZav.v2.1BG009200	chr1B	13050021	13055052	Helixer	True	False	True	True	NA	0.00793092384	Putative disease resistance protein RGA4
+TdZav.v2.1BG010000	chr1B	13809081	13815411	EviAnn	True	False	True	True	NA	1.56354649	Putative disease resistance protein RGA1
+TdZav.v2.1BG010400	chr1B	14129262	14134011	EviAnn	True	False	True	True	NA	1.150425	Putative disease resistance protein RGA1
+TdZav.v2.1BG010500	chr1B	14486651	14498451	EviAnn	True	False	True	True	NB005	10.6485979	Putative disease resistance protein RGA4
+TdZav.v2.1BG010600	chr1B	14525175	14530021	Helixer	True	False	True	True	NB005	4.11326279	Putative disease resistance protein RGA4
+TdZav.v2.1BG010700	chr1B	14529724	14540857	EviAnn	True	False	False	False	NB005	10.8442977	NA
+TdZav.v2.1BG012100	chr1B	15024232	15027567	EviAnn	True	False	True	True	NA	0.0941485572	Disease resistance protein Pik-2
+TdZav.v2.1BG012600	chr1B	15201004	15202676	EviAnn	True	False	False	False	NA	1.27623702	NA
+TdZav.v2.1BG014000	chr1B	15928302	15933049	EviAnn	True	False	False	False	NA	4.46032945	NA
+TdZav.v2.1BG014300	chr1B	16165712	16169752	EviAnn	True	False	True	True	NA	1.27685416	Disease resistance protein RPM1
+TdZav.v2.1BG015500	chr1B	16828789	16833611	Helixer	True	False	True	True	NB006	0.369570673	Disease resistance protein RPM1
+TdZav.v2.1BG015600	chr1B	16845214	16850504	EviAnn	True	False	True	True	NB006	3.44867003	Disease resistance protein RPM1
+TdZav.v2.1BG016200	chr1B	16983735	16986506	EviAnn	True	False	True	True	NA	0.301703331	Disease resistance protein RPM1
+TdZav.v2.1BG017300	chr1B	17247325	17252553	EviAnn	True	False	True	True	NB007	1.50897727	Disease resistance protein RGA5
+TdZav.v2.1BG017400	chr1B	17278319	17287348	EviAnn	True	False	True	True	NB007	18.181683	Disease resistance protein RGA5
+TdZav.v2.1BG019400	chr1B	18986527	18993911	Helixer	True	False	False	False	NA	0.0491147155	NA
+TdZav.v2.1BG019800	chr1B	19799044	19806909	Helixer	True	False	False	False	NB008	0	NA
+TdZav.v2.1BG019900	chr1B	19814231	19820975	Helixer	True	False	False	False	NB008	0	NA
+TdZav.v2.1BG020100	chr1B	20138142	20151403	EviAnn	True	False	True	True	NB009	3.81317319	Disease resistance protein RGA5
+TdZav.v2.1BG020200	chr1B	20172627	20179132	EviAnn	True	False	False	False	NB009	3.80137249	NA
+TdZav.v2.1BG020400	chr1B	20203578	20212602	EviAnn	True	False	True	True	NB009	1.70503901	Disease resistance protein RGA5
+TdZav.v2.1BG020800	chr1B	20684609	20703559	Helixer	True	False	False	False	NA	0.475618614	NA
+TdZav.v2.1BG025000	chr1B	23760341	23767112	EviAnn	True	False	True	True	NB010	1.78864029	Disease resistance protein RGA5
+TdZav.v2.1BG025100	chr1B	23798799	23804913	EviAnn	True	False	False	False	NB010	5.99898376	NA
+TdZav.v2.1BG025200	chr1B	23843452	23849586	EviAnn	True	False	True	True	NB010	4.31935344	Disease resistance protein RGA5
+TdZav.v2.1BG025400	chr1B	23892026	23903977	EviAnn	True	False	True	True	NB010	9.65946228	Disease resistance protein RGA5
+TdZav.v2.1BG025700	chr1B	23950912	23956892	EviAnn	True	False	True	True	NB010	0.0383589787	Disease resistance protein RGA5
+TdZav.v2.1BG025800	chr1B	23960209	23974018	EviAnn	True	False	False	False	NB010	52.8058989	NA
+TdZav.v2.1BG025900	chr1B	23995674	24008243	EviAnn	True	False	False	False	NB010	19.2850961	NA
+TdZav.v2.1BG026000	chr1B	24030068	24041975	Helixer	True	False	False	False	NB010	0.141454062	NA
+TdZav.v2.1BG026500	chr1B	24553768	24559974	EviAnn	True	False	True	True	NA	1.00000699	Disease resistance protein RGA5
+TdZav.v2.1BG026700	chr1B	24796515	24800738	EviAnn	True	False	True	True	NA	1.03619896	Disease resistance protein RGA5
+TdZav.v2.1BG032900	chr1B	29595000	29597448	Helixer	True	False	False	False	NA	0.475341617	NA
+TdZav.v2.1BG034200	chr1B	33353260	33359893	EviAnn	True	False	False	False	NA	4.05665873	NA
+TdZav.v2.1BG036300	chr1B	35796278	35800339	EviAnn	True	False	True	True	NB011	0.850835893	Disease resistance protein RGA5
+TdZav.v2.1BG036400	chr1B	35806743	35812093	Helixer	True	False	False	False	NB011	0.0108195439	NA
+TdZav.v2.1BG036500	chr1B	35817983	35822662	EviAnn	True	False	True	True	NB011	1.65342284	Disease resistance protein RGA5
+TdZav.v2.1BG036800	chr1B	36211148	36215242	EviAnn	True	False	True	True	NA	8.23666597	Disease resistance protein RGA5
+TdZav.v2.1BG040000	chr1B	43546429	43550802	EviAnn	True	False	True	True	NA	0.151219896	Putative disease resistance protein RGA1
+TdZav.v2.1BG040100	chr1B	43950475	43960772	EviAnn	True	False	True	True	NA	7.00786692	Putative disease resistance protein RGA4
+TdZav.v2.1BG040200	chr1B	44068750	44069805	EviAnn	True	False	False	False	NA	0.124516966	NA
+TdZav.v2.1BG040500	chr1B	44761018	44765941	Helixer	True	False	True	True	NA	0.12571539	Putative disease resistance protein RGA4
+TdZav.v2.1BG061900	chr1B	83687200	83690165	Helixer	True	False	True	True	NA	0.695524847	Disease resistance protein RPM1
+TdZav.v2.1BG080600	chr1B	140289494	140296510	EviAnn	True	False	True	True	NA	17.1774482	Disease resistance protein RGA5
+TdZav.v2.1BG128800	chr1B	325549991	325554906	EviAnn	True	False	False	False	NA	1.69375723	NA
+TdZav.v2.1BG210700	chr1B	495079705	495082881	EviAnn	True	True	False	True	NA	1.06363326	NA
+TdZav.v2.1BG217200	chr1B	508500066	508504042	EviAnn	True	False	False	False	NA	55.3479689	NA
+TdZav.v2.1BG224300	chr1B	521239430	521244522	EviAnn	True	False	True	True	NA	0.420667807	Disease resistance protein RGA5
+TdZav.v2.1BG259400	chr1B	580396181	580400879	EviAnn	True	False	True	True	NA	3.45840543	Putative disease resistance protein RGA3
+TdZav.v2.1BG283400	chr1B	615336695	615347482	EviAnn	True	False	False	False	NA	1.6199366	NA
+TdZav.v2.1BG285900	chr1B	620188488	620195686	EviAnn	True	False	False	False	NA	3.70345643	NA
+TdZav.v2.1BG293100	chr1B	626542771	626546645	EviAnn	True	False	True	True	NA	0.913730088	Disease resistance protein RGA5
+TdZav.v2.1BG298800	chr1B	634888651	634893141	EviAnn	True	False	True	True	NA	25.585006	Disease resistance protein RGA5
+TdZav.v2.1BG312100	chr1B	651814636	651818439	EviAnn	True	False	False	False	NA	2.004841	NA
+TdZav.v2.1BG319800	chr1B	664455094	664460588	EviAnn	True	False	False	False	NA	1.24394646	NA
+TdZav.v2.1BG323200	chr1B	667215057	667219163	Helixer	True	False	False	False	NA	0.1903388	NA
+TdZav.v2.1BG323600	chr1B	668287862	668290144	EviAnn	True	False	True	True	NA	0.262432816	Putative disease resistance protein RGA4
+TdZav.v2.1BG325400	chr1B	669912758	669917091	EviAnn	True	False	False	False	NA	0.176224674	NA
+TdZav.v2.1BG327400	chr1B	671885448	671911726	Helixer	True	False	True	True	NB012	0.221140122	Disease resistance protein Pik-2
+TdZav.v2.1BG327500	chr1B	671916309	671921897	EviAnn	True	False	True	True	NB012	2.06291266	Disease resistance protein Pik-2
+TdZav.v2.1BG327600	chr1B	671922549	671932061	EviAnn	True	False	True	True	NB012	1.76590098	Disease resistance protein Pik-2
+TdZav.v2.1BG334200	chr1B	678363197	678370220	EviAnn	True	True	False	True	NA	0.385046793	NA
+TdZav.v2.1BG334300	chr1B	678447355	678454246	EviAnn	True	True	False	True	NB013	0.0126063171	NA
+TdZav.v2.1BG334400	chr1B	678476666	678483557	EviAnn	True	True	False	True	NB013	0	NA
+TdZav.v2.1BG335700	chr1B	679909355	679926067	EviAnn	True	False	False	False	NB014	2.02338566	NA
+TdZav.v2.1BG335800	chr1B	679936973	679953685	EviAnn	True	False	False	False	NB014	2.95656753	NA
+TdZav.v2.1BG368700	chr1B	712398027	712402230	Helixer	True	False	True	True	NA	0.0297253117	Disease resistance protein RGA5
+TdZav.v2.1BG368800	chr1B	712555246	712559235	EviAnn	True	False	True	True	NB015	29.478789	Disease resistance protein RPM1
+TdZav.v2.1BG368900	chr1B	712561900	712569373	EviAnn	True	False	True	True	NB015	2.89945257	Disease resistance protein RGA5
+TdZav.v2.1BG369000	chr1B	712702513	712708140	Helixer	True	False	True	True	NA	1.4490292	Disease resistance protein RGA5
+TdZav.v2.1BG372700	chr1B	716480503	716491282	EviAnn	True	False	True	True	NB016	6.91828342	Putative disease resistance protein RGA1
+TdZav.v2.1BG372800	chr1B	716513224	716518054	Helixer	True	False	True	True	NB016	1.27673679	Putative disease resistance protein RGA1
+TdZav.v2.1BG374200	chr1B	717853547	717861725	EviAnn	True	True	False	True	NB017	25.657177	NA
+TdZav.v2.1BG374300	chr1B	717883464	717889585	EviAnn	True	True	True	True	NB017	0.421235838	Putative disease resistance protein RGA3
+TdZav.v2.1BG374500	chr1B	717936246	717943440	EviAnn	True	True	False	True	NB017	0.30784967	NA
+TdZav.v2.1BG375300	chr1B	718563515	718568431	EviAnn	True	False	True	True	NA	15.5747151	Disease resistance protein RGA5
+TdZav.v2.1BG375500	chr1B	718654557	718673094	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.1BG375600	chr1B	718731774	718736169	Helixer	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.1BG375700	chr1B	718831377	718834993	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.1BG375800	chr1B	718893676	718897965	Helixer	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.1BG375900	chr1B	718993241	718996857	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.1BG376000	chr1B	719055514	719059779	Helixer	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.1BG376100	chr1B	719155058	719158674	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.1BG376200	chr1B	719229818	719238894	EviAnn	True	False	False	False	NA	0.187096562	NA
+TdZav.v2.1BG376600	chr1B	720962327	720969338	EviAnn	True	False	True	True	NA	5.06054461	Disease resistance protein RGA5
+TdZav.v2.2AG006300	chr2A	3959860	3961908	EviAnn	True	False	False	False	NA	37.6324327	NA
+TdZav.v2.2AG006800	chr2A	4115257	4117033	EviAnn	True	False	False	False	NA	0.364066449	NA
+TdZav.v2.2AG011600	chr2A	7111890	7116234	EviAnn	True	False	True	True	NA	5.94790539	Disease resistance protein RPM1
+TdZav.v2.2AG015900	chr2A	10148472	10151912	EviAnn	True	False	False	False	NA	13.8907475	NA
+TdZav.v2.2AG021200	chr2A	13164963	13169821	EviAnn	True	False	False	False	NA	0.330344292	NA
+TdZav.v2.2AG023700	chr2A	14074062	14080389	EviAnn	True	False	True	True	NB018	40.2545905	Putative disease resistance protein At3g14460
+TdZav.v2.2AG023800	chr2A	14126397	14129433	EviAnn	True	False	False	False	NB018	6.61931681	NA
+TdZav.v2.2AG023900	chr2A	14443651	14447291	Helixer	True	False	True	True	NA	5.26768547	Putative disease resistance RPP13-like protein 1
+TdZav.v2.2AG024000	chr2A	14746394	14750097	EviAnn	True	False	True	True	NA	2.06675872	Putative disease resistance RPP13-like protein 1
+TdZav.v2.2AG024100	chr2A	14958644	14963361	EviAnn	True	False	True	True	NA	3.8694272	Putative disease resistance RPP13-like protein 1
+TdZav.v2.2AG024200	chr2A	15123393	15128237	EviAnn	True	False	True	True	NA	21.3086501	Putative disease resistance protein At3g14460
+TdZav.v2.2AG024500	chr2A	16112439	16130089	EviAnn	True	False	False	False	NA	11.1764413	NA
+TdZav.v2.2AG024600	chr2A	16246094	16251001	EviAnn	True	False	False	False	NA	1.95096338	NA
+TdZav.v2.2AG032500	chr2A	20252811	20258329	EviAnn	True	False	True	True	NA	4.22288783	Disease resistance protein Pik-2
+TdZav.v2.2AG032600	chr2A	20566632	20575098	Helixer	True	False	True	True	NA	2.12924885	Disease resistance protein Pik-2
+TdZav.v2.2AG032800	chr2A	20902716	20906408	EviAnn	True	False	True	True	NA	8.85899518	Disease resistance protein Pik-2
+TdZav.v2.2AG035400	chr2A	22622865	22627919	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.2AG035500	chr2A	22688053	22693107	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.2AG036300	chr2A	23703345	23705456	EviAnn	True	False	False	False	NA	0.311292416	NA
+TdZav.v2.2AG036600	chr2A	23985079	23987217	EviAnn	True	False	False	False	NA	0.461806683	NA
+TdZav.v2.2AG037800	chr2A	24912681	24926480	EviAnn	True	False	True	True	NB019	0	Disease resistance protein Pik-2
+TdZav.v2.2AG037900	chr2A	24973247	24987248	EviAnn	True	False	False	False	NB019	0	NA
+TdZav.v2.2AG038000	chr2A	25034290	25048958	EviAnn	True	False	True	True	NB019	0	Disease resistance protein Pik-2
+TdZav.v2.2AG038100	chr2A	25095167	25109973	EviAnn	True	False	True	True	NB019	0	Disease resistance protein Pik-2
+TdZav.v2.2AG038200	chr2A	25156831	25171501	EviAnn	True	False	True	True	NB019	0.0186035287	Disease resistance protein Pik-2
+TdZav.v2.2AG045700	chr2A	32747227	32764252	Helixer	True	False	False	False	NA	0.0741833274	NA
+TdZav.v2.2AG058000	chr2A	40912748	40918537	EviAnn	True	False	True	True	NA	9.21029832	Disease resistance protein RGA5
+TdZav.v2.2AG058500	chr2A	41646312	41653310	EviAnn	True	False	False	False	NA	0.420214136	NA
+TdZav.v2.2AG070500	chr2A	49714668	49720640	EviAnn	True	False	False	False	NA	1.73962048	NA
+TdZav.v2.2AG088300	chr2A	71294307	71303484	Helixer	True	False	False	False	NA	2.13796508	NA
+TdZav.v2.2AG143800	chr2A	148579973	148584153	EviAnn	True	False	True	True	NA	3.46427344	Disease resistance protein Pik-2
+TdZav.v2.2AG147700	chr2A	153930404	153936799	EviAnn	True	False	False	False	NA	4.99095168	NA
+TdZav.v2.2AG157900	chr2A	175486351	175495125	EviAnn	True	False	True	True	NA	21.1256859	Disease resistance protein RPM1
+TdZav.v2.2AG285000	chr2A	610928489	610937307	EviAnn	True	False	True	True	NB020	18.2310199	Disease resistance protein RGA5
+TdZav.v2.2AG285100	chr2A	610964015	610967818	EviAnn	True	False	True	True	NB020	6.38422481	Disease resistance protein RGA5
+TdZav.v2.2AG285300	chr2A	611157613	611162663	EviAnn	True	False	True	True	NA	19.5434771	Disease resistance protein RGA5
+TdZav.v2.2AG304100	chr2A	633832166	633839084	EviAnn	True	True	True	True	NB021	1.88283958	Disease resistance protein UNI
+TdZav.v2.2AG304200	chr2A	633846245	633853429	EviAnn	True	True	True	True	NB021	4.85018051	Disease resistance protein RPS2
+TdZav.v2.2AG332500	chr2A	677642862	677646322	EviAnn	True	False	True	True	NA	3.59240536	Disease resistance protein RPM1
+TdZav.v2.2AG336100	chr2A	681117197	681119984	EviAnn	True	True	True	True	NA	0.280183084	Disease resistance protein RPM1
+TdZav.v2.2AG370200	chr2A	714792604	714801256	EviAnn	True	False	False	False	NA	8.60711212	NA
+TdZav.v2.2AG370500	chr2A	715035461	715043146	EviAnn	True	False	False	False	NA	0.992077857	NA
+TdZav.v2.2AG382700	chr2A	722856145	722883363	EviAnn	True	False	False	False	NA	0.55258843	NA
+TdZav.v2.2AG395600	chr2A	731641704	731654159	EviAnn	True	False	True	True	NA	3.73412231	Putative disease resistance protein RGA1
+TdZav.v2.2AG402200	chr2A	737949443	737955823	EviAnn	True	False	True	True	NA	4.6187215	Disease resistance protein RPM1
+TdZav.v2.2AG418900	chr2A	751373392	751382776	EviAnn	True	False	False	False	NA	1.44525035	NA
+TdZav.v2.2AG432500	chr2A	758536419	758543329	EviAnn	True	False	False	False	NA	7.08142763	NA
+TdZav.v2.2AG443100	chr2A	766381138	766382508	Helixer	True	False	False	False	NA	12.2715392	NA
+TdZav.v2.2AG445600	chr2A	768602184	768610076	Helixer	True	False	False	False	NA	0.0167936071	NA
+TdZav.v2.2AG445700	chr2A	768660993	768668399	Helixer	True	False	True	True	NB022	0.274113941	Disease resistance protein Pik-2
+TdZav.v2.2AG445800	chr2A	768700907	768723203	EviAnn	True	False	False	False	NB022	8.41780882	NA
+TdZav.v2.2AG468900	chr2A	784263599	784267602	Helixer	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.2AG469500	chr2A	785138203	785148297	EviAnn	True	False	True	True	NA	15.0800363	Disease resistance protein RGA5
+TdZav.v2.2AG473100	chr2A	788875437	788882943	Helixer	True	False	False	False	NB023	0.107215784	NA
+TdZav.v2.2AG473200	chr2A	788892591	788894788	Helixer	True	False	False	False	NB023	0.317530597	NA
+TdZav.v2.2AG473300	chr2A	788904926	788911673	EviAnn	True	False	False	False	NB023	1.82890901	NA
+TdZav.v2.2AG473500	chr2A	788998255	789003072	Helixer	True	False	False	False	NA	0.0108064905	NA
+TdZav.v2.2AG473600	chr2A	789089304	789092671	EviAnn	True	False	False	False	NB024	1.73404253	NA
+TdZav.v2.2AG473700	chr2A	789124000	789127404	EviAnn	True	False	False	False	NB024	1.32632506	NA
+TdZav.v2.2AG473800	chr2A	789189386	789192403	EviAnn	True	False	True	True	NB025	0	Putative disease resistance RPP13-like protein 1
+TdZav.v2.2AG473900	chr2A	789195254	789200081	Helixer	True	False	False	False	NB025	0	NA
+TdZav.v2.2AG474100	chr2A	789296940	789302499	EviAnn	True	False	False	False	NB026	4.22295754	NA
+TdZav.v2.2AG474200	chr2A	789319199	789323940	Helixer	True	False	False	False	NB026	0	NA
+TdZav.v2.2BG001000	chr2B	2983136	2987374	EviAnn	True	False	True	True	NA	5.56845401	Disease resistance protein Pik-2
+TdZav.v2.2BG001400	chr2B	3181044	3186204	EviAnn	True	False	False	False	NA	0.212746486	NA
+TdZav.v2.2BG002700	chr2B	6261602	6263128	EviAnn	True	False	False	False	NA	0.0268074566	NA
+TdZav.v2.2BG020100	chr2B	12587257	12592703	EviAnn	True	False	False	False	NA	0.304924191	NA
+TdZav.v2.2BG029500	chr2B	17644037	17648662	EviAnn	True	False	True	True	NA	4.94739779	Disease resistance protein RPM1
+TdZav.v2.2BG033500	chr2B	20428734	20432037	EviAnn	True	False	False	False	NB027	10.8505813	NA
+TdZav.v2.2BG033600	chr2B	20433136	20435013	Helixer	True	False	False	False	NB027	53.6661114	NA
+TdZav.v2.2BG042200	chr2B	24090578	24107647	EviAnn	True	False	True	True	NA	14.1854588	Disease resistance protein RGA5
+TdZav.v2.2BG042300	chr2B	24220503	24226986	EviAnn	True	False	True	True	NA	5.83143339	Disease resistance protein RGA5
+TdZav.v2.2BG042900	chr2B	24424054	24434696	EviAnn	True	False	False	False	NA	0.670793478	NA
+TdZav.v2.2BG046000	chr2B	25547711	25551153	EviAnn	True	False	True	True	NA	5.48302105	Putative disease resistance protein At3g14460
+TdZav.v2.2BG046100	chr2B	25727441	25730997	EviAnn	True	False	False	False	NA	13.8861049	NA
+TdZav.v2.2BG046500	chr2B	26578498	26583084	EviAnn	True	False	False	False	NA	8.49633512	NA
+TdZav.v2.2BG046600	chr2B	26648624	26664947	EviAnn	True	False	False	False	NA	26.1897911	NA
+TdZav.v2.2BG046800	chr2B	27652472	27656112	Helixer	True	False	False	False	NA	15.8582663	NA
+TdZav.v2.2BG047100	chr2B	28343911	28347946	EviAnn	True	False	True	True	NA	38.6798412	Putative disease resistance RPP13-like protein 1
+TdZav.v2.2BG047200	chr2B	28485665	28489997	EviAnn	True	False	False	False	NA	10.9545858	NA
+TdZav.v2.2BG047300	chr2B	29081750	29085539	EviAnn	True	False	True	True	NA	14.4078734	Putative disease resistance RPP13-like protein 1
+TdZav.v2.2BG047400	chr2B	29557794	29563367	EviAnn	True	False	True	True	NA	54.4056075	Putative disease resistance protein At3g14460
+TdZav.v2.2BG047600	chr2B	29642639	29649534	EviAnn	True	False	True	True	NA	6.76318852	Disease resistance protein RPM1
+TdZav.v2.2BG054700	chr2B	33136096	33140742	EviAnn	True	False	True	True	NA	8.7350932	Disease resistance protein Pik-2
+TdZav.v2.2BG054800	chr2B	33335609	33341030	EviAnn	True	False	True	True	NA	11.0087313	Disease resistance protein Pik-2
+TdZav.v2.2BG058700	chr2B	35955413	35960062	EviAnn	True	False	True	True	NA	7.55109848	Disease resistance protein RPM1
+TdZav.v2.2BG059000	chr2B	36206958	36210630	EviAnn	True	False	True	True	NA	8.52211508	Disease resistance protein Pik-2
+TdZav.v2.2BG061200	chr2B	38345988	38348132	EviAnn	True	False	False	False	NA	2.13141799	NA
+TdZav.v2.2BG064600	chr2B	42215180	42216737	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.2BG071900	chr2B	50529292	50537197	Helixer	True	False	True	True	NA	0.294834605	Disease resistance protein RGA5
+TdZav.v2.2BG072300	chr2B	50651383	50657535	EviAnn	True	False	True	True	NA	0.483467984	Disease resistance protein RGA5
+TdZav.v2.2BG072900	chr2B	51651726	51659470	EviAnn	True	False	True	True	NA	0.543792992	Disease resistance protein RGA5
+TdZav.v2.2BG073500	chr2B	51735429	51743280	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.2BG074100	chr2B	51807250	51815119	EviAnn	True	False	True	True	NA	0.0308805182	Disease resistance protein RGA5
+TdZav.v2.2BG074700	chr2B	51879109	51886837	EviAnn	True	False	True	True	NA	0.128541269	Disease resistance protein RGA5
+TdZav.v2.2BG075200	chr2B	51958042	51964797	Helixer	True	False	True	True	NA	1.12009508	Disease resistance protein RGA5
+TdZav.v2.2BG083300	chr2B	59505632	59508908	EviAnn	True	False	True	True	NA	0.175145892	Disease resistance protein RPM1
+TdZav.v2.2BG088300	chr2B	63329140	63331667	Helixer	True	False	False	False	NA	14.3652858	NA
+TdZav.v2.2BG088700	chr2B	63560972	63569442	Helixer	True	False	False	False	NA	0.126246535	NA
+TdZav.v2.2BG186100	chr2B	210254830	210259196	EviAnn	True	False	True	True	NA	4.29517565	Disease resistance protein Pik-2
+TdZav.v2.2BG198000	chr2B	234303361	234313406	EviAnn	True	False	False	False	NA	2.89944835	NA
+TdZav.v2.2BG200000	chr2B	236341552	236348283	EviAnn	True	False	True	True	NA	11.2820958	Disease resistance protein RPM1
+TdZav.v2.2BG248300	chr2B	413643985	413645638	EviAnn	True	False	False	False	NA	5.9822081	NA
+TdZav.v2.2BG287100	chr2B	494165329	494169331	EviAnn	True	False	True	True	NA	10.832509	Disease resistance protein Pik-2
+TdZav.v2.2BG346100	chr2B	590218955	590226195	EviAnn	True	True	True	True	NA	13.414372	Disease resistance protein RPS2
+TdZav.v2.2BG375100	chr2B	646220794	646223568	EviAnn	True	False	True	True	NA	6.71618778	Disease resistance protein RPM1
+TdZav.v2.2BG378800	chr2B	652373611	652376397	EviAnn	True	True	True	True	NA	0.0157265777	Disease resistance protein RPM1
+TdZav.v2.2BG416000	chr2B	705350616	705354768	EviAnn	True	False	False	False	NB028	0.472257268	NA
+TdZav.v2.2BG416100	chr2B	705363681	705371895	Helixer	True	False	False	False	NB028	2.81420388	NA
+TdZav.v2.2BG416200	chr2B	705406015	705412432	Helixer	True	False	False	False	NB028	0.140115795	NA
+TdZav.v2.2BG416300	chr2B	705421619	705427762	EviAnn	True	False	False	False	NB028	0.612257338	NA
+TdZav.v2.2BG416700	chr2B	705770302	705778264	EviAnn	True	False	False	False	NA	1.49156658	NA
+TdZav.v2.2BG417100	chr2B	706527403	706532811	EviAnn	True	False	False	False	NA	2.6354161	NA
+TdZav.v2.2BG417500	chr2B	706699198	706704802	Helixer	True	False	False	False	NA	0.0157442255	NA
+TdZav.v2.2BG417700	chr2B	707057488	707062955	Helixer	True	False	False	False	NA	1.62110336	NA
+TdZav.v2.2BG417900	chr2B	707174910	707181751	EviAnn	True	False	False	False	NA	0.70980618	NA
+TdZav.v2.2BG430200	chr2B	719774315	719776800	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.2BG444900	chr2B	739656301	739661214	EviAnn	True	False	True	True	NA	2.66797957	Putative disease resistance protein RGA1
+TdZav.v2.2BG451800	chr2B	749017384	749023696	Helixer	True	False	True	True	NA	3.15656028	Disease resistance protein RPM1
+TdZav.v2.2BG470400	chr2B	775873991	775880326	EviAnn	True	False	False	False	NA	1.08198672	NA
+TdZav.v2.2BG486200	chr2B	788872749	788876480	EviAnn	True	False	True	True	NA	30.2737141	Disease resistance protein RGA5
+TdZav.v2.2BG496700	chr2B	802189567	802195279	EviAnn	True	False	False	False	NA	2.6673958	NA
+TdZav.v2.2BG499400	chr2B	804257129	804262835	EviAnn	True	False	True	True	NA	0.299153725	Disease resistance protein Pik-2
+TdZav.v2.2BG499500	chr2B	804478002	804488045	EviAnn	True	False	False	False	NA	0	NA
+TdZav.v2.2BG499600	chr2B	804679726	804695693	EviAnn	True	False	True	True	NA	0.0193391521	Disease resistance protein Pik-2
+TdZav.v2.2BG499700	chr2B	804772338	804785640	EviAnn	True	False	True	True	NA	0	Disease resistance protein Pik-2
+TdZav.v2.2BG506400	chr2B	808677229	808688611	Helixer	True	False	True	True	NA	0.346680222	Disease resistance protein RGA5
+TdZav.v2.2BG507900	chr2B	810244936	810251423	Helixer	True	False	False	False	NB029	0	NA
+TdZav.v2.2BG508100	chr2B	810288956	810296467	Helixer	True	False	False	False	NB029	0	NA
+TdZav.v2.2BG508200	chr2B	810309404	810316668	Helixer	True	False	False	False	NB029	0	NA
+TdZav.v2.2BG508600	chr2B	810387351	810395210	EviAnn	True	False	False	False	NA	1.1097	NA
+TdZav.v2.2BG514500	chr2B	815776649	815784266	EviAnn	True	False	False	False	NA	1.66492775	NA
+TdZav.v2.2BG514900	chr2B	816184147	816195737	EviAnn	True	False	True	True	NA	13.9743495	Disease resistance protein RGA5
+TdZav.v2.2BG515100	chr2B	816494870	816508782	EviAnn	True	False	False	False	NA	2.79894669	NA
+TdZav.v2.2BG527300	chr2B	826733372	826738770	EviAnn	True	False	False	False	NA	1.02364886	NA
+TdZav.v2.2BG530800	chr2B	831093853	831099582	Helixer	True	False	False	False	NB030	0.0898155167	NA
+TdZav.v2.2BG530900	chr2B	831131376	831136767	Helixer	True	False	False	False	NB030	0	NA
+TdZav.v2.2BG531000	chr2B	831164460	831169828	Helixer	True	False	False	False	NB030	0	NA
+TdZav.v2.2BG531200	chr2B	831176659	831181146	Helixer	True	False	False	False	NB030	0	NA
+TdZav.v2.2BG531300	chr2B	831242077	831250309	EviAnn	True	False	False	False	NB031	2.56692779	NA
+TdZav.v2.2BG531400	chr2B	831296243	831304982	EviAnn	True	False	False	False	NB031	0.490472195	NA
+TdZav.v2.2BG531600	chr2B	831396122	831400866	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.2BG531900	chr2B	831554519	831559617	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.2BG532100	chr2B	831616204	831620631	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.2BG532200	chr2B	831719964	831722605	EviAnn	True	False	False	False	NB032	3.45467777	NA
+TdZav.v2.2BG532300	chr2B	831751829	831757244	Helixer	True	False	False	False	NB032	0	NA
+TdZav.v2.3AG007100	chr3A	9728246	9730978	EviAnn	True	False	True	True	NA	0.693619601	Disease resistance protein RPM1
+TdZav.v2.3AG009800	chr3A	11023417	11028410	EviAnn	True	False	True	True	NA	26.2481362	Disease resistance protein Pik-2
+TdZav.v2.3AG020500	chr3A	17253768	17257513	EviAnn	True	False	True	True	NA	0.275942313	Disease resistance protein RGA5
+TdZav.v2.3AG030200	chr3A	23466697	23469465	EviAnn	True	False	True	True	NA	0.376140815	Disease resistance protein RPM1
+TdZav.v2.3AG031400	chr3A	23842976	23846347	EviAnn	True	False	True	True	NA	0.332422997	Putative disease resistance protein RGA1
+TdZav.v2.3AG038400	chr3A	31907517	31912838	EviAnn	True	False	True	True	NA	2.10717864	Disease resistance protein RGA5
+TdZav.v2.3AG047000	chr3A	41375634	41385768	EviAnn	True	False	False	False	NB033	2.77844468	NA
+TdZav.v2.3AG047100	chr3A	41390746	41394391	EviAnn	True	False	False	False	NB033	2.08053829	NA
+TdZav.v2.3AG047200	chr3A	41491456	41496882	EviAnn	True	False	True	True	NB034	12.5508862	Putative disease resistance protein RGA4
+TdZav.v2.3AG047300	chr3A	41508201	41510600	EviAnn	True	False	False	False	NB034	9.72967346	NA
+TdZav.v2.3AG047400	chr3A	41559059	41568078	EviAnn	True	False	True	True	NB034	3.67693132	Putative disease resistance protein RGA3
+TdZav.v2.3AG047500	chr3A	41599747	41602800	EviAnn	True	False	True	True	NB034	0.0430549825	Putative disease resistance protein RGA3
+TdZav.v2.3AG047600	chr3A	41658871	41665857	EviAnn	True	False	True	True	NB035	7.69768806	Putative disease resistance protein RGA3
+TdZav.v2.3AG047700	chr3A	41674964	41680225	EviAnn	True	False	False	False	NB035	3.18930009	NA
+TdZav.v2.3AG047900	chr3A	42016417	42022660	EviAnn	True	False	True	True	NA	5.15184989	Putative disease resistance protein RGA4
+TdZav.v2.3AG050400	chr3A	44474795	44478482	EviAnn	True	True	False	True	NB036	0.924552301	NA
+TdZav.v2.3AG050500	chr3A	44489704	44494531	EviAnn	True	True	False	True	NB036	2.03661353	NA
+TdZav.v2.3AG050600	chr3A	44497187	44501477	Helixer	True	True	False	True	NB036	0.781872141	NA
+TdZav.v2.3AG057300	chr3A	51607831	51612294	EviAnn	True	False	False	False	NA	18.6743011	NA
+TdZav.v2.3AG067200	chr3A	58360477	58364478	EviAnn	True	False	True	True	NA	1.47789336	Disease resistance protein RGA5
+TdZav.v2.3AG226600	chr3A	524181836	524184062	EviAnn	True	False	False	False	NA	1.05150452	NA
+TdZav.v2.3AG236200	chr3A	544487484	544492916	EviAnn	True	False	False	False	NA	44.5469842	NA
+TdZav.v2.3AG246000	chr3A	557592036	557594678	EviAnn	True	False	True	True	NA	0.570422442	Disease resistance protein RPM1
+TdZav.v2.3AG249200	chr3A	564399364	564406255	EviAnn	True	False	False	False	NB037	0.409931724	NA
+TdZav.v2.3AG249300	chr3A	564410194	564414036	EviAnn	True	False	True	True	NB037	0.378776839	Putative disease resistance protein At3g14460
+TdZav.v2.3AG253400	chr3A	568485665	568489191	EviAnn	True	True	True	True	NA	4.96744375	Disease resistance protein RPS2
+TdZav.v2.3AG256700	chr3A	571780258	571781374	Helixer	True	False	True	True	NA	0.51284123	Probable disease resistance protein At5g45440
+TdZav.v2.3AG261300	chr3A	576868004	576871357	EviAnn	True	False	True	True	NA	5.48352799	Putative disease resistance protein RGA3
+TdZav.v2.3AG347800	chr3A	678923694	678928227	EviAnn	True	False	False	False	NA	1.3977131	NA
+TdZav.v2.3AG373300	chr3A	710517263	710520452	EviAnn	True	False	True	True	NA	0.0203336162	Disease resistance protein RGA5
+TdZav.v2.3AG373400	chr3A	710644114	710648995	EviAnn	True	False	True	True	NB038	0.260698764	Disease resistance protein RGA5
+TdZav.v2.3AG373500	chr3A	710667998	710671927	Helixer	True	False	True	True	NB038	0.0194606546	Disease resistance protein RGA5
+TdZav.v2.3AG373600	chr3A	710680987	710684198	EviAnn	True	False	True	True	NB038	0.100676734	Disease resistance protein RGA5
+TdZav.v2.3AG373700	chr3A	710704332	710706625	Helixer	True	False	False	False	NB038	0	NA
+TdZav.v2.3AG373900	chr3A	710755650	710759744	EviAnn	True	False	True	True	NB038	3.73837722	Disease resistance protein RGA5
+TdZav.v2.3AG374000	chr3A	710777140	710782680	Helixer	True	False	True	True	NB038	0.647057357	Disease resistance protein RGA5
+TdZav.v2.3AG374100	chr3A	710889303	710894359	EviAnn	True	False	True	True	NA	6.06870849	Disease resistance protein RGA5
+TdZav.v2.3AG383300	chr3A	718022266	718027438	Helixer	True	False	True	True	NA	4.82824861	Disease resistance protein RGA5
+TdZav.v2.3AG403700	chr3A	738283042	738285932	EviAnn	True	False	True	True	NB039	0	Disease resistance protein RGA5
+TdZav.v2.3AG403800	chr3A	738321815	738326300	Helixer	True	False	True	True	NB039	0	Disease resistance protein RGA5
+TdZav.v2.3AG403900	chr3A	738542129	738544878	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.3AG404000	chr3A	738949485	738952224	EviAnn	True	False	True	True	NB040	0	Disease resistance protein RGA5
+TdZav.v2.3AG404100	chr3A	738989060	738991950	EviAnn	True	False	True	True	NB040	0	Disease resistance protein RGA5
+TdZav.v2.3AG412700	chr3A	750009474	750028990	EviAnn	True	False	True	True	NA	0.440358579	Putative disease resistance protein RGA4
+TdZav.v2.3AG412800	chr3A	750120565	750124929	EviAnn	True	False	True	True	NA	0.0420473421	Disease resistance protein RGA2
+TdZav.v2.3AG413100	chr3A	750263014	750264534	Helixer	True	False	False	False	NB041	0.736019683	NA
+TdZav.v2.3AG413200	chr3A	750283646	750304640	Helixer	True	False	False	False	NB041	0.0773474665	NA
+TdZav.v2.3AG427600	chr3A	764079872	764081691	EviAnn	True	False	False	False	NA	0.564248203	NA
+TdZav.v2.3BG007700	chr3B	5484338	5487617	EviAnn	True	False	False	False	NA	10.8577791	NA
+TdZav.v2.3BG007800	chr3B	5845925	5858807	EviAnn	True	False	True	True	NA	10.7250243	Disease resistance protein RGA4
+TdZav.v2.3BG008200	chr3B	6318726	6321507	EviAnn	True	False	True	True	NA	0.040082513	Disease resistance protein RPM1
+TdZav.v2.3BG011200	chr3B	7582101	7587662	EviAnn	True	False	True	True	NA	3.26953253	Disease resistance protein Pik-2
+TdZav.v2.3BG030700	chr3B	22126630	22133238	EviAnn	True	False	True	True	NA	1.81045394	Disease resistance protein RGA2
+TdZav.v2.3BG033700	chr3B	24175940	24179670	EviAnn	True	False	False	False	NA	0.029035774	NA
+TdZav.v2.3BG034800	chr3B	24696706	24699662	Helixer	True	False	False	False	NA	0.54345148	NA
+TdZav.v2.3BG037200	chr3B	27496408	27501697	EviAnn	True	False	True	True	NA	0.972726328	Putative disease resistance protein RGA1
+TdZav.v2.3BG064600	chr3B	62993530	62996094	Helixer	True	False	False	False	NA	0.596263669	NA
+TdZav.v2.3BG064800	chr3B	63240259	63254956	EviAnn	True	False	False	False	NB042	3.78838439	NA
+TdZav.v2.3BG064900	chr3B	63254450	63260870	EviAnn	True	False	False	False	NB042	6.49918116	NA
+TdZav.v2.3BG065000	chr3B	63268564	63272311	EviAnn	True	False	True	True	NB042	0.979175659	Putative disease resistance protein RGA4
+TdZav.v2.3BG065100	chr3B	63359632	63367295	EviAnn	True	False	False	False	NA	5.84057145	NA
+TdZav.v2.3BG065200	chr3B	63433825	63436866	EviAnn	True	False	True	True	NA	0	Putative disease resistance protein RGA4
+TdZav.v2.3BG065500	chr3B	63584084	63589233	EviAnn	True	False	True	True	NB043	0.170939527	Putative disease resistance protein RGA4
+TdZav.v2.3BG065700	chr3B	63602497	63607988	Helixer	True	False	True	True	NB043	0.337983597	Putative disease resistance protein RGA4
+TdZav.v2.3BG066300	chr3B	63662815	63667283	EviAnn	True	False	False	False	NB044	0.361533645	NA
+TdZav.v2.3BG066400	chr3B	63672959	63675563	Helixer	True	False	False	False	NB044	0.511511702	NA
+TdZav.v2.3BG066600	chr3B	63952849	63956808	Helixer	True	False	False	False	NA	0.0202303249	NA
+TdZav.v2.3BG066800	chr3B	64283613	64288581	EviAnn	True	False	True	True	NB045	2.71584867	Putative disease resistance protein RGA4
+TdZav.v2.3BG066900	chr3B	64311864	64314351	EviAnn	True	False	False	False	NB045	3.67664922	NA
+TdZav.v2.3BG067000	chr3B	64363834	64368575	Helixer	True	False	False	False	NB045	0.00757608878	NA
+TdZav.v2.3BG067100	chr3B	64368577	64375003	Helixer	True	False	False	False	NB045	0.266402195	NA
+TdZav.v2.3BG067200	chr3B	64386122	64397465	EviAnn	True	False	False	False	NB045	5.30724313	NA
+TdZav.v2.3BG067500	chr3B	64805698	64810931	Helixer	True	False	True	True	NB046	0	Putative disease resistance protein RGA3
+TdZav.v2.3BG067600	chr3B	64812659	64822580	EviAnn	True	False	True	True	NB046	1.98327347	Putative disease resistance protein RGA3
+TdZav.v2.3BG067700	chr3B	64867159	64871933	EviAnn	True	False	False	False	NB046	8.92780935	NA
+TdZav.v2.3BG067900	chr3B	64918191	64924728	EviAnn	True	False	True	True	NB046	2.35832233	Putative disease resistance protein RGA4
+TdZav.v2.3BG070900	chr3B	68307562	68311154	EviAnn	True	False	False	False	NB047	0.644959078	NA
+TdZav.v2.3BG071000	chr3B	68315947	68321631	Helixer	True	False	False	False	NB047	2.49205931	NA
+TdZav.v2.3BG071100	chr3B	68352763	68357457	EviAnn	True	True	False	True	NB047	0.97022613	NA
+TdZav.v2.3BG078000	chr3B	79446924	79453601	EviAnn	True	False	False	False	NA	2.44621964	NA
+TdZav.v2.3BG107300	chr3B	133668726	133677392	EviAnn	True	False	True	True	NA	1.88817234	Disease resistance protein RGA5
+TdZav.v2.3BG264200	chr3B	565370896	565376357	EviAnn	True	False	False	False	NA	18.3531541	NA
+TdZav.v2.3BG274400	chr3B	580128739	580131880	Helixer	True	False	True	True	NA	1.29201197	Disease resistance protein RPM1
+TdZav.v2.3BG278100	chr3B	586037943	586043169	Helixer	True	False	False	False	NA	1.55281941	NA
+TdZav.v2.3BG282400	chr3B	591128734	591132184	EviAnn	True	True	True	True	NA	3.1077851	Disease resistance protein RPS2
+TdZav.v2.3BG285800	chr3B	596385467	596386779	EviAnn	True	False	False	False	NB048	0.03967907	NA
+TdZav.v2.3BG286000	chr3B	596422638	596423813	EviAnn	True	False	False	False	NB048	0	NA
+TdZav.v2.3BG290700	chr3B	600577475	600586448	EviAnn	True	False	True	True	NA	0.934772088	Putative disease resistance protein RGA3
+TdZav.v2.3BG378200	chr3B	749413583	749417773	EviAnn	True	False	False	False	NA	2.03525072	NA
+TdZav.v2.3BG393800	chr3B	770776860	770781337	EviAnn	True	False	True	True	NA	15.0528672	Putative disease resistance protein RGA1
+TdZav.v2.3BG408700	chr3B	791959892	791975366	EviAnn	True	False	True	True	NA	38.5033431	Disease resistance protein RGA2
+TdZav.v2.3BG408800	chr3B	792520129	792524566	Helixer	True	True	False	True	NA	6.28626393	NA
+TdZav.v2.3BG413300	chr3B	801163380	801168453	EviAnn	True	False	True	True	NB049	6.7711002	Disease resistance protein RGA5
+TdZav.v2.3BG413400	chr3B	801206219	801210177	Helixer	True	False	True	True	NB049	0	Disease resistance protein RGA5
+TdZav.v2.3BG413500	chr3B	801234658	801237721	EviAnn	True	False	True	True	NB049	0.064661279	Disease resistance protein RGA5
+TdZav.v2.3BG413600	chr3B	801322385	801332524	EviAnn	True	False	True	True	NB050	9.20475179	Disease resistance protein RGA5
+TdZav.v2.3BG413700	chr3B	801354934	801358616	EviAnn	True	False	True	True	NB050	0.0800212064	Disease resistance protein RGA5
+TdZav.v2.3BG413900	chr3B	801491886	801495050	EviAnn	True	False	True	True	NB051	0.135233343	Disease resistance protein RGA5
+TdZav.v2.3BG414000	chr3B	801504453	801507664	EviAnn	True	False	False	False	NB051	0.0171077175	NA
+TdZav.v2.3BG427300	chr3B	815826861	815832421	EviAnn	True	False	True	True	NA	11.6040663	Disease resistance protein RGA5
+TdZav.v2.3BG430800	chr3B	816784310	816794063	EviAnn	True	False	False	False	NA	0.289314977	NA
+TdZav.v2.3BG433100	chr3B	819582630	819588642	Helixer	True	False	True	True	NA	0.390388737	Putative disease resistance protein RGA3
+TdZav.v2.3BG455100	chr3B	844599739	844603674	Helixer	True	False	False	False	NB052	14.3401672	NA
+TdZav.v2.3BG455200	chr3B	844608344	844614313	EviAnn	True	False	True	True	NB052	19.428683	Disease resistance protein RGA5
+TdZav.v2.3BG455500	chr3B	844730298	844736461	EviAnn	True	False	True	True	NA	30.657016	Disease resistance protein RGA5
+TdZav.v2.3BG455600	chr3B	844791757	844797548	EviAnn	True	False	True	True	NA	34.8846721	Disease resistance protein RGA5
+TdZav.v2.3BG457100	chr3B	846273538	846283025	EviAnn	True	False	False	False	NA	0.780870504	NA
+TdZav.v2.3BG459300	chr3B	848810048	848840485	EviAnn	True	False	False	False	NA	0.337226465	NA
+TdZav.v2.3BG464800	chr3B	854163358	854166696	Helixer	True	False	False	False	NA	7.04447336	NA
+TdZav.v2.3BG465100	chr3B	854255367	854265226	Helixer	True	False	False	False	NB053	0.295871699	NA
+TdZav.v2.3BG465200	chr3B	854304662	854307895	EviAnn	True	False	False	False	NB053	54.8855031	NA
+TdZav.v2.3BG465300	chr3B	854367448	854375782	EviAnn	True	False	False	False	NB054	1.7520234	NA
+TdZav.v2.3BG465400	chr3B	854380471	854389303	EviAnn	True	False	False	False	NB054	0.79787569	NA
+TdZav.v2.3BG465500	chr3B	854518953	854528306	Helixer	True	False	False	False	NB055	0.135979699	NA
+TdZav.v2.3BG465600	chr3B	854550609	854567879	EviAnn	True	False	False	False	NB055	0.369130638	NA
+TdZav.v2.3BG465700	chr3B	854609343	854620185	Helixer	True	False	False	False	NB055	0.561665547	NA
+TdZav.v2.3BG465800	chr3B	854641535	854651956	EviAnn	True	False	False	False	NB055	38.0759178	NA
+TdZav.v2.3BG466000	chr3B	854753413	854757165	Helixer	True	False	True	True	NA	0	Putative disease resistance protein RGA4
+TdZav.v2.3BG466200	chr3B	854809318	854816924	EviAnn	True	False	True	True	NA	13.055055	Putative disease resistance protein RGA4
+TdZav.v2.3BG466800	chr3B	855222147	855237279	EviAnn	True	False	False	False	NA	3.35089259	NA
+TdZav.v2.3BG469900	chr3B	857489234	857502876	EviAnn	True	True	False	True	NA	4.21953684	NA
+TdZav.v2.3BG475900	chr3B	862954698	862959425	EviAnn	True	False	True	True	NA	11.251138	Disease resistance protein Pik-2
+TdZav.v2.3BG481100	chr3B	867087954	867090967	EviAnn	True	False	True	True	NA	0.140642677	Disease resistance protein RGA5
+TdZav.v2.3BG482000	chr3B	868297575	868301934	Helixer	True	False	False	False	NA	0.414383415	NA
+TdZav.v2.3BG484200	chr3B	871661544	871663809	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.4AG068800	chr4A	86651045	86655765	EviAnn	True	True	True	True	NA	9.53774867	Disease resistance protein RPS2
+TdZav.v2.4AG140800	chr4A	445650341	445654946	EviAnn	True	False	True	True	NA	12.1646216	Disease resistance protein RPM1
+TdZav.v2.4AG179000	chr4A	527554557	527562449	EviAnn	True	False	True	True	NB056	4.17608422	Disease resistance protein RGA4
+TdZav.v2.4AG179100	chr4A	527558488	527586661	EviAnn	True	False	True	True	NB056	0.681874089	Disease resistance protein RGA5
+TdZav.v2.4AG179200	chr4A	527739389	527744511	EviAnn	True	False	False	False	NA	28.0453077	NA
+TdZav.v2.4AG179600	chr4A	527926470	527932385	EviAnn	True	False	True	True	NA	6.85128821	Disease resistance protein RPM1
+TdZav.v2.4AG250800	chr4A	599013313	599016378	EviAnn	True	False	False	False	NA	0.413889293	NA
+TdZav.v2.4AG251000	chr4A	599096514	599101953	EviAnn	True	False	True	True	NA	13.5766931	Putative disease resistance protein At1g50180
+TdZav.v2.4AG253300	chr4A	600453439	600461920	EviAnn	True	False	False	False	NB057	1.03865081	NA
+TdZav.v2.4AG253400	chr4A	600476327	600489785	Helixer	True	True	False	True	NB057	0.0891917846	NA
+TdZav.v2.4AG254500	chr4A	601609442	601614089	Helixer	True	False	True	True	NA	0.208879563	Disease resistance protein RGA5
+TdZav.v2.4AG254600	chr4A	602422989	602427578	EviAnn	True	False	True	True	NA	3.18356744	Disease resistance protein RGA5
+TdZav.v2.4AG259300	chr4A	606348534	606355611	EviAnn	True	False	False	False	NA	2.31580747	NA
+TdZav.v2.4AG265800	chr4A	612089602	612092257	EviAnn	True	False	False	False	NA	1.28417909	NA
+TdZav.v2.4AG269200	chr4A	615411173	615422805	EviAnn	True	False	True	True	NA	6.04881413	Disease resistance protein RGA5
+TdZav.v2.4AG308700	chr4A	651351676	651356704	EviAnn	True	False	False	False	NA	7.22775875	NA
+TdZav.v2.4AG310000	chr4A	652156908	652162289	EviAnn	True	False	False	False	NA	1.54227616	NA
+TdZav.v2.4AG310600	chr4A	652416840	652425745	EviAnn	True	False	False	False	NA	1.63725332	NA
+TdZav.v2.4AG319900	chr4A	660248111	660252323	EviAnn	True	False	True	True	NA	2.56208931	Disease resistance protein RGA5
+TdZav.v2.4AG323100	chr4A	664098833	664102279	EviAnn	True	False	True	True	NA	0.0754648281	Disease resistance protein RGA5
+TdZav.v2.4AG335300	chr4A	675801806	675806636	EviAnn	True	False	True	True	NA	0.394521303	Disease resistance protein RPM1
+TdZav.v2.4AG348300	chr4A	699125992	699132184	EviAnn	True	False	True	True	NA	0.307754051	Disease resistance protein RGA5
+TdZav.v2.4AG361300	chr4A	714985158	714990344	EviAnn	True	False	True	True	NA	1.89172185	Disease resistance protein RPM1
+TdZav.v2.4AG363200	chr4A	715600072	715602816	EviAnn	True	False	True	True	NA	0	Disease resistance protein RPM1
+TdZav.v2.4AG363400	chr4A	715727985	715730731	EviAnn	True	False	True	True	NA	0.0568969264	Disease resistance protein RPM1
+TdZav.v2.4AG363500	chr4A	715780818	715788406	EviAnn	True	False	True	True	NB058	1.04635096	Disease resistance protein RPM1
+TdZav.v2.4AG363600	chr4A	715801849	715813576	Helixer	True	False	False	False	NB058	0.889479589	NA
+TdZav.v2.4AG363700	chr4A	715836667	715845734	Helixer	True	False	True	True	NB058	14.0314868	Disease resistance protein RPM1
+TdZav.v2.4AG363800	chr4A	715895951	715901281	EviAnn	True	False	True	True	NB059	50.1768489	Disease resistance protein RPM1
+TdZav.v2.4AG363900	chr4A	715917296	715925230	EviAnn	True	False	True	True	NB059	21.1989051	Disease resistance protein RPM1
+TdZav.v2.4AG364000	chr4A	715934486	715941067	EviAnn	True	False	True	True	NB059	1.8808397	Disease resistance protein RPM1
+TdZav.v2.4AG364100	chr4A	715953428	715961579	Helixer	True	False	True	True	NB059	1.47149408	Disease resistance protein RPM1
+TdZav.v2.4AG364800	chr4A	716284444	716295381	Helixer	True	False	False	False	NA	0.0716323189	NA
+TdZav.v2.4AG365100	chr4A	716355116	716356135	EviAnn	True	False	False	False	NA	0.343764487	NA
+TdZav.v2.4AG367500	chr4A	718287390	718296928	EviAnn	True	False	False	False	NA	100.102534	NA
+TdZav.v2.4AG367900	chr4A	718584287	718590483	Helixer	True	False	True	True	NA	0.0715775005	Putative disease resistance RPP13-like protein 3
+TdZav.v2.4AG368200	chr4A	719093991	719099609	EviAnn	True	False	False	False	NA	4.10032159	NA
+TdZav.v2.4AG368300	chr4A	719178247	719181721	EviAnn	True	False	False	False	NA	0.259219883	NA
+TdZav.v2.4AG368400	chr4A	719492052	719496985	EviAnn	True	False	False	False	NB060	5.78313416	NA
+TdZav.v2.4AG368500	chr4A	719501689	719506323	EviAnn	True	False	False	False	NB060	6.0169236	NA
+TdZav.v2.4AG368700	chr4A	719605455	719611292	EviAnn	True	False	False	False	NA	0.64463892	NA
+TdZav.v2.4AG368800	chr4A	719688943	719780582	EviAnn	True	False	False	False	NB061	0	NA
+TdZav.v2.4AG368900	chr4A	719706787	719717165	EviAnn	True	False	True	True	NB061	8.51914235	Disease resistance protein Pik-2
+TdZav.v2.4AG369000	chr4A	719813807	719821121	EviAnn	True	False	False	False	NB061	0.636591158	NA
+TdZav.v2.4AG369100	chr4A	719834541	719838093	EviAnn	True	False	False	False	NB061	0.0175929344	NA
+TdZav.v2.4AG369200	chr4A	720035832	720040285	EviAnn	True	False	False	False	NA	0.393354353	NA
+TdZav.v2.4AG371100	chr4A	722428299	722431988	Helixer	True	False	False	False	NA	0.272600283	NA
+TdZav.v2.4AG371700	chr4A	722484968	722491392	EviAnn	True	False	False	False	NB062	8.578541	NA
+TdZav.v2.4AG371900	chr4A	722522674	722526547	EviAnn	True	False	True	True	NB062	24.2887806	Disease resistance protein RGA5
+TdZav.v2.4AG374200	chr4A	727790383	727798930	EviAnn	True	False	True	True	NA	5.28119126	Disease resistance protein RGA5
+TdZav.v2.4AG375200	chr4A	729570439	729574233	EviAnn	True	False	True	True	NA	0.882538797	Disease resistance protein RPM1
+TdZav.v2.4AG376700	chr4A	731398044	731410432	Helixer	True	False	False	False	NA	0.0782157244	NA
+TdZav.v2.4AG378700	chr4A	733572764	733578371	EviAnn	True	False	True	True	NB063	0.56111851	Disease resistance protein RGA4
+TdZav.v2.4AG378800	chr4A	733581105	733591498	Helixer	True	False	True	True	NB063	3.30368458	Disease resistance protein RGA5
+TdZav.v2.4AG381300	chr4A	735867870	735873261	Helixer	True	False	True	True	NB064	0	Putative disease resistance protein RGA3
+TdZav.v2.4AG381500	chr4A	735917181	735921675	EviAnn	True	False	True	True	NB064	1.40769496	Putative disease resistance protein RGA1
+TdZav.v2.4AG381600	chr4A	735962539	735964851	EviAnn	True	False	False	False	NB064	2.88581715	NA
+TdZav.v2.4AG381700	chr4A	735971358	735974831	EviAnn	True	False	True	True	NB064	0.0160491582	Putative disease resistance protein RGA1
+TdZav.v2.4AG381800	chr4A	736446027	736451256	EviAnn	True	False	True	True	NB065	4.36964524	Putative disease resistance protein RGA3
+TdZav.v2.4AG381900	chr4A	736453816	736458674	EviAnn	True	False	True	True	NB065	0.931129262	Putative disease resistance protein RGA3
+TdZav.v2.4AG382000	chr4A	736470811	736474272	EviAnn	True	False	True	True	NB065	0	Putative disease resistance protein RGA1
+TdZav.v2.4AG384300	chr4A	737847080	737851620	Helixer	True	False	False	False	NA	1.33351032	NA
+TdZav.v2.4AG385700	chr4A	738641364	738645516	Helixer	True	False	False	False	NA	16.187825	NA
+TdZav.v2.4AG385800	chr4A	738697930	738703919	EviAnn	True	False	False	False	NB066	3.79572617	NA
+TdZav.v2.4AG385900	chr4A	738721942	738727885	EviAnn	True	False	False	False	NB066	0.04332499	NA
+TdZav.v2.4AG386000	chr4A	738745916	738751859	EviAnn	True	False	False	False	NB066	0.104331541	NA
+TdZav.v2.4AG386300	chr4A	738908793	738914912	Helixer	True	False	False	False	NB067	0	NA
+TdZav.v2.4AG386400	chr4A	738952531	738957159	Helixer	True	False	False	False	NB067	0	NA
+TdZav.v2.4AG386500	chr4A	738983504	738985736	Helixer	True	False	False	False	NB067	0.0868454448	NA
+TdZav.v2.4AG386800	chr4A	739140096	739147764	EviAnn	True	False	False	False	NA	2.30024525	NA
+TdZav.v2.4AG387100	chr4A	739505456	739509897	EviAnn	True	False	False	False	NB068	0.891766229	NA
+TdZav.v2.4AG387200	chr4A	739532268	739538771	EviAnn	True	False	False	False	NB068	4.30345223	NA
+TdZav.v2.4AG387600	chr4A	739848440	739855694	EviAnn	True	False	False	False	NA	9.9842896	NA
+TdZav.v2.4AG387700	chr4A	739972940	739980165	EviAnn	True	False	False	False	NA	13.9230047	NA
+TdZav.v2.4AG388000	chr4A	740201228	740205763	EviAnn	True	False	False	False	NA	0.659519638	NA
+TdZav.v2.4AG388300	chr4A	740402671	740407176	Helixer	True	False	False	False	NA	0.104703804	NA
+TdZav.v2.4AG388400	chr4A	740521997	740525857	EviAnn	True	False	False	False	NB069	2.38268272	NA
+TdZav.v2.4AG388500	chr4A	740535501	740545138	Helixer	True	False	False	False	NB069	2.83014185	NA
+TdZav.v2.4AG393700	chr4A	743131052	743134649	EviAnn	True	False	True	True	NA	0.123421252	Disease resistance protein RGA5
+TdZav.v2.4AG393900	chr4A	743310407	743316064	Helixer	True	False	True	True	NB070	0	Disease resistance protein Pik-2
+TdZav.v2.4AG394000	chr4A	743316326	743319343	EviAnn	True	False	True	True	NB070	0.379252319	Disease resistance protein RGA5
+TdZav.v2.4AG394500	chr4A	743623486	743627390	EviAnn	True	False	True	True	NB071	0.568595908	Disease resistance protein Pik-2
+TdZav.v2.4AG394600	chr4A	743632800	743637139	Helixer	True	False	True	True	NB071	1.84336046	Disease resistance protein Pikm1-TS
+TdZav.v2.4AG394800	chr4A	743940459	743943574	EviAnn	True	False	True	True	NB072	12.241057	Disease resistance protein RGA5
+TdZav.v2.4AG394900	chr4A	743946313	743951160	EviAnn	True	False	True	True	NB072	6.02887296	Disease resistance protein RGA5
+TdZav.v2.4AG395100	chr4A	744269381	744275590	EviAnn	True	False	True	True	NA	8.76819063	Disease resistance protein RGA4
+TdZav.v2.4AG395300	chr4A	744853659	744857321	EviAnn	True	False	False	False	NA	0.56547395	NA
+TdZav.v2.4AG395700	chr4A	745122945	745128728	EviAnn	True	False	True	True	NB073	44.0739072	Disease resistance protein RGA5
+TdZav.v2.4AG395800	chr4A	745136108	745140583	Helixer	True	True	True	True	NB073	0.296761333	Disease resistance protein Pikm1-TS
+TdZav.v2.4AG396300	chr4A	745589964	745593938	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.4AG396700	chr4A	745994162	745999596	EviAnn	True	False	True	True	NB074	1.17087473	Disease resistance protein Pik-2
+TdZav.v2.4AG396800	chr4A	746000734	746004173	EviAnn	True	False	True	True	NB074	0.0790478079	Disease resistance protein Pikm1-TS
+TdZav.v2.4AG397100	chr4A	746121855	746137107	Helixer	True	False	True	True	NA	0.108835312	Disease resistance protein RGA5
+TdZav.v2.4BG004000	chr4B	2785933	2789874	Helixer	True	False	True	True	NB075	0.00956229788	Putative disease resistance protein RGA1
+TdZav.v2.4BG004100	chr4B	2796949	2802809	EviAnn	True	False	False	False	NB075	25.3114386	NA
+TdZav.v2.4BG007400	chr4B	5075608	5099516	EviAnn	True	False	True	True	NB076	4.58047518	Disease resistance protein RPM1
+TdZav.v2.4BG007500	chr4B	5075760	5080651	Helixer	True	False	True	True	NB076	0.380940905	Putative disease resistance protein RGA3
+TdZav.v2.4BG077500	chr4B	94923141	94956117	EviAnn	True	False	True	True	NA	18.4993789	Disease resistance protein RPM1
+TdZav.v2.4BG078000	chr4B	95423262	95429488	EviAnn	True	False	False	False	NA	9.2569792	NA
+TdZav.v2.4BG078600	chr4B	95741920	95748480	Helixer	True	False	True	True	NA	10.4650998	Disease resistance protein RGA5
+TdZav.v2.4BG184400	chr4B	479853691	479858407	EviAnn	True	True	False	True	NA	12.6576145	NA
+TdZav.v2.4BG262500	chr4B	625716478	625721431	Helixer	True	False	True	True	NA	2.75424125	Disease resistance protein RGA5
+TdZav.v2.4BG300000	chr4B	669317597	669320425	EviAnn	True	False	True	True	NA	1.72346939	Putative disease resistance RPP13-like protein 1
+TdZav.v2.5AG018500	chr5A	23224781	23229640	Helixer	True	False	True	True	NA	2.22333739	Putative disease resistance protein RGA3
+TdZav.v2.5AG019400	chr5A	24878525	24884107	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.5AG020900	chr5A	27523746	27551546	EviAnn	True	False	False	False	NA	0.158690734	NA
+TdZav.v2.5AG022100	chr5A	28660309	28664340	Helixer	True	False	True	True	NA	6.36499774	Disease resistance protein Pik-2
+TdZav.v2.5AG022400	chr5A	29273493	29277119	EviAnn	True	False	False	False	NA	5.72216564	NA
+TdZav.v2.5AG027200	chr5A	40157370	40164634	EviAnn	True	False	False	False	NA	5.30105931	NA
+TdZav.v2.5AG052700	chr5A	83093777	83099852	EviAnn	True	False	True	True	NA	47.3440445	Probable disease resistance protein At4g33300
+TdZav.v2.5AG055500	chr5A	90957638	90965967	EviAnn	True	False	False	False	NA	1.65226001	NA
+TdZav.v2.5AG065400	chr5A	122701553	122708172	EviAnn	True	False	True	True	NA	2.93712659	Disease resistance protein RGA5
+TdZav.v2.5AG137800	chr5A	384150157	384155322	EviAnn	True	True	False	True	NB077	2.50540343	NA
+TdZav.v2.5AG137900	chr5A	384195631	384207748	EviAnn	True	False	False	False	NB077	1.80360033	NA
+TdZav.v2.5AG140600	chr5A	388440051	388448415	EviAnn	True	False	False	False	NA	7.59422515	NA
+TdZav.v2.5AG203400	chr5A	483380297	483384921	EviAnn	True	False	False	False	NB078	0.82193077	NA
+TdZav.v2.5AG203500	chr5A	483429588	483433056	EviAnn	True	False	False	False	NB078	1.23351273	NA
+TdZav.v2.5AG228000	chr5A	511357172	511365517	EviAnn	True	False	False	False	NA	4.93206132	NA
+TdZav.v2.5AG231900	chr5A	514126966	514131178	EviAnn	True	False	False	False	NA	4.43201714	NA
+TdZav.v2.5AG238400	chr5A	523970743	523976435	EviAnn	True	False	False	False	NA	32.1654992	NA
+TdZav.v2.5AG239100	chr5A	525012840	525020258	EviAnn	True	False	True	True	NA	1.39331109	Disease resistance protein RGA5
+TdZav.v2.5AG256400	chr5A	547428906	547444186	EviAnn	True	False	True	True	NA	2.78443521	Disease resistance protein RGA4
+TdZav.v2.5AG269700	chr5A	561076994	561082066	EviAnn	True	False	True	True	NA	5.69956999	Disease resistance protein RGA4
+TdZav.v2.5AG269800	chr5A	561170574	561178084	EviAnn	True	False	True	True	NA	7.76341571	Disease resistance protein RGA5
+TdZav.v2.5AG302200	chr5A	592768962	592772667	EviAnn	True	False	True	True	NA	15.708455	Disease resistance protein RGA5
+TdZav.v2.5AG329300	chr5A	616363636	616368782	EviAnn	True	False	True	True	NA	8.94998699	Disease resistance protein RPM1
+TdZav.v2.5AG394200	chr5A	674816527	674824076	EviAnn	True	False	False	False	NA	0.100026508	NA
+TdZav.v2.5AG421200	chr5A	698705554	698717170	EviAnn	True	False	True	True	NA	2.97095755	Disease resistance protein RGA5
+TdZav.v2.5AG426400	chr5A	702767905	702777694	EviAnn	True	True	False	True	NA	0.955835447	NA
+TdZav.v2.5BG011300	chr5B	19970126	19977042	EviAnn	True	False	True	True	NA	7.01101116	Disease resistance protein RGA5
+TdZav.v2.5BG015000	chr5B	26068301	26073504	EviAnn	True	True	True	True	NA	7.64826588	Disease resistance protein RPM1
+TdZav.v2.5BG018400	chr5B	30310523	30320314	EviAnn	True	False	True	True	NA	0.201717712	Disease resistance protein RGA5
+TdZav.v2.5BG020900	chr5B	38115174	38121714	EviAnn	True	False	True	True	NA	3.23035027	Disease resistance protein Pik-2
+TdZav.v2.5BG023000	chr5B	47192065	47197176	EviAnn	True	False	True	True	NA	1.93117092	Disease resistance protein RGA5
+TdZav.v2.5BG023500	chr5B	47764113	47771917	Helixer	True	False	False	False	NA	0.141666415	NA
+TdZav.v2.5BG027000	chr5B	53286992	53292873	EviAnn	True	False	False	False	NA	3.86977115	NA
+TdZav.v2.5BG027300	chr5B	54049655	54055774	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.5BG027700	chr5B	55436024	55454432	EviAnn	True	False	True	True	NA	0.0894788588	Disease resistance protein Pik-2
+TdZav.v2.5BG058400	chr5B	110731000	110735524	EviAnn	True	False	True	True	NA	50.2546186	Probable disease resistance protein At4g33300
+TdZav.v2.5BG061900	chr5B	117741830	117750276	EviAnn	True	False	False	False	NA	2.83448258	NA
+TdZav.v2.5BG071500	chr5B	141425043	141435748	EviAnn	True	False	True	True	NA	2.9869473	Disease resistance protein RGA5
+TdZav.v2.5BG144200	chr5B	358146301	358151494	EviAnn	True	True	False	True	NB079	0.709710326	NA
+TdZav.v2.5BG144300	chr5B	358170643	358174967	EviAnn	True	False	False	False	NB079	1.0114245	NA
+TdZav.v2.5BG147400	chr5B	363927250	363933012	EviAnn	True	False	False	False	NA	8.3595043	NA
+TdZav.v2.5BG147500	chr5B	364239811	364257745	EviAnn	True	True	False	True	NA	6.67499506	NA
+TdZav.v2.5BG186900	chr5B	437944188	437948941	EviAnn	True	False	True	True	NA	2.43780606	Disease resistance protein Pik-2
+TdZav.v2.5BG193300	chr5B	448884141	448888084	Helixer	True	False	False	False	NA	1.400635	NA
+TdZav.v2.5BG213300	chr5B	473224303	473228417	EviAnn	True	False	False	False	NA	3.95381238	NA
+TdZav.v2.5BG240600	chr5B	504701547	504707043	Helixer	True	False	True	True	NA	0.214802892	Putative disease resistance protein RGA4
+TdZav.v2.5BG243800	chr5B	507195134	507199628	EviAnn	True	False	False	False	NA	0	NA
+TdZav.v2.5BG243900	chr5B	507286914	507291096	EviAnn	True	False	False	False	NA	4.06471216	NA
+TdZav.v2.5BG250800	chr5B	516875948	516881065	EviAnn	True	False	False	False	NA	5.83086227	NA
+TdZav.v2.5BG251600	chr5B	518080865	518087195	EviAnn	True	False	True	True	NA	0.616225599	Disease resistance protein RGA5
+TdZav.v2.5BG254400	chr5B	519778337	519779659	EviAnn	True	False	False	False	NA	0.0331292307	NA
+TdZav.v2.5BG268500	chr5B	537640138	537643050	Helixer	True	False	True	True	NB080	0.0459744682	Disease resistance protein RGA4
+TdZav.v2.5BG268600	chr5B	537690392	537695557	EviAnn	True	False	True	True	NB080	3.9708572	Disease resistance protein RGA4
+TdZav.v2.5BG284600	chr5B	555284175	555287491	EviAnn	True	False	True	True	NA	2.99697909	Disease resistance protein RGA4
+TdZav.v2.5BG297400	chr5B	569220581	569223924	EviAnn	True	False	False	False	NA	0.0342053838	NA
+TdZav.v2.5BG305000	chr5B	578269453	578273049	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.5BG317800	chr5B	592969011	592973297	EviAnn	True	False	True	True	NA	11.1005583	Disease resistance protein RGA5
+TdZav.v2.5BG326800	chr5B	602311188	602321013	EviAnn	True	False	True	True	NA	2.38902998	Disease resistance protein Pik-2
+TdZav.v2.5BG346700	chr5B	621913291	621916393	EviAnn	True	False	True	True	NA	7.31824017	Disease resistance protein RPM1
+TdZav.v2.5BG349900	chr5B	626142393	626147937	EviAnn	True	False	True	True	NA	6.2390118	Disease resistance protein RGA4
+TdZav.v2.5BG350600	chr5B	627702150	627706650	Helixer	True	False	False	False	NA	5.37730346	NA
+TdZav.v2.5BG350700	chr5B	628014887	628019575	EviAnn	True	False	True	True	NA	6.18429897	Disease resistance protein Pik-2
+TdZav.v2.5BG375000	chr5B	647776847	647781501	EviAnn	True	False	False	False	NA	0.8676763	NA
+TdZav.v2.5BG410000	chr5B	685494163	685498851	EviAnn	True	False	True	True	NA	7.76498707	Disease resistance protein RGA4
+TdZav.v2.5BG412100	chr5B	687574413	687579526	EviAnn	True	False	True	True	NA	6.12162955	Disease resistance protein RGA4
+TdZav.v2.5BG424300	chr5B	699788733	699792957	EviAnn	True	False	True	True	NA	2.8139323	Disease resistance protein RGA5
+TdZav.v2.5BG433900	chr5B	710634552	710645704	EviAnn	True	False	True	True	NA	17.8949459	Disease resistance protein RGA4
+TdZav.v2.5BG455500	chr5B	727629279	727636760	EviAnn	True	False	True	True	NB081	18.6123558	Disease resistance protein RGA5
+TdZav.v2.5BG455600	chr5B	727649823	727654653	EviAnn	True	False	True	True	NB081	4.72246509	Disease resistance protein Pik-2
+TdZav.v2.5BG455700	chr5B	727656611	727660432	EviAnn	True	False	True	True	NB081	0.0394584399	Disease resistance protein RGA5
+TdZav.v2.5BG456400	chr5B	727826470	727833334	EviAnn	True	False	False	False	NB082	4.36537103	NA
+TdZav.v2.5BG456500	chr5B	727838973	727842590	EviAnn	True	False	True	True	NB082	0.458887042	Disease resistance protein Pik-2
+TdZav.v2.5BG456600	chr5B	727909573	727913415	EviAnn	True	False	True	True	NB083	2.68703931	Disease resistance protein RGA5
+TdZav.v2.5BG456700	chr5B	727955849	727961005	EviAnn	True	False	True	True	NB083	6.72090626	Disease resistance protein Pik-2
+TdZav.v2.5BG456800	chr5B	727997787	728001848	EviAnn	True	False	True	True	NB083	5.10351619	Disease resistance protein Pik-2
+TdZav.v2.5BG456900	chr5B	728052984	728058487	EviAnn	True	False	True	True	NA	12.7928328	Disease resistance protein RGA5
+TdZav.v2.5BG457100	chr5B	728119989	728125828	EviAnn	True	True	False	True	NA	3.3847943	NA
+TdZav.v2.5BG457200	chr5B	728179212	728183103	EviAnn	True	False	True	True	NA	0.720436747	Disease resistance protein Pik-2
+TdZav.v2.5BG460500	chr5B	731119851	731140839	EviAnn	True	False	False	False	NA	0.0441447154	NA
+TdZav.v2.5BG463300	chr5B	732884303	732890951	EviAnn	True	False	False	False	NA	1.08792869	NA
+TdZav.v2.5BG464100	chr5B	733300312	733303794	EviAnn	True	False	False	False	NA	0.0160076875	NA
+TdZav.v2.5BG464200	chr5B	733368214	733371624	EviAnn	True	False	False	False	NA	0.0948323191	NA
+TdZav.v2.5BG464300	chr5B	733621239	733627155	EviAnn	True	False	False	False	NA	3.08370146	NA
+TdZav.v2.5BG468100	chr5B	736142113	736145932	EviAnn	True	False	True	True	NA	0.0396267062	Disease resistance protein RGA5
+TdZav.v2.5BG468900	chr5B	736693977	736702847	Helixer	True	False	False	False	NA	0.0710025795	NA
+TdZav.v2.5BG469200	chr5B	737229861	737233975	EviAnn	True	False	False	False	NB084	0.594346422	NA
+TdZav.v2.5BG469300	chr5B	737266957	737275600	EviAnn	True	True	False	True	NB084	2.16969005	NA
+TdZav.v2.5BG469400	chr5B	737332183	737338654	EviAnn	True	True	False	True	NA	0.502295275	NA
+TdZav.v2.5BG469700	chr5B	737486827	737492778	Helixer	True	False	False	False	NA	8.72093635	NA
+TdZav.v2.5BG470200	chr5B	737675521	737683729	EviAnn	True	False	False	False	NA	3.39544829	NA
+TdZav.v2.5BG470300	chr5B	737766102	737778505	EviAnn	True	False	False	False	NA	11.0666581	NA
+TdZav.v2.5BG470400	chr5B	737906376	737909224	EviAnn	True	False	True	True	NB085	0	Putative disease resistance protein RGA3
+TdZav.v2.5BG470500	chr5B	737921484	737925516	EviAnn	True	False	False	False	NB085	0.626885737	NA
+TdZav.v2.5BG470900	chr5B	738125398	738127074	EviAnn	True	False	False	False	NA	0.109866447	NA
+TdZav.v2.6AG016800	chr6A	12870582	12878478	EviAnn	True	False	False	False	NA	1.77842547	NA
+TdZav.v2.6AG031700	chr6A	24612404	24616676	Helixer	True	False	False	False	NA	3.19864426	NA
+TdZav.v2.6AG034800	chr6A	30828404	30835597	Helixer	True	False	False	False	NB086	0.127571645	NA
+TdZav.v2.6AG034900	chr6A	30839413	30843636	Helixer	True	False	False	False	NB086	0.153312857	NA
+TdZav.v2.6AG035300	chr6A	30871792	30879159	EviAnn	True	False	True	True	NB086	7.81678632	Disease resistance protein RGA2
+TdZav.v2.6AG035600	chr6A	31026609	31038515	EviAnn	True	False	False	False	NB087	9.01915487	NA
+TdZav.v2.6AG035800	chr6A	31047508	31052396	EviAnn	True	False	True	True	NB087	0.100896145	Disease resistance protein RGA2
+TdZav.v2.6AG040100	chr6A	34023005	34027419	EviAnn	True	False	True	True	NA	1.38474697	Disease resistance protein RPM1
+TdZav.v2.6AG049000	chr6A	41308068	41315796	EviAnn	True	False	False	False	NA	0.278920678	NA
+TdZav.v2.6AG052900	chr6A	49482205	49487643	Helixer	True	False	True	True	NA	0.0736998208	Disease resistance protein RGA4
+TdZav.v2.6AG056800	chr6A	53354243	53368132	EviAnn	True	False	False	False	NA	3.25441345	NA
+TdZav.v2.6AG081700	chr6A	90158148	90162733	Helixer	True	True	False	True	NA	5.18136658	NA
+TdZav.v2.6AG082600	chr6A	91519408	91524348	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.6AG085400	chr6A	96858751	96876694	EviAnn	True	False	True	True	NB088	19.5859043	Disease resistance protein RGA5
+TdZav.v2.6AG085500	chr6A	96877055	96881514	EviAnn	True	False	True	True	NB088	5.56889405	Disease resistance protein RGA5
+TdZav.v2.6AG085600	chr6A	96885024	96891081	Helixer	True	False	True	True	NB088	0	Disease resistance protein RGA5
+TdZav.v2.6AG117800	chr6A	162013760	162015295	EviAnn	True	False	False	False	NA	0.542167624	NA
+TdZav.v2.6AG131100	chr6A	205679591	205684528	EviAnn	True	False	False	False	NA	6.59870164	NA
+TdZav.v2.6AG244800	chr6A	569557452	569560988	EviAnn	True	False	False	False	NA	0.0157632953	NA
+TdZav.v2.6AG306100	chr6A	623910611	623917955	EviAnn	True	False	True	True	NA	8.19279537	Disease resistance protein RGA5
+TdZav.v2.6AG310900	chr6A	628011932	628026069	EviAnn	True	False	False	False	NA	13.0707861	NA
+TdZav.v2.6AG312800	chr6A	629841135	629846630	EviAnn	True	False	True	True	NA	33.9164238	Disease resistance protein RGA5
+TdZav.v2.6AG313000	chr6A	629929310	629934061	EviAnn	True	False	True	True	NB089	17.4117818	Disease resistance protein RGA5
+TdZav.v2.6AG313100	chr6A	629971218	629977481	EviAnn	True	False	True	True	NB089	2.21797608	Disease resistance protein RGA5
+TdZav.v2.6AG313200	chr6A	629984012	629991173	EviAnn	True	False	True	True	NB089	16.0196604	Disease resistance protein RGA5
+TdZav.v2.6AG313300	chr6A	629995163	630004764	EviAnn	True	False	True	True	NB089	0.352506484	Disease resistance protein RGA5
+TdZav.v2.6AG313500	chr6A	630136863	630144044	EviAnn	True	False	True	True	NB090	0.68973032	Disease resistance protein RGA5
+TdZav.v2.6AG313600	chr6A	630162076	630167562	EviAnn	True	False	True	True	NB090	0.261178682	Disease resistance protein RGA5
+TdZav.v2.6AG313700	chr6A	630185732	630191439	EviAnn	True	False	True	True	NB090	0.111350444	Disease resistance protein RGA5
+TdZav.v2.6AG313800	chr6A	630207795	630214925	EviAnn	True	False	True	True	NB090	0.506729206	Disease resistance protein RGA5
+TdZav.v2.6AG313900	chr6A	630259381	630262707	Helixer	True	False	True	True	NB090	0	Disease resistance protein RGA5
+TdZav.v2.6AG314000	chr6A	630276463	630280777	EviAnn	True	False	False	False	NB090	0.854126511	NA
+TdZav.v2.6AG314100	chr6A	630299749	630305204	Helixer	True	False	True	True	NB090	12.7774493	Disease resistance protein RGA5
+TdZav.v2.6AG314400	chr6A	630460056	630473465	EviAnn	True	False	False	False	NB091	0	NA
+TdZav.v2.6AG314500	chr6A	630460056	630473465	EviAnn	True	False	True	True	NB091	0	Disease resistance protein RGA5
+TdZav.v2.6AG314600	chr6A	630476434	630485430	Helixer	True	False	False	False	NB091	0	NA
+TdZav.v2.6AG314900	chr6A	630546649	630552339	EviAnn	True	False	False	False	NA	2.411117	NA
+TdZav.v2.6AG316900	chr6A	632077357	632081378	Helixer	True	False	False	False	NB092	0	NA
+TdZav.v2.6AG317000	chr6A	632096051	632100106	Helixer	True	False	False	False	NB092	0	NA
+TdZav.v2.6BG006600	chr6B	13197661	13199809	Helixer	True	False	False	False	NA	2.47287108	NA
+TdZav.v2.6BG007100	chr6B	13442590	13448560	EviAnn	True	False	False	False	NA	39.1882621	NA
+TdZav.v2.6BG012900	chr6B	17348424	17353430	EviAnn	True	False	True	True	NA	19.1015467	Disease resistance protein RGA4
+TdZav.v2.6BG018700	chr6B	24945117	24950170	EviAnn	True	False	True	True	NA	1.38710895	Disease resistance protein RGA5
+TdZav.v2.6BG018900	chr6B	25637282	25639650	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.6BG026500	chr6B	30847534	30851854	Helixer	True	False	True	True	NA	4.60806115	Disease resistance protein RPM1
+TdZav.v2.6BG028300	chr6B	32754541	32763402	EviAnn	True	False	False	False	NA	3.40050262	NA
+TdZav.v2.6BG028600	chr6B	33135135	33142792	EviAnn	True	False	False	False	NA	1.26914324	NA
+TdZav.v2.6BG028700	chr6B	33248224	33255002	EviAnn	True	False	False	False	NB093	0	NA
+TdZav.v2.6BG028800	chr6B	33302607	33309030	EviAnn	True	False	False	False	NB093	0	NA
+TdZav.v2.6BG028900	chr6B	33356571	33456805	EviAnn	True	False	False	False	NB093	0.043524415	NA
+TdZav.v2.6BG029100	chr6B	34087379	34105779	Helixer	True	False	False	False	NA	3.30512954	NA
+TdZav.v2.6BG029400	chr6B	34193379	34200150	EviAnn	True	False	False	False	NA	0.382834982	NA
+TdZav.v2.6BG031500	chr6B	36021891	36028497	EviAnn	True	False	False	False	NA	1.15079634	NA
+TdZav.v2.6BG031600	chr6B	36198123	36207360	EviAnn	True	False	False	False	NA	2.34609366	NA
+TdZav.v2.6BG031700	chr6B	36327443	36330579	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.6BG031800	chr6B	37020247	37031277	Helixer	True	False	False	False	NB094	0	NA
+TdZav.v2.6BG031900	chr6B	37047936	37058980	Helixer	True	False	False	False	NB094	0	NA
+TdZav.v2.6BG032000	chr6B	37075593	37086670	Helixer	True	False	False	False	NB094	0	NA
+TdZav.v2.6BG032100	chr6B	37103259	37111103	Helixer	True	False	False	False	NB094	0	NA
+TdZav.v2.6BG032200	chr6B	37130901	37138410	Helixer	True	False	False	False	NB094	0	NA
+TdZav.v2.6BG033900	chr6B	38933920	38939139	EviAnn	True	False	True	True	NA	4.41182239	Disease resistance protein RGA4
+TdZav.v2.6BG035900	chr6B	39968337	39971856	Helixer	True	False	True	True	NA	2.02137427	Disease resistance protein RGA5
+TdZav.v2.6BG036000	chr6B	40022133	40025119	EviAnn	True	False	True	True	NA	0.74092725	Disease resistance protein RGA5
+TdZav.v2.6BG036500	chr6B	40521266	40524656	EviAnn	True	False	True	True	NA	3.49853964	Disease resistance protein RGA5
+TdZav.v2.6BG057200	chr6B	61778637	61780450	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.6BG057300	chr6B	61857291	61864032	EviAnn	True	False	False	False	NA	0.246026269	NA
+TdZav.v2.6BG057600	chr6B	62109659	62127960	EviAnn	True	False	False	False	NB095	0.0311513661	NA
+TdZav.v2.6BG057800	chr6B	62154432	62165998	EviAnn	True	False	False	False	NB095	0.446591176	NA
+TdZav.v2.6BG057900	chr6B	62169534	62176856	EviAnn	True	False	False	False	NB095	7.20782056	NA
+TdZav.v2.6BG060700	chr6B	66159750	66161593	Helixer	True	False	False	False	NA	0.550590617	NA
+TdZav.v2.6BG089900	chr6B	104854821	104862771	EviAnn	True	False	True	True	NA	4.787696	Putative disease resistance RPP13-like protein 1
+TdZav.v2.6BG097700	chr6B	124567827	124574288	Helixer	True	False	True	True	NA	3.16244075	Disease resistance protein RGA5
+TdZav.v2.6BG109300	chr6B	152737001	152744691	EviAnn	True	False	False	False	NA	2.00753295	NA
+TdZav.v2.6BG117500	chr6B	167682022	167686797	Helixer	True	False	False	False	NA	7.8158519	NA
+TdZav.v2.6BG118600	chr6B	168797156	168801772	EviAnn	True	False	True	True	NA	0.340227463	Disease resistance protein RGA5
+TdZav.v2.6BG121700	chr6B	174025670	174031031	EviAnn	True	False	True	True	NA	14.3948515	Disease resistance protein RGA5
+TdZav.v2.6BG124200	chr6B	178658077	178664691	EviAnn	True	False	True	True	NA	39.3294403	Disease resistance protein RPM1
+TdZav.v2.6BG132300	chr6B	190189470	190243264	EviAnn	True	False	True	True	NA	41.5836705	Disease resistance protein RPM1
+TdZav.v2.6BG170100	chr6B	291807773	291812393	EviAnn	True	False	False	False	NA	11.0102326	NA
+TdZav.v2.6BG317100	chr6B	688207133	688212294	EviAnn	True	False	True	True	NA	0.745007835	Disease resistance protein RGA5
+TdZav.v2.6BG317400	chr6B	688496522	688504538	EviAnn	True	False	True	True	NA	5.34794094	Disease resistance protein RGA5
+TdZav.v2.6BG319200	chr6B	690214071	690221830	EviAnn	True	False	False	False	NA	0.50810521	NA
+TdZav.v2.6BG337400	chr6B	713914356	713917828	EviAnn	True	False	True	True	NA	0.583066924	Putative disease resistance protein RGA1
+TdZav.v2.6BG344400	chr6B	719085015	719089058	EviAnn	True	False	True	True	NB096	2.20227117	Disease resistance protein RGA5
+TdZav.v2.6BG344500	chr6B	719106799	719111542	EviAnn	True	False	True	True	NB096	3.73000197	Disease resistance protein RGA5
+TdZav.v2.6BG344600	chr6B	719133043	719137196	Helixer	True	False	False	False	NB096	0	NA
+TdZav.v2.6BG344700	chr6B	719317084	719321786	Helixer	True	False	True	True	NA	0.611729512	Disease resistance protein RGA5
+TdZav.v2.6BG344800	chr6B	719380612	719388139	EviAnn	True	False	True	True	NA	4.12865567	Disease resistance protein RGA5
+TdZav.v2.6BG356800	chr6B	729757341	729775327	EviAnn	True	False	True	True	NB097	2.52128542	Disease resistance protein RGA5
+TdZav.v2.6BG356900	chr6B	729759744	729762607	Helixer	True	False	False	False	NB097	0.0209286387	NA
+TdZav.v2.6BG357100	chr6B	730094768	730105903	EviAnn	True	False	True	True	NB098	0.0486425625	Disease resistance protein RGA5
+TdZav.v2.6BG357200	chr6B	730150443	730161712	EviAnn	True	False	True	True	NB098	0	Disease resistance protein RGA5
+TdZav.v2.6BG357400	chr6B	730232690	730243961	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.6BG357600	chr6B	730315254	730326118	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.6BG357800	chr6B	730397141	730402902	EviAnn	True	False	True	True	NB099	10.8272265	Disease resistance protein RGA5
+TdZav.v2.6BG357900	chr6B	730445169	730454699	EviAnn	True	False	True	True	NB099	15.86975	Disease resistance protein RGA5
+TdZav.v2.6BG358000	chr6B	730522003	730531418	EviAnn	True	False	True	True	NB100	7.3099229	Disease resistance protein RGA5
+TdZav.v2.6BG358100	chr6B	730550516	730558480	EviAnn	True	False	True	True	NB100	15.3224529	Disease resistance protein RGA5
+TdZav.v2.6BG358200	chr6B	730598119	730604859	EviAnn	True	False	True	True	NB100	32.0300784	Disease resistance protein RGA5
+TdZav.v2.6BG358300	chr6B	730632502	730641332	Helixer	True	False	True	True	NB100	0.0156964791	Disease resistance protein RGA5
+TdZav.v2.6BG359800	chr6B	731476351	731480680	EviAnn	True	False	True	True	NA	0.997372818	Disease resistance protein RGA5
+TdZav.v2.6BG363800	chr6B	735882538	735887922	EviAnn	True	False	False	False	NA	5.56401778	NA
+TdZav.v2.6BG364400	chr6B	736318200	736333553	Helixer	True	False	False	False	NA	3.15843269	NA
+TdZav.v2.6BG364900	chr6B	736459118	736466371	Helixer	True	False	False	False	NB101	0.220779423	NA
+TdZav.v2.6BG365000	chr6B	736470764	736488466	Helixer	True	False	False	False	NB101	0.0816663379	NA
+TdZav.v2.6BG365200	chr6B	736772579	736784805	EviAnn	True	False	False	False	NA	0.180728608	NA
+TdZav.v2.6BG365400	chr6B	736835512	736841307	EviAnn	True	False	False	False	NA	2.52387873	NA
+TdZav.v2.6BG366300	chr6B	737917684	737930909	Helixer	True	False	False	False	NA	0.0528356082	NA
+TdZav.v2.6BG367200	chr6B	738789941	738793888	EviAnn	True	False	True	True	NA	0.579894452	Disease resistance protein RGA5
+TdZav.v2.6BG367300	chr6B	738846293	738849600	EviAnn	True	False	False	False	NA	0.121823982	NA
+TdZav.v2.6BG367500	chr6B	738984052	738989601	Helixer	True	False	True	True	NB102	8.34649319	Disease resistance protein RGA5
+TdZav.v2.6BG367600	chr6B	739038641	739042728	EviAnn	True	False	True	True	NB102	0.19278968	Disease resistance protein RGA5
+TdZav.v2.6BG367700	chr6B	739054865	739060472	EviAnn	True	False	True	True	NB102	46.6467757	Disease resistance protein RGA5
+TdZav.v2.6BG367900	chr6B	739140656	739149828	EviAnn	True	False	True	True	NB103	9.34740971	Disease resistance protein RGA5
+TdZav.v2.6BG368000	chr6B	739161940	739165879	EviAnn	True	False	True	True	NB103	0	Disease resistance protein RGA5
+TdZav.v2.6BG368200	chr6B	739180628	739185721	EviAnn	True	False	True	True	NB103	21.1272004	Disease resistance protein RGA5
+TdZav.v2.6BG368300	chr6B	739241431	739254853	EviAnn	True	False	True	True	NB104	2.73570099	Disease resistance protein RGA5
+TdZav.v2.6BG368400	chr6B	739263037	739266307	Helixer	True	False	False	False	NB104	15.2465271	NA
+TdZav.v2.6BG368500	chr6B	739275664	739281397	Helixer	True	False	True	True	NB104	0	Disease resistance protein RGA5
+TdZav.v2.6BG368600	chr6B	739373421	739380179	EviAnn	True	False	True	True	NB105	34.4162431	Disease resistance protein RGA5
+TdZav.v2.6BG368700	chr6B	739420052	739424708	EviAnn	True	False	True	True	NB105	4.79520905	Disease resistance protein RGA5
+TdZav.v2.6BG368800	chr6B	739451463	739456278	EviAnn	True	False	True	True	NB105	0.160462069	Disease resistance protein RGA5
+TdZav.v2.6BG368900	chr6B	739690235	739698655	EviAnn	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.6BG369100	chr6B	739926022	739930522	EviAnn	True	False	True	True	NB106	2.27697825	Disease resistance protein RGA5
+TdZav.v2.6BG369200	chr6B	739936192	739949973	Helixer	True	False	True	True	NB106	0.419973353	Disease resistance protein RGA5
+TdZav.v2.6BG369400	chr6B	740011517	740016079	Helixer	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.6BG369500	chr6B	740167781	740172579	Helixer	True	False	False	False	NB107	0.175882573	NA
+TdZav.v2.6BG369600	chr6B	740174203	740185629	Helixer	True	False	True	True	NB107	5.53509276	Disease resistance protein RGA5
+TdZav.v2.6BG369700	chr6B	740199102	740203500	EviAnn	True	False	True	True	NB107	1.07371769	Disease resistance protein RGA5
+TdZav.v2.6BG369800	chr6B	740209379	740214607	Helixer	True	False	True	True	NB107	1.45587632	Disease resistance protein RGA5
+TdZav.v2.6BG369900	chr6B	740209483	740251560	EviAnn	True	False	True	True	NB107	0.596719915	Disease resistance protein RGA5
+TdZav.v2.6BG370100	chr6B	740314372	740322640	EviAnn	True	False	True	True	NB108	4.72885077	Disease resistance protein RGA5
+TdZav.v2.6BG370200	chr6B	740323822	740328623	EviAnn	True	False	True	True	NB108	2.08544326	Disease resistance protein RGA5
+TdZav.v2.6BG370300	chr6B	740331817	740335150	EviAnn	True	False	True	True	NB108	0.0651080442	Disease resistance protein RGA5
+TdZav.v2.6BG370400	chr6B	740355471	740360905	EviAnn	True	False	True	True	NB108	0.292471103	Disease resistance protein RGA5
+TdZav.v2.6BG370500	chr6B	740371216	740379046	EviAnn	True	False	True	True	NB108	0	Disease resistance protein RGA5
+TdZav.v2.6BG370900	chr6B	740509812	740517297	EviAnn	True	False	True	True	NA	1.97396555	Disease resistance protein RGA5
+TdZav.v2.6BG373600	chr6B	743796966	743804843	EviAnn	True	False	False	False	NA	0.122122905	NA
+TdZav.v2.6BG374900	chr6B	744941130	744946630	EviAnn	True	False	False	False	NB109	1.87744324	NA
+TdZav.v2.6BG375000	chr6B	744994002	745000702	Helixer	True	False	False	False	NB109	0.109269526	NA
+TdZav.v2.7AG001600	chr7A	1709356	1728990	EviAnn	True	False	True	True	NB110	0.27786366	Disease resistance protein RGA5
+TdZav.v2.7AG001700	chr7A	1756233	1798109	EviAnn	True	False	True	True	NB110	0.0329424819	Disease resistance protein RGA5
+TdZav.v2.7AG003400	chr7A	2807734	2812636	EviAnn	True	False	True	True	NB111	0.178171866	Disease resistance protein RGA4
+TdZav.v2.7AG003500	chr7A	2841637	2845098	EviAnn	True	False	True	True	NB111	3.53288304	Disease resistance protein RGA4
+TdZav.v2.7AG003600	chr7A	2877717	2881248	EviAnn	True	False	False	False	NB111	0.0187950547	NA
+TdZav.v2.7AG007600	chr7A	5407209	5415247	EviAnn	True	False	False	False	NA	4.08155073	NA
+TdZav.v2.7AG007700	chr7A	5504280	5509541	EviAnn	True	False	False	False	NA	1.54377188	NA
+TdZav.v2.7AG009600	chr7A	6549423	6554043	Helixer	True	False	True	True	NB112	0.0120977014	Putative disease resistance protein RGA1
+TdZav.v2.7AG009700	chr7A	6568821	6572277	EviAnn	True	False	True	True	NB112	0.0106787366	Putative disease resistance protein RGA1
+TdZav.v2.7AG010000	chr7A	6665360	6672659	EviAnn	True	False	True	True	NA	0.255443382	Disease resistance protein RGA4
+TdZav.v2.7AG016000	chr7A	11237610	11246608	EviAnn	True	False	True	True	NA	1.62452585	Disease resistance protein RGA5
+TdZav.v2.7AG018400	chr7A	13700051	13704153	EviAnn	True	False	True	True	NA	1.89741607	Disease resistance protein Pik-2
+TdZav.v2.7AG018700	chr7A	13772558	13775471	EviAnn	True	False	False	False	NA	0.532500509	NA
+TdZav.v2.7AG018900	chr7A	13900413	13903875	EviAnn	True	False	False	False	NA	0	NA
+TdZav.v2.7AG019100	chr7A	14205178	14208640	EviAnn	True	False	False	False	NA	0	NA
+TdZav.v2.7AG019300	chr7A	14510356	14513413	EviAnn	True	False	False	False	NA	0	NA
+TdZav.v2.7AG019800	chr7A	15003861	15008170	Helixer	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.7AG021200	chr7A	16896430	16904698	EviAnn	True	False	False	False	NB113	6.64518466	NA
+TdZav.v2.7AG021300	chr7A	16922202	16928479	EviAnn	True	False	False	False	NB113	1.5399023	NA
+TdZav.v2.7AG021400	chr7A	16968868	16970266	EviAnn	True	False	False	False	NB113	10.6073379	NA
+TdZav.v2.7AG021500	chr7A	17053223	17063970	EviAnn	True	False	False	False	NA	0.026254289	NA
+TdZav.v2.7AG021600	chr7A	17251889	17265396	EviAnn	True	False	True	True	NA	23.0252829	Disease resistance protein Pik-2
+TdZav.v2.7AG021700	chr7A	17351013	17352831	Helixer	True	False	False	False	NB114	1.2762332	NA
+TdZav.v2.7AG021800	chr7A	17366373	17376952	EviAnn	True	False	False	False	NB114	9.27278499	NA
+TdZav.v2.7AG021900	chr7A	17388806	17398156	EviAnn	True	False	False	False	NB114	4.83868391	NA
+TdZav.v2.7AG022000	chr7A	17436420	17442760	EviAnn	True	False	True	True	NB114	6.32294398	Disease resistance protein RPM1
+TdZav.v2.7AG022800	chr7A	17846753	17856293	EviAnn	True	False	True	True	NA	0.061710626	Disease resistance protein Pik-2
+TdZav.v2.7AG024800	chr7A	18888257	18902899	Helixer	True	False	False	False	NB115	0	NA
+TdZav.v2.7AG024900	chr7A	18934673	18943786	Helixer	True	False	False	False	NB115	0	NA
+TdZav.v2.7AG025600	chr7A	19384766	19395500	EviAnn	True	False	False	False	NB116	7.10797772	NA
+TdZav.v2.7AG025700	chr7A	19397528	19405202	EviAnn	True	False	True	True	NB116	20.210845	Disease resistance protein RPM1
+TdZav.v2.7AG025800	chr7A	19409372	19416221	EviAnn	True	False	True	True	NB116	3.95445349	Disease resistance protein RPM1
+TdZav.v2.7AG025900	chr7A	19427405	19430158	EviAnn	True	False	True	True	NB116	0.0838969396	Disease resistance protein RPM1
+TdZav.v2.7AG026000	chr7A	19481543	19486478	Helixer	True	False	True	True	NB117	2.8536479	Disease resistance protein RPM1
+TdZav.v2.7AG026100	chr7A	19485730	19493260	EviAnn	True	False	True	True	NB117	27.3198547	Disease resistance protein RPM1
+TdZav.v2.7AG026200	chr7A	19729007	19734236	EviAnn	True	False	True	True	NB118	2.21739607	Disease resistance protein RPM1
+TdZav.v2.7AG026300	chr7A	19766450	19784434	EviAnn	True	False	True	True	NB118	27.9984972	Disease resistance protein RPM1
+TdZav.v2.7AG026400	chr7A	19788967	19798596	EviAnn	True	False	True	True	NB118	17.7828077	Disease resistance protein RPM1
+TdZav.v2.7AG042200	chr7A	31280578	31285143	EviAnn	True	False	True	True	NA	0.0390850162	Disease resistance protein RGA5
+TdZav.v2.7AG052200	chr7A	43689080	43692687	EviAnn	True	False	True	True	NA	0.587639767	Disease resistance protein RPM1
+TdZav.v2.7AG058100	chr7A	51162796	51167820	Helixer	True	False	True	True	NA	0.588411522	Disease resistance protein RGA5
+TdZav.v2.7AG066500	chr7A	59973901	59981491	EviAnn	True	False	False	False	NA	2.5402283	NA
+TdZav.v2.7AG066600	chr7A	60124595	60134507	EviAnn	True	False	True	True	NA	4.92753915	Putative disease resistance protein RGA1
+TdZav.v2.7AG071300	chr7A	65680765	65682654	Helixer	True	False	False	False	NB119	3.00898789	NA
+TdZav.v2.7AG071400	chr7A	65685273	65687284	EviAnn	True	False	False	False	NB119	7.99574149	NA
+TdZav.v2.7AG071700	chr7A	65730829	65736360	EviAnn	True	False	False	False	NB119	5.05753304	NA
+TdZav.v2.7AG077900	chr7A	70514265	70519211	EviAnn	True	False	True	True	NB120	18.6536406	Disease resistance protein RGA5
+TdZav.v2.7AG078000	chr7A	70539068	70544855	EviAnn	True	False	False	False	NB120	5.36615875	NA
+TdZav.v2.7AG078100	chr7A	70576507	70588099	EviAnn	True	False	True	True	NB120	15.2266166	Disease resistance protein RGA5
+TdZav.v2.7AG078200	chr7A	70617293	70627293	EviAnn	True	False	True	True	NB120	11.9138807	Disease resistance protein RGA5
+TdZav.v2.7AG078300	chr7A	70629949	70633084	EviAnn	True	False	True	True	NB120	10.2217973	Disease resistance protein RGA5
+TdZav.v2.7AG090800	chr7A	85675515	85679146	Helixer	True	False	False	False	NA	1.39906863	NA
+TdZav.v2.7AG090900	chr7A	85734234	85739044	EviAnn	True	False	True	True	NA	11.6333808	Putative disease resistance protein RGA3
+TdZav.v2.7AG091000	chr7A	85905942	85911957	EviAnn	True	False	True	True	NA	26.3721154	Disease resistance protein RGA2
+TdZav.v2.7AG168300	chr7A	206927361	206932064	EviAnn	True	False	True	True	NB121	0.574151599	Disease resistance protein RGA5
+TdZav.v2.7AG168400	chr7A	206946124	206950815	EviAnn	True	False	True	True	NB121	1.0086447	Disease resistance protein RGA5
+TdZav.v2.7AG200200	chr7A	282255944	282264234	Helixer	True	False	True	True	NA	1.84292258	Disease resistance protein Pik-2
+TdZav.v2.7AG251900	chr7A	506724502	506730738	EviAnn	True	False	False	False	NA	4.73457492	NA
+TdZav.v2.7AG254200	chr7A	511096894	511101510	EviAnn	True	False	False	False	NA	2.05379708	NA
+TdZav.v2.7AG285100	chr7A	562841394	562845227	EviAnn	True	False	True	True	NA	1.21137633	Putative disease resistance protein RGA4
+TdZav.v2.7AG295500	chr7A	577598550	577602229	Helixer	True	False	True	True	NA	0.0992059291	Disease resistance protein Pik-2
+TdZav.v2.7AG304600	chr7A	594473845	594477609	EviAnn	True	False	False	False	NA	0	NA
+TdZav.v2.7AG304700	chr7A	594623681	594636680	EviAnn	True	False	True	True	NA	2.81495653	Putative disease resistance protein RGA1
+TdZav.v2.7AG304800	chr7A	594711308	594745213	EviAnn	True	False	False	False	NA	7.27023343	NA
+TdZav.v2.7AG314100	chr7A	617679590	617699668	EviAnn	True	False	True	True	NA	1.04214534	Disease resistance protein Pik-2
+TdZav.v2.7AG317600	chr7A	622703270	622709655	EviAnn	True	False	True	True	NA	10.4689801	Disease resistance protein RGA5
+TdZav.v2.7AG320200	chr7A	625324301	625325740	EviAnn	True	False	False	False	NA	2.63225246	NA
+TdZav.v2.7AG322500	chr7A	626807756	626809234	EviAnn	True	False	False	False	NA	0.0296348696	NA
+TdZav.v2.7AG323000	chr7A	629212592	629217344	EviAnn	True	False	True	True	NA	2.19895942	Disease resistance protein RPM1
+TdZav.v2.7AG337600	chr7A	649574111	649583113	EviAnn	True	False	False	False	NA	11.8349722	NA
+TdZav.v2.7AG353200	chr7A	674357090	674364911	EviAnn	True	False	False	False	NA	9.43715729	NA
+TdZav.v2.7AG353900	chr7A	675153545	675158397	EviAnn	True	False	True	True	NA	2.54430066	Disease resistance protein RGA4
+TdZav.v2.7AG362800	chr7A	685661752	685668576	Helixer	True	False	False	False	NA	0.0135356246	NA
+TdZav.v2.7AG373100	chr7A	696768211	696771261	EviAnn	True	False	True	True	NA	8.66733563	Disease resistance protein Pik-2
+TdZav.v2.7AG377600	chr7A	704937738	704945556	EviAnn	True	True	False	True	NA	1.63722212	NA
+TdZav.v2.7AG378400	chr7A	705723719	705730281	EviAnn	True	False	True	True	NA	9.40124715	Disease resistance protein RGA5
+TdZav.v2.7AG405400	chr7A	726851098	726853146	EviAnn	True	False	False	False	NB122	0.317149349	NA
+TdZav.v2.7AG405500	chr7A	726854883	726856931	EviAnn	True	False	False	False	NB122	0.291777401	NA
+TdZav.v2.7AG405600	chr7A	726949035	726953768	EviAnn	True	False	True	True	NB123	2.77950945	Disease resistance protein RGA2
+TdZav.v2.7AG405700	chr7A	726966923	726971342	EviAnn	True	False	False	False	NB123	0.0947517398	NA
+TdZav.v2.7AG409300	chr7A	730600369	730606648	Helixer	True	False	False	False	NA	0.235141978	NA
+TdZav.v2.7AG409700	chr7A	731565857	731575173	EviAnn	True	False	True	True	NA	2.05001846	Disease resistance protein RGA5
+TdZav.v2.7AG409900	chr7A	731916598	731919971	Helixer	True	False	True	True	NA	0	Disease resistance protein RGA5
+TdZav.v2.7AG410100	chr7A	732449801	732455904	EviAnn	True	False	False	False	NA	0.0873512642	NA
+TdZav.v2.7AG417700	chr7A	738902646	738910529	EviAnn	True	False	True	True	NA	0.142772104	Putative disease resistance protein RGA1
+TdZav.v2.7AG419300	chr7A	739817983	739824496	EviAnn	True	False	True	True	NA	20.0583047	Disease resistance protein Pik-2
+TdZav.v2.7AG421700	chr7A	741935185	741939418	Helixer	True	False	True	True	NB124	0.0161288362	Disease resistance protein RGA5
+TdZav.v2.7AG421800	chr7A	741953197	741957575	Helixer	True	False	False	False	NB124	0	NA
+TdZav.v2.7AG424000	chr7A	745838017	745843038	EviAnn	True	True	False	True	NA	50.7312704	NA
+TdZav.v2.7AG426400	chr7A	748563047	748569634	EviAnn	True	False	False	False	NB125	0	NA
+TdZav.v2.7AG426600	chr7A	748590877	748597464	EviAnn	True	False	False	False	NB125	0	NA
+TdZav.v2.7AG426900	chr7A	748641641	748648228	EviAnn	True	False	False	False	NB125	0	NA
+TdZav.v2.7AG427100	chr7A	748669049	748676184	Helixer	True	False	False	False	NB125	0	NA
+TdZav.v2.7AG427400	chr7A	748722570	748729157	EviAnn	True	False	False	False	NB125	0	NA
+TdZav.v2.7AG427600	chr7A	748750400	748756987	EviAnn	True	False	False	False	NB125	0	NA
+TdZav.v2.7AG427800	chr7A	748778229	748784826	EviAnn	True	False	False	False	NB125	0	NA
+TdZav.v2.7AG428000	chr7A	748806073	748812670	EviAnn	True	False	False	False	NB125	0	NA
+TdZav.v2.7AG428200	chr7A	748833923	748840520	EviAnn	True	False	False	False	NB125	0.0307697437	NA
+TdZav.v2.7AG431800	chr7A	752370723	752373954	EviAnn	True	False	False	False	NB126	3.68191914	NA
+TdZav.v2.7AG432000	chr7A	752402953	752407994	Helixer	True	False	False	False	NB126	0.0207791808	NA
+TdZav.v2.7AG432100	chr7A	752440825	752447578	Helixer	True	False	True	True	NB126	0.427403416	Putative disease resistance protein At3g14460
+TdZav.v2.7AG432200	chr7A	752559760	752570087	EviAnn	True	False	True	True	NA	9.28032266	Disease resistance RPP13-like protein 4
+TdZav.v2.7BG001400	chr7B	1484837	1490914	EviAnn	True	False	False	False	NA	0.947738752	NA
+TdZav.v2.7BG001500	chr7B	1657411	1666583	EviAnn	True	False	False	False	NA	2.23218377	NA
+TdZav.v2.7BG007200	chr7B	6498069	6510407	EviAnn	True	False	False	False	NA	15.0755569	NA
+TdZav.v2.7BG007300	chr7B	6631779	6637262	EviAnn	True	False	True	True	NB127	13.1843944	Disease resistance protein RGA5
+TdZav.v2.7BG007400	chr7B	6642525	6646508	EviAnn	True	False	True	True	NB127	0.627829816	Disease resistance protein RGA5
+TdZav.v2.7BG007500	chr7B	6716084	6719811	EviAnn	True	False	True	True	NB128	4.35934055	Disease resistance protein RGA5
+TdZav.v2.7BG007600	chr7B	6728172	6731490	EviAnn	True	False	True	True	NB128	0.252196271	Disease resistance protein RGA5
+TdZav.v2.7BG007700	chr7B	6905973	6911082	EviAnn	True	False	True	True	NA	3.05109659	Disease resistance protein RGA5
+TdZav.v2.7BG023800	chr7B	31374556	31377774	EviAnn	True	False	True	True	NB129	0.484974749	Putative disease resistance protein RGA1
+TdZav.v2.7BG023900	chr7B	31382605	31387341	Helixer	True	False	False	False	NB129	12.4566234	NA
+TdZav.v2.7BG024000	chr7B	31502657	31509111	Helixer	True	False	True	True	NA	62.2244693	Putative disease resistance protein RGA1
+TdZav.v2.7BG024100	chr7B	31590981	31596050	EviAnn	True	False	True	True	NA	5.89500785	Disease resistance protein RGA2
+TdZav.v2.7BG059100	chr7B	87815808	87822190	EviAnn	True	False	False	False	NA	9.11606794	NA
+TdZav.v2.7BG086600	chr7B	130952443	130955725	EviAnn	True	False	True	True	NA	0.0790007447	Disease resistance protein RGA5
+TdZav.v2.7BG108400	chr7B	167147365	167152512	EviAnn	True	False	True	True	NA	7.63623165	Disease resistance protein RGA5
+TdZav.v2.7BG139800	chr7B	247221332	247233170	Helixer	True	False	False	False	NA	0.722527983	NA
+TdZav.v2.7BG205300	chr7B	475150998	475156852	EviAnn	True	False	False	False	NA	3.9236722	NA
+TdZav.v2.7BG247800	chr7B	555514705	555521315	EviAnn	True	False	False	False	NA	4.64496522	NA
+TdZav.v2.7BG261400	chr7B	586656321	586660527	EviAnn	True	False	True	True	NA	3.58910183	Disease resistance protein RGA5
+TdZav.v2.7BG264100	chr7B	592024867	592026646	EviAnn	True	False	False	False	NA	1.70786805	NA
+TdZav.v2.7BG266000	chr7B	594360285	594361751	EviAnn	True	False	False	False	NA	0	NA
+TdZav.v2.7BG266500	chr7B	596007616	596011177	EviAnn	True	False	True	True	NA	0.773904549	Disease resistance protein RPM1
+TdZav.v2.7BG266600	chr7B	597865512	597870476	EviAnn	True	False	True	True	NA	1.83674009	Disease resistance protein RPM1
+TdZav.v2.7BG267600	chr7B	599979192	599984643	EviAnn	True	False	True	True	NA	2.6291781	Disease resistance protein RGA5
+TdZav.v2.7BG273400	chr7B	610620832	610630510	EviAnn	True	False	True	True	NA	5.8463201	Putative disease resistance protein RGA1
+TdZav.v2.7BG277800	chr7B	616961791	616967818	EviAnn	True	False	False	False	NA	23.2512678	NA
+TdZav.v2.7BG278200	chr7B	617468785	617472166	EviAnn	True	False	False	False	NA	0.156504633	NA
+TdZav.v2.7BG285700	chr7B	632483314	632489071	EviAnn	True	False	False	False	NA	1.17744467	NA
+TdZav.v2.7BG295900	chr7B	652365069	652371610	EviAnn	True	False	False	False	NA	15.8949464	NA
+TdZav.v2.7BG307600	chr7B	671475439	671478378	EviAnn	True	False	False	False	NA	0.868002024	NA
+TdZav.v2.7BG316900	chr7B	685509791	685533846	EviAnn	True	False	False	False	NA	10.6028282	NA
+TdZav.v2.7BG321300	chr7B	691006609	691009731	EviAnn	True	False	True	True	NA	11.7018116	Disease resistance protein Pik-2
+TdZav.v2.7BG321400	chr7B	691717509	691720820	EviAnn	True	False	True	True	NA	14.8937296	Disease resistance protein Pik-2
+TdZav.v2.7BG322500	chr7B	692357613	692361178	EviAnn	True	True	False	True	NA	0.517639426	NA
+TdZav.v2.7BG326700	chr7B	701921851	701928480	EviAnn	True	False	True	True	NA	13.9162697	Disease resistance protein RGA5
+TdZav.v2.7BG328300	chr7B	704022641	704034633	Helixer	True	False	False	False	NA	0.862110633	NA
+TdZav.v2.7BG340700	chr7B	723300532	723311909	EviAnn	True	False	False	False	NA	2.49110955	NA
+TdZav.v2.7BG341100	chr7B	723858993	723865543	EviAnn	True	False	False	False	NA	1.93192839	NA
+TdZav.v2.7BG342400	chr7B	725536399	725544122	Helixer	True	False	False	False	NA	0.114447025	NA
+TdZav.v2.7BG359800	chr7B	741409188	741411009	Helixer	True	False	False	False	NA	8.18451852	NA
+TdZav.v2.7BG359900	chr7B	741557343	741561386	EviAnn	True	False	True	True	NB130	0.130446346	Disease resistance protein RGA5
+TdZav.v2.7BG360000	chr7B	741575327	741581636	Helixer	True	False	True	True	NB130	0	Disease resistance protein RGA5
+TdZav.v2.7BG360100	chr7B	741596376	741602384	EviAnn	True	False	True	True	NB130	0.0123657585	Disease resistance protein RGA5
+TdZav.v2.7BG360200	chr7B	741618314	741624335	EviAnn	True	False	True	True	NB130	0	Disease resistance protein RGA5
+TdZav.v2.7BG360300	chr7B	741639615	741645849	Helixer	True	False	True	True	NB130	0	Disease resistance protein RGA5
+TdZav.v2.7BG360400	chr7B	741660667	741666690	EviAnn	True	False	True	True	NB130	0	Disease resistance protein RGA5
+TdZav.v2.7BG360500	chr7B	741681611	741687633	EviAnn	True	False	True	True	NB130	0.0143469631	Disease resistance protein RGA5
+TdZav.v2.7BG360600	chr7B	741702507	741708638	EviAnn	True	False	True	True	NB130	0	Disease resistance protein RGA5
+TdZav.v2.7BG360700	chr7B	741724461	741730487	EviAnn	True	False	True	True	NB130	0	Disease resistance protein RGA5
+TdZav.v2.7BG360800	chr7B	741744260	741750510	Helixer	True	False	True	True	NB130	0	Disease resistance protein RGA5
+TdZav.v2.7BG360900	chr7B	741765308	741771440	EviAnn	True	False	True	True	NB130	0	Disease resistance protein RGA5
+TdZav.v2.7BG361000	chr7B	741786265	741792339	EviAnn	True	False	True	True	NB130	0	Disease resistance protein RGA5
+TdZav.v2.7BG361100	chr7B	741874815	741879422	EviAnn	True	False	True	True	NA	0.571912058	Putative disease resistance protein RGA1
+TdZav.v2.7BG364000	chr7B	744439903	744447331	EviAnn	True	False	False	False	NA	0.121979454	NA
+TdZav.v2.7BG364100	chr7B	744623986	744631312	EviAnn	True	False	True	True	NB131	0	Disease resistance protein Pik-2
+TdZav.v2.7BG364200	chr7B	744644957	744652584	EviAnn	True	False	True	True	NB131	0	Disease resistance protein Pik-2
+TdZav.v2.7BG364300	chr7B	744662931	744670716	EviAnn	True	False	True	True	NB131	0.0472279587	Disease resistance protein Pik-2
+TdZav.v2.7BG364400	chr7B	744680762	744688547	EviAnn	True	False	True	True	NB131	0.11019857	Disease resistance protein Pik-2
+TdZav.v2.7BG364500	chr7B	745914875	745928014	Helixer	True	False	True	True	NA	0.116837334	Disease resistance protein Pik-2
+TdZav.v2.7BG364900	chr7B	746121457	746126899	EviAnn	True	False	False	False	NA	5.89753171	NA
+TdZav.v2.7BG365200	chr7B	746808587	746813630	EviAnn	True	False	True	True	NA	8.30814995	Disease resistance protein RGA5
+TdZav.v2.7BG365600	chr7B	747664395	747669500	EviAnn	True	False	False	False	NA	0.0810135435	NA
+TdZav.v2.7BG366000	chr7B	748229128	748244542	EviAnn	True	False	False	False	NA	1.11639568	NA
+TdZav.v2.7BG375700	chr7B	758529276	758532978	EviAnn	True	False	True	True	NA	0.0239354607	Putative disease resistance protein RGA3
+TdZav.v2.7BG376400	chr7B	759162610	759168124	Helixer	True	False	False	False	NA	35.8504108	NA
+TdZav.v2.7BG381100	chr7B	762235879	762243804	Helixer	True	False	True	True	NA	0.178916247	Disease resistance protein RGA5
+TdZav.v2.7BG381200	chr7B	762308496	762313268	EviAnn	True	False	True	True	NA	0.618852868	Disease resistance protein RGA5
+TdZav.v2.7BG381500	chr7B	762508825	762517173	EviAnn	True	False	False	False	NB132	3.07382061	NA
+TdZav.v2.7BG381700	chr7B	762551704	762554110	EviAnn	True	False	False	False	NB132	0.0298793009	NA
+TdZav.v2.7BG381800	chr7B	762606229	762609592	EviAnn	True	False	True	True	NB133	0.823867818	Disease resistance protein RGA5
+TdZav.v2.7BG381900	chr7B	762635519	762644941	EviAnn	True	False	True	True	NB133	38.4001051	Disease resistance protein RGA5
+TdZav.v2.7BG382100	chr7B	762699660	762703996	EviAnn	True	False	False	False	NA	2.31549058	NA
+TdZav.v2.7BG383000	chr7B	763196819	763204906	EviAnn	True	False	False	False	NB134	0.249725549	NA
+TdZav.v2.7BG383100	chr7B	763235936	763248539	EviAnn	True	False	False	False	NB134	0.199741853	NA
+TdZav.v2.7BG383200	chr7B	763260119	763267922	EviAnn	True	False	False	False	NB134	0.322456321	NA
+TdZav.v2.7BG383500	chr7B	763428934	763432875	Helixer	True	False	False	False	NA	0	NA
+TdZav.v2.7BG385500	chr7B	769146510	769152091	EviAnn	True	False	False	False	NA	21.2578333	NA
+TdZav.v2.7BG387100	chr7B	772830090	772834195	Helixer	True	False	False	False	NA	0.292347138	NA
+TdZav.v2.7BG387400	chr7B	773125689	773130902	Helixer	True	False	False	False	NA	0.0656904572	NA
+TdZav.v2.7BG388100	chr7B	774292218	774299678	EviAnn	True	False	False	False	NA	29.4764461	NA
+TdZav.v2.7BG388400	chr7B	774799458	774817511	EviAnn	True	False	False	False	NA	0.364410298	NA
+TdZav.v2.7BG388500	chr7B	775231713	775239632	EviAnn	True	False	False	False	NA	0.470901821	NA
+TdZav.v2.7BG389800	chr7B	778006106	778017356	EviAnn	True	False	False	False	NA	19.1672729	NA
+TdZav.v2.7BG391200	chr7B	779932556	779939634	EviAnn	True	False	False	False	NA	0.770535659	NA
+TdZav.v2.7BG391400	chr7B	779990083	779996660	EviAnn	True	False	False	False	NB135	0.0392639265	NA
+TdZav.v2.7BG391500	chr7B	780010484	780011790	EviAnn	True	False	False	False	NB135	0	NA
+TdZav.v2.7BG391700	chr7B	780033962	780040041	Helixer	True	False	False	False	NB135	0.0365731606	NA
+TdZav.v2.7BG391800	chr7B	780047057	780049386	Helixer	True	False	False	False	NB135	0.0290129672	NA
+TdZav.v2.7BG392100	chr7B	780243241	780250487	EviAnn	True	False	False	False	NA	0.311691116	NA
+TdZav.v2.7BG392300	chr7B	780339766	780346742	EviAnn	True	False	False	False	NA	1.81550852	NA
